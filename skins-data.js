@@ -1088,6 +1088,14 @@ const skinsData = {
       {
         "file": "xmas2023.png",
         "name": "Xmas2023"
+      },
+      {
+        "file": "anubis.webp",
+        "name": "Anubis"
+      },
+      {
+        "file": "ravenOracle.webp",
+        "name": "Raven Oracle"
       }
     ]
   },
@@ -1326,6 +1334,14 @@ const skinsData = {
       {
         "file": "redMoonReaper.png",
         "name": "Red Moon Reaper"
+      },
+      {
+        "file": "ashenApothecary.webp",
+        "name": "Ashen Apothecary"
+      },
+      {
+        "file": "thornMargrave.webp",
+        "name": "Thorn Margrave"
       }
     ]
   },
@@ -1536,6 +1552,18 @@ const skinsData = {
       {
         "file": "xmas2023.png",
         "name": "Xmas2023"
+      },
+      {
+        "file": "arcticOracle.webp",
+        "name": "Arctic Oracle"
+      },
+      {
+        "file": "emberWeaver.webp",
+        "name": "Ember Weaver"
+      },
+      {
+        "file": "mossGuardian.webp",
+        "name": "Moss Guardian"
       }
     ]
   },
