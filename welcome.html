@@ -1,82 +1,54 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <link rel="manifest" href="/manifest.json">
   <link rel="apple-touch-icon" href="/assets/logo.png">
   <meta name="theme-color" content="#100b10">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Welcome | FLAME DRAGON HUB</title>
-    <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="motion.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome | FLAME DRAGON HUB 3.2.0</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="motion.css">
+  <link rel="stylesheet" href="/promo-banner.css?v=3.2.0.1">
 </head>
-
 <body>
-
-    <main class="welcome-page">
-        <section class="welcome-container">
-
-            <img
-                src="assets/logo.png"
-                alt="FLAME DRAGON HUB"
-                class="welcome-logo"
-            >
-
-            <span class="welcome-badge">
-                WELCOME TO THE HUB
-            </span>
-
-            <h1>Choose Your Path</h1>
-
-            <p class="welcome-subtitle">
-                Tell us how you want to explore FLAME DRAGON HUB.
-            </p>
-
-            <section class="welcome-options">
-
-                <a href="evolutions.html" class="welcome-card" data-choice="experienced">
-                    <div class="welcome-icon">⚔️</div>
-                    <h2>im new Player in evoworld</h2>
-                    <p>
-                        Jump straight into evolutions and explore
-                        advanced paths.
-                    </p>
-                    <span>Explore Evolutions →</span>
-                </a>
-
-                <a href="index.html" class="welcome-card" data-choice="explore">
-                    <div class="welcome-icon">🔎</div>
-                    <h2>I Know What I'm Looking For</h2>
-                    <p>
-                        Go directly to the hub and explore everything
-                        available.
-                    </p>
-                    <span>Enter Hub →</span>
-                </a>
-
-            </section>
-
-            
-
-        </section>
-    </main>
-
-    <script>
-        document.querySelectorAll(".welcome-card").forEach(card => {
-            card.addEventListener("click", () => {
-                localStorage.setItem("flameDragonWelcomed", "true");
-            });
-        });
-    </script>
-
-    <script src="preferences.js"></script>
-    <script src="cursor-glow.js"></script>
-<script src="site-motion.js" defer></script>
-</body>
-</html>
-```
-    <script src="preferences.js"></script>
-    <script src="cursor-glow.js"></script>
+  <main class="welcome-page">
+    <section class="welcome-container">
+      <img src="assets/logo.png" alt="FLAME DRAGON HUB" class="welcome-logo">
+      <span class="welcome-badge">WELCOME TO THE HUB</span>
+      <h1>Choose Your Path</h1>
+      <p class="welcome-subtitle">Tell us how you want to explore FLAME DRAGON HUB.</p>
+      <section class="welcome-options">
+        <a href="evolutions.html" class="welcome-card" data-choice="experienced">
+          <div class="welcome-icon">⚔️</div>
+          <h2>I'm a new player in EvoWorld</h2>
+          <p>Jump straight into evolutions and explore advanced paths.</p>
+          <span>Explore Evolutions →</span>
+        </a>
+        <a href="index.html" class="welcome-card" data-choice="explore">
+          <div class="welcome-icon">🔎</div>
+          <h2>I Know What I'm Looking For</h2>
+          <p>Go directly to the hub and explore everything available.</p>
+          <span>Enter Hub →</span>
+        </a>
+      </section>
+      <section class="fdh-promo" aria-labelledby="fdh-promo-title">
+  <div class="fdh-promo__content">
+    <span class="fdh-promo__eyebrow">🔥 NEW UPDATE · VERSION 3.2.0</span>
+    <h2 id="fdh-promo-title">FLAME DRAGON HUB 3.2.0 — Effects Forge &amp; All New Skins!</h2>
+    <p>New Effects crafting features have been added, the Effects have been enhanced, and all new Skins are now included. Explore the upgraded effects and the complete new skin collection in v3.2.0.</p>
+  </div>
+  <a class="fdh-promo__button" href="https://github.com/ymw3372-stack/flame-dragon-hub/releases/download/3.2.0/FLAME_DRAGON_HUB_Extension_v3.2.0.1.zip">⬇ DOWNLOAD VERSION 3.2.0</a>
+</section>
+    </section>
+  </main>
+  <script>
+    document.querySelectorAll(".welcome-card").forEach(card => {
+      card.addEventListener("click", () => localStorage.setItem("flameDragonWelcomed", "true"));
+    });
+  </script>
+  <script src="preferences.js"></script>
+  <script src="cursor-glow.js"></script>
+  <script src="site-motion.js" defer></script>
 </body>
 </html>

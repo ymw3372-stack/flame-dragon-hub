@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "flame-dragon-hub-v37";
+const CACHE_NAME = "flame-dragon-hub-v38";
 
 const FILES_TO_CACHE = [
   "./",
@@ -30,6 +30,7 @@ const FILES_TO_CACHE = [
   "./ban-guard.js",
   "./cursor-glow.js",
   "./manifest.json",
+  "./promo-banner.css?v=3.2.0.1",
   "./assets/logo.png"
 ];
 

@@ -1,7 +1,7 @@
 {
-  "name": "FLAME DRAGON HUB 3.0.0",
-  "short_name": "FLAME DRAGON 3.0.0",
-  "description": "FLAME DRAGON HUB 3.0.0 — final release with fixed and refined animations.",
+  "name": "FLAME DRAGON HUB 3.2.0",
+  "short_name": "FLAME DRAGON",
+  "description": "FLAME DRAGON HUB 3.2.0 — Effects crafting features, enhanced Effects, and all new Skins.",
   "id": "/",
   "start_url": "/index.html",
   "scope": "/",
