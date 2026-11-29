@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "flame-dragon-hub-v41";
+const CACHE_NAME = "flame-dragon-hub-v42";
 
 const FILES_TO_CACHE = [
   "./",
