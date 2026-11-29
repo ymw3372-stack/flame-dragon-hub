@@ -1,0 +1,57 @@
+/* FLAME DRAGON HUB — shared v3.2.0 release promotion */
+.fdh-promo{
+  position:relative;isolation:isolate;overflow:hidden;
+  display:flex;align-items:center;justify-content:space-between;gap:30px;
+  width:min(1080px,100%);min-height:220px;margin:24px auto 42px;
+  padding:clamp(30px,4.2vw,48px);
+  border:1px solid rgba(235,174,143,.88);border-radius:24px;
+  background:
+    radial-gradient(ellipse at 8% 0%,rgba(255,190,142,.25),transparent 42%),
+    radial-gradient(ellipse at 92% 100%,rgba(185,77,67,.3),transparent 45%),
+    linear-gradient(112deg,#210d12 0%,#55242b 48%,#713d36 76%,#32151d 100%);
+  box-shadow:0 20px 52px rgba(0,0,0,.48),0 0 42px rgba(188,83,68,.2),inset 0 1px 0 rgba(255,230,215,.28);
+}
+.fdh-promo:before{
+  content:"";position:absolute;z-index:-1;left:-110px;top:-190px;width:390px;height:390px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,194,154,.42),transparent 68%);filter:blur(26px);pointer-events:none
+}
+.fdh-promo:after{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:inherit;
+  background:linear-gradient(115deg,transparent 24%,rgba(255,237,225,.28) 50%,transparent 76%);
+  background-size:220% 100%;animation:fdhPromoSheen 6s ease-in-out infinite
+}
+@keyframes fdhPromoSheen{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+.fdh-promo__content{position:relative;min-width:0;max-width:760px}
+.fdh-promo__eyebrow{
+  display:inline-flex;align-items:center;margin:0 0 16px;padding:8px 15px;
+  border:1px solid rgba(255,215,191,.8);border-radius:999px;
+  background:linear-gradient(105deg,#a94f43,#6b3033 58%,#8b5943);
+  color:#fff5ed;font-size:13px;font-weight:950;letter-spacing:1.8px;
+  box-shadow:0 7px 20px rgba(20,5,7,.4)
+}
+.fdh-promo h2{
+  margin:0 0 14px;color:#fff9f5;font-size:clamp(29px,3.8vw,42px);
+  font-weight:950;line-height:1.2;letter-spacing:-.45px;
+  text-shadow:0 0 22px rgba(255,190,165,.25)
+}
+.fdh-promo p{
+  max-width:780px;margin:0;color:#f8e9e2;
+  font-size:clamp(19px,2.2vw,23px);font-weight:650;line-height:1.8
+}
+.fdh-promo__button{
+  position:relative;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+  min-height:62px;padding:0 27px;border:1px solid rgba(255,229,211,.96);border-radius:14px;
+  background:linear-gradient(110deg,#fff0e3 0%,#e8b99e 52%,#f5d6c3 100%);
+  color:#3a171b;text-decoration:none;text-align:center;font-size:14px;font-weight:950;letter-spacing:.65px;
+  box-shadow:0 12px 30px rgba(17,4,6,.42),0 0 24px rgba(226,151,119,.22),inset 0 1px 0 #fff;
+  transition:transform .22s ease,filter .22s ease,box-shadow .22s ease
+}
+.fdh-promo__button:hover{transform:translateY(-4px);filter:brightness(1.08);box-shadow:0 17px 36px rgba(17,4,6,.5),0 0 30px rgba(226,151,119,.34),inset 0 1px 0 #fff}
+@media(max-width:760px){
+  .fdh-promo{align-items:stretch;flex-direction:column;gap:22px;min-height:0;margin:18px auto 32px;padding:29px 22px;border-radius:20px}
+  .fdh-promo__eyebrow{font-size:11px;letter-spacing:1.4px}
+  .fdh-promo h2{font-size:clamp(26px,7vw,34px)}
+  .fdh-promo p{font-size:18px;line-height:1.75}
+  .fdh-promo__button{width:100%;min-height:58px}
+}
+@media(prefers-reduced-motion:reduce){.fdh-promo:after{animation:none}.fdh-promo__button{transition:none}}
