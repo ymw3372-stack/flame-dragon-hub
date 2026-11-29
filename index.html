@@ -524,107 +524,17 @@ a {
 }
 
 
-/* CHROME INSTALLATION GUIDE CALLOUT */
-.install-guide-callout {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  width: min(900px, 100%);
-  margin: 2px auto 54px;
-  padding: 26px clamp(18px, 4vw, 38px);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  text-align: left;
-  border: 1px solid rgba(255, 90, 110, .42);
-  border-radius: 18px;
-  background: linear-gradient(110deg, rgba(56, 19, 34, .96), rgba(24, 19, 31, .97) 65%, rgba(30, 28, 48, .96));
-  box-shadow: 0 14px 38px rgba(0,0,0,.28), 0 0 28px rgba(255,65,85,.10);
-}
-.guide-callout-glow {
-  position: absolute;
-  z-index: -1;
-  width: 230px;
-  height: 230px;
-  right: 18%;
-  top: -145px;
-  border-radius: 50%;
-  background: rgba(255, 65, 85, .22);
-  filter: blur(45px);
-  animation: guideGlowDrift 6s ease-in-out infinite alternate;
-}
-@keyframes guideGlowDrift {
-  from { transform: translateX(-18px) scale(.9); opacity: .55; }
-  to { transform: translateX(34px) scale(1.18); opacity: 1; }
-}
-.guide-callout-copy { max-width: 570px; }
-.guide-callout-kicker {
-  display: inline-block;
-  margin-bottom: 9px;
-  color: #ff9aa5;
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 2.5px;
-}
-.guide-callout-copy h2 {
-  margin-bottom: 9px;
-  color: #fff4f6;
-  font-size: clamp(19px, 2.8vw, 25px);
-  line-height: 1.25;
-}
-.guide-callout-copy p {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.75;
-}
-.install-guide-button {
-  position: relative;
-  flex: 0 0 auto;
-  min-height: 54px;
-  padding: 0 21px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  border: 1px solid rgba(255, 150, 160, .72);
-  border-radius: 12px;
-  color: white;
-  background: linear-gradient(115deg, #d82e48, #9e244e);
-  box-shadow: 0 8px 22px rgba(210, 40, 75, .25);
-  font-size: 11px;
-  font-weight: 900;
-  letter-spacing: .65px;
-  transition: transform .22s ease, box-shadow .22s ease, filter .22s ease;
-}
-.install-guide-button:hover {
-  transform: translateY(-3px);
-  filter: brightness(1.12);
-  box-shadow: 0 12px 28px rgba(255, 55, 85, .36);
-}
-.guide-button-icon { font-size: 19px; transition: transform .22s ease; }
-.install-guide-button:hover .guide-button-icon { transform: translateX(4px); }
-@media (max-width: 700px) {
-  .install-guide-callout { align-items: stretch; flex-direction: column; margin-bottom: 38px; }
-  .install-guide-button { width: 100%; min-height: 52px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .guide-callout-glow { animation: none; }
-  .install-guide-button, .guide-button-icon { transition: none; }
-}
-
-
-/* v3.2.0 announcement — reddish bronze / copper edition */
-.update-announcement{position:relative;display:flex;align-items:center;justify-content:space-between;gap:28px;width:min(980px,100%);margin:18px auto 42px;padding:38px clamp(24px,4vw,42px) 32px;border:1px solid rgba(231,143,111,.9);border-radius:22px;background:linear-gradient(112deg,#210d10,#71342d 52%,#351719);box-shadow:0 18px 48px #0008,0 0 46px rgba(214,91,72,.28),inset 0 1px 0 rgba(255,224,210,.26);overflow:hidden;min-height:190px;isolation:isolate}
-.update-announcement:before{content:"";position:absolute;inset:-75% auto auto -10%;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(255,194,166,.72),transparent 68%);filter:blur(28px);pointer-events:none}
-.update-announcement:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,transparent 28%,rgba(255,220,205,.48) 50%,transparent 72%);background-size:220% 100%;animation:fdhSilverSheen 5.5s ease-in-out infinite;mix-blend-mode:screen}
+/* v3.2.0 announcement — premium multi-tone aurora edition */
+.update-announcement{position:relative;display:flex;align-items:center;justify-content:space-between;gap:28px;width:min(980px,100%);margin:18px auto 42px;padding:38px clamp(24px,4vw,42px) 32px;border:1px solid rgba(192,181,255,.72);border-radius:22px;background:radial-gradient(ellipse at 12% 0%,rgba(60,177,255,.34),transparent 42%),radial-gradient(ellipse at 88% 100%,rgba(255,163,91,.32),transparent 44%),linear-gradient(112deg,#17264b 0%,#49275f 42%,#813c68 72%,#633b38 100%);box-shadow:0 18px 48px #0009,0 0 42px rgba(125,103,255,.22),inset 0 1px 0 rgba(255,255,255,.28);overflow:hidden;min-height:190px;isolation:isolate}
+.update-announcement:before{content:"";position:absolute;inset:-65% auto auto -8%;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(112,220,255,.48),transparent 68%);filter:blur(30px);pointer-events:none}
+.update-announcement:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,transparent 24%,rgba(255,255,255,.42) 49%,transparent 72%);background-size:220% 100%;animation:fdhSilverSheen 5.5s ease-in-out infinite;mix-blend-mode:screen}
 @keyframes fdhSilverSheen{0%,100%{background-position:100% 0}50%{background-position:0 0}}
 .update-announcement-copy{position:relative;min-width:0;max-width:680px}
-.update-announcement-kicker{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;padding:7px 14px;border:1px solid rgba(244,190,165,.82);border-radius:999px;background:linear-gradient(110deg,#a6533d,#5c2927);color:#fff5ef;font-size:12px;font-weight:950;letter-spacing:1.6px;box-shadow:0 6px 18px rgba(25,7,8,.42);text-transform:uppercase}
-.update-announcement h2{margin:0 0 11px;color:#fff8f5;font-size:clamp(25px,3.2vw,34px);line-height:1.2;text-shadow:0 0 18px rgba(255,190,165,.34)}
-.update-announcement p{margin:0;color:#fcece5;font-size:clamp(19px,2.15vw,22px);font-weight:650;line-height:1.75;max-width:760px}
-.update-announcement-button{position:relative;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 24px;border:1px solid rgba(255,222,207,.92);border-radius:13px;background:linear-gradient(110deg,#f8e2d6,#d99172 52%,#f6d8c9);color:#3b1718;text-decoration:none;font-size:13px;font-weight:950;letter-spacing:.6px;box-shadow:0 10px 28px rgba(20,5,7,.42),0 0 22px rgba(222,133,105,.28),inset 0 1px 0 #fff7f2;transition:transform .2s,box-shadow .2s,filter .2s}
-.update-announcement-button:hover{transform:translateY(-3px);filter:brightness(1.08);box-shadow:0 16px 34px rgba(20,5,7,.48),0 0 28px rgba(222,133,105,.42),inset 0 1px 0 #fff7f2}
+.update-announcement-kicker{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;padding:7px 14px;border:1px solid rgba(220,213,255,.82);border-radius:999px;background:linear-gradient(105deg,#287fb8,#7650a8 58%,#bd617d);color:#fff;font-size:12px;font-weight:950;letter-spacing:1.6px;box-shadow:0 6px 18px rgba(10,8,30,.42);text-transform:uppercase}
+.update-announcement h2{margin:0 0 11px;color:#fff;font-size:clamp(25px,3.2vw,34px);line-height:1.2;text-shadow:0 0 18px rgba(178,205,255,.32)}
+.update-announcement p{margin:0;color:#f3efff;font-size:clamp(19px,2.15vw,22px);font-weight:650;line-height:1.75;max-width:760px}
+.update-announcement-button{position:relative;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 24px;border:1px solid rgba(255,255,255,.92);border-radius:13px;background:linear-gradient(110deg,#fff0c9 0%,#d9c8ff 48%,#a9e5f5 100%);color:#20213d;text-decoration:none;font-size:13px;font-weight:950;letter-spacing:.6px;box-shadow:0 10px 28px rgba(12,10,30,.42),0 0 22px rgba(173,194,255,.28),inset 0 1px 0 #fff;transition:transform .2s,box-shadow .2s,filter .2s}
+.update-announcement-button:hover{transform:translateY(-3px);filter:brightness(1.08);box-shadow:0 16px 34px rgba(12,10,30,.48),0 0 28px rgba(173,194,255,.42),inset 0 1px 0 #fff}
 @media(max-width:700px){.update-announcement{align-items:stretch;flex-direction:column;margin:10px auto 32px;padding:30px 20px 24px;min-height:0;gap:20px}.update-announcement h2{font-size:25px}.update-announcement p{font-size:18px;line-height:1.75}.update-announcement-button{width:100%;min-height:54px;font-size:13px}}
 @media(prefers-reduced-motion:reduce){.update-announcement:after{animation:none}}
 
@@ -690,8 +600,8 @@ a {
 <section class="update-announcement" aria-labelledby="update-announcement-title">
   <div class="update-announcement-copy">
     <span class="update-announcement-kicker" id="update-announcement-kicker">🔥 NEW UPDATE · v3.2.0</span>
-    <h2 id="update-announcement-title">FLAME DRAGON HUB 3.2.0 — new effects and skins have arrived!</h2>
-    <p id="update-announcement-description">Discover enhanced Effects and all the new Skins in the latest FLAME DRAGON HUB update.</p>
+    <h2 id="update-announcement-title">FLAME DRAGON HUB 3.2.0 — upgraded Effects & every new Skin!</h2>
+    <p id="update-announcement-description">Explore the upgraded Effects and discover every new Skin added in FLAME DRAGON HUB v3.2.0.</p>
   </div>
   <a class="update-announcement-button" href="https://github.com/ymw3372-stack/flame-dragon-hub/releases/download/3.2.0/FLAME_DRAGON_HUB_Extension_v3.2.0.1.zip" id="home-announcement-button">⬇ DOWNLOAD v3.2.0</a>
 </section>
@@ -746,18 +656,7 @@ a {
       </div>
     </section>
 
-    <section class="install-guide-callout" aria-labelledby="install-guide-title">
-      <div class="guide-callout-glow" aria-hidden="true"></div>
-      <div class="guide-callout-copy">
-        <span class="guide-callout-kicker" id="home-guide-kicker">NEW · QUICK SETUP</span>
-        <h2 id="install-guide-title">Need help installing the extension?</h2>
-        <p id="home-guide-description">Follow our step-by-step Chrome setup guide — from downloading the ZIP to launching FLAME DRAGON HUB.</p>
-      </div>
-      <a class="install-guide-button" href="favorites.html">
-        <span class="guide-button-icon" aria-hidden="true">➜</span>
-        <span id="home-guide-button">VIEW INSTALLATION GUIDE</span>
-      </a>
-    </section>
+    
 
   </main>
 
