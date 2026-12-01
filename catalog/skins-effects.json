@@ -1,0 +1,4071 @@
+{
+ "schema": 1,
+ "kind": "skins-effects",
+ "version": "2026.11.30.2",
+ "generatedAt": "2026-11-30T20:02:25Z",
+ "cdn": "https://cdn.eu.evoworld.io",
+ "cdnFallbacks": [
+  "https://cdn.na.evoworld.io",
+  "https://cdn1.as.evoworld.io"
+ ],
+ "characters": [
+  {
+   "id": "grimReaper",
+   "label": "Grim Reaper",
+   "anim": [
+    "idle",
+    "flying",
+    "attack"
+   ],
+   "frames": {
+    "idle": 6,
+    "flying": 5,
+    "attack": 8
+   },
+   "thumbAnim": "idle",
+   "site": "grim-reaper"
+  },
+  {
+   "id": "ghostlyReaper",
+   "label": "Ghostly Reaper",
+   "anim": [
+    "flying",
+    "attack"
+   ],
+   "frames": {
+    "flying": 17,
+    "attack": 16
+   },
+   "thumbAnim": "flying",
+   "site": "ghostly-reaper"
+  },
+  {
+   "id": "pumpkinGhost",
+   "label": "Pumpkin Ghost",
+   "anim": [
+    "flying",
+    "attack"
+   ],
+   "frames": {
+    "flying": 9,
+    "attack": 5
+   },
+   "thumbAnim": "flying",
+   "site": "pumpkin-ghost"
+  },
+  {
+   "id": "ghost",
+   "label": "Ghost",
+   "anim": [
+    "flying"
+   ],
+   "frames": {
+    "flying": 7
+   },
+   "thumbAnim": "flying",
+   "flat": true,
+   "site": "ghost"
+  },
+  {
+   "id": "pumpkin",
+   "label": "Pumpkin",
+   "anim": [],
+   "frames": {
+    "flat": 4
+   },
+   "flat": true,
+   "flatOnly": true,
+   "site": "pumpkin-ghost"
+  }
+ ],
+ "skins": [
+  {
+   "id": "grimReaper/alien",
+   "char": "grimReaper",
+   "name": "Alien",
+   "folder": "alien",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/alien.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/alien/idle/1.png"
+  },
+  {
+   "id": "grimReaper/archangel",
+   "char": "grimReaper",
+   "name": "Archangel",
+   "folder": "archangel",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archangel.webp",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/archangel/idle/1.png"
+  },
+  {
+   "id": "grimReaper/assasin",
+   "char": "grimReaper",
+   "name": "Assasin",
+   "folder": "assasin",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/assasin.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/assasin/idle/1.png"
+  },
+  {
+   "id": "grimReaper/avocado",
+   "char": "grimReaper",
+   "name": "Avocado",
+   "folder": "avocado",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/avocado.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/avocado/idle/1.png"
+  },
+  {
+   "id": "grimReaper/aztec",
+   "char": "grimReaper",
+   "name": "Aztec",
+   "folder": "aztec",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/aztec.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/aztec/idle/1.png"
+  },
+  {
+   "id": "grimReaper/barbarianReaper",
+   "char": "grimReaper",
+   "name": "Barbarian Reaper",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/barbarianReaper.webp",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/barbarianReaper.webp"
+  },
+  {
+   "id": "grimReaper/basilic",
+   "char": "grimReaper",
+   "name": "Basilic",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/basilic.webp",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/basilic.webp"
+  },
+  {
+   "id": "grimReaper/bear",
+   "char": "grimReaper",
+   "name": "Bear",
+   "folder": "bear",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/bear.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/bear/idle/1.png"
+  },
+  {
+   "id": "grimReaper/bee",
+   "char": "grimReaper",
+   "name": "Bee",
+   "folder": "bee",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/bee.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/bee/idle/1.png"
+  },
+  {
+   "id": "grimReaper/biohazard",
+   "char": "grimReaper",
+   "name": "Biohazard",
+   "folder": "biohazard",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/biohazard.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/biohazard/idle/1.png"
+  },
+  {
+   "id": "grimReaper/black",
+   "char": "grimReaper",
+   "name": "Black",
+   "folder": "black",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/black.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/black/idle/1.png"
+  },
+  {
+   "id": "grimReaper/bony",
+   "char": "grimReaper",
+   "name": "Bony",
+   "folder": "bony",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/bony.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/bony/idle/1.png"
+  },
+  {
+   "id": "grimReaper/boss-old",
+   "char": "grimReaper",
+   "name": "Boss Old",
+   "folder": "boss-old",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/boss-old.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/boss-old/idle/1.png"
+  },
+  {
+   "id": "grimReaper/boss",
+   "char": "grimReaper",
+   "name": "Boss",
+   "folder": "boss",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/boss.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/boss/idle/1.png"
+  },
+  {
+   "id": "grimReaper/botAi",
+   "char": "grimReaper",
+   "name": "Bot Ai",
+   "folder": "botAi",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/botAi.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/botAi/idle/1.png"
+  },
+  {
+   "id": "grimReaper/bunny",
+   "char": "grimReaper",
+   "name": "Bunny",
+   "folder": "bunny",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/bunny.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/bunny/idle/1.png"
+  },
+  {
+   "id": "grimReaper/cactus",
+   "char": "grimReaper",
+   "name": "Cactus",
+   "folder": "cactus",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/cactus.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/cactus/idle/1.png"
+  },
+  {
+   "id": "grimReaper/captain",
+   "char": "grimReaper",
+   "name": "Captain",
+   "folder": "captain",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/captain.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/captain/idle/1.png"
+  },
+  {
+   "id": "grimReaper/caveman",
+   "char": "grimReaper",
+   "name": "Caveman",
+   "folder": "caveman",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/caveman.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/caveman/idle/1.png"
+  },
+  {
+   "id": "grimReaper/clownPierce",
+   "char": "grimReaper",
+   "name": "Clown Pierce",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/clownPierce.webp",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/clownPierce.webp"
+  },
+  {
+   "id": "grimReaper/cow",
+   "char": "grimReaper",
+   "name": "Cow",
+   "folder": "cow",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/cow.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/cow/idle/1.png"
+  },
+  {
+   "id": "grimReaper/cowboy",
+   "char": "grimReaper",
+   "name": "Cowboy",
+   "folder": "cowboy",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/cowboy.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/cowboy/idle/1.png"
+  },
+  {
+   "id": "grimReaper/cryptlord",
+   "char": "grimReaper",
+   "name": "Cryptlord",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/cryptlord.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/cryptlord.png"
+  },
+  {
+   "id": "grimReaper/cultist",
+   "char": "grimReaper",
+   "name": "Cultist",
+   "folder": "cultist",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/cultist.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/cultist/idle/1.png"
+  },
+  {
+   "id": "grimReaper/cyber",
+   "char": "grimReaper",
+   "name": "Cyber",
+   "folder": "cyber",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/cyber.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/cyber/idle/1.png"
+  },
+  {
+   "id": "grimReaper/cyborg",
+   "char": "grimReaper",
+   "name": "Cyborg",
+   "folder": "cyborg",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/cyborg.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/cyborg/idle/1.png"
+  },
+  {
+   "id": "grimReaper/cyclops",
+   "char": "grimReaper",
+   "name": "Cyclops",
+   "folder": "cyclops",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/cyclops.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/cyclops/idle/1.png"
+  },
+  {
+   "id": "grimReaper/darkgladiator",
+   "char": "grimReaper",
+   "name": "Darkgladiator",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/darkgladiator.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/darkgladiator.png"
+  },
+  {
+   "id": "grimReaper/dinosaur",
+   "char": "grimReaper",
+   "name": "Dinosaur",
+   "folder": "dinosaur",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/dinosaur.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/dinosaur/idle/1.png"
+  },
+  {
+   "id": "grimReaper/doctor",
+   "char": "grimReaper",
+   "name": "Doctor",
+   "folder": "doctor",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/doctor.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/doctor/idle/1.png"
+  },
+  {
+   "id": "grimReaper/dragonLord",
+   "char": "grimReaper",
+   "name": "Dragon Lord",
+   "folder": "dragonLord",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/dragon lord.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/dragonLord/idle/1.png"
+  },
+  {
+   "id": "grimReaper/easter",
+   "char": "grimReaper",
+   "name": "Easter",
+   "folder": "easter",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/easter.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/easter/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/emeraldgolem",
+   "char": "grimReaper",
+   "name": "Emeraldgolem",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/emeraldgolem.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/emeraldgolem.png"
+  },
+  {
+   "id": "grimReaper/evilsamurai",
+   "char": "grimReaper",
+   "name": "Evilsamurai",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/evilsamurai.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/evilsamurai.png"
+  },
+  {
+   "id": "grimReaper/faceless",
+   "char": "grimReaper",
+   "name": "Faceless",
+   "folder": "faceless",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/faceless.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/faceless/idle/1.png"
+  },
+  {
+   "id": "grimReaper/farmer",
+   "char": "grimReaper",
+   "name": "Farmer",
+   "folder": "farmer",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/farmer.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/farmer/idle/1.png"
+  },
+  {
+   "id": "grimReaper/frosty",
+   "char": "grimReaper",
+   "name": "Frosty",
+   "folder": "frosty",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/frosty.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/frosty/idle/1.png"
+  },
+  {
+   "id": "grimReaper/goblin",
+   "char": "grimReaper",
+   "name": "Goblin",
+   "folder": "goblin",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/goblin.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/goblin/idle/1.png"
+  },
+  {
+   "id": "grimReaper/goldenKnight",
+   "char": "grimReaper",
+   "name": "Golden Knight",
+   "folder": "goldenKnight",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/goldenKnight.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/goldenKnight/idle/1.png"
+  },
+  {
+   "id": "grimReaper/grassgrower",
+   "char": "grimReaper",
+   "name": "Grassgrower",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/grassgrower.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/grassgrower.png"
+  },
+  {
+   "id": "grimReaper/green",
+   "char": "grimReaper",
+   "name": "Green",
+   "folder": "green",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/green.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/green/idle/1.png"
+  },
+  {
+   "id": "grimReaper/gryphon",
+   "char": "grimReaper",
+   "name": "Gryphon",
+   "folder": "gryphon",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/gryphon.webp",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/gryphon/idle/1.png"
+  },
+  {
+   "id": "grimReaper/headless",
+   "char": "grimReaper",
+   "name": "Headless",
+   "folder": "headless",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/headless.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/headless/idle/1.png"
+  },
+  {
+   "id": "grimReaper/heart",
+   "char": "grimReaper",
+   "name": "Heart",
+   "folder": "heart",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/heart.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/heart/idle/1.png"
+  },
+  {
+   "id": "grimReaper/horn",
+   "char": "grimReaper",
+   "name": "Horn",
+   "folder": "horn",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/horn.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/horn/idle/1.png"
+  },
+  {
+   "id": "grimReaper/imperial",
+   "char": "grimReaper",
+   "name": "Imperial",
+   "folder": "imperial",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/imperial.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/imperial/idle/1.png"
+  },
+  {
+   "id": "grimReaper/imperialDestroyer",
+   "char": "grimReaper",
+   "name": "Imperial Destroyer",
+   "folder": "imperialDestroyer",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/imperialDestroyer.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/imperialDestroyer/idle/1.png"
+  },
+  {
+   "id": "grimReaper/infernalbaron",
+   "char": "grimReaper",
+   "name": "Infernalbaron",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/infernalbaron.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/infernalbaron.png"
+  },
+  {
+   "id": "grimReaper/infernalblacksmith",
+   "char": "grimReaper",
+   "name": "Infernalblacksmith",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/infernalblacksmith.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/infernalblacksmith.png"
+  },
+  {
+   "id": "grimReaper/jester",
+   "char": "grimReaper",
+   "name": "Jester",
+   "folder": "jester",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/jester.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/jester/idle/1.png"
+  },
+  {
+   "id": "grimReaper/king",
+   "char": "grimReaper",
+   "name": "King",
+   "folder": "king",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/king.webp",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/king/idle/1.png"
+  },
+  {
+   "id": "grimReaper/kraken",
+   "char": "grimReaper",
+   "name": "Kraken",
+   "folder": "kraken",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/kraken.webp",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/kraken/idle/1.png"
+  },
+  {
+   "id": "grimReaper/laser",
+   "char": "grimReaper",
+   "name": "Laser",
+   "folder": "laser",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/laser.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/laser/idle/1.png"
+  },
+  {
+   "id": "grimReaper/leopard",
+   "char": "grimReaper",
+   "name": "Leopard",
+   "folder": "leopard",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/leopard.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/leopard/idle/1.png"
+  },
+  {
+   "id": "grimReaper/magmaReaper",
+   "char": "grimReaper",
+   "name": "Magma Reaper",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/magmaReaper.webp",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/magmaReaper.webp"
+  },
+  {
+   "id": "grimReaper/mechaMinotaur",
+   "char": "grimReaper",
+   "name": "Mecha Minotaur",
+   "folder": "mechaMinotaur",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/mechaMinotaur.webp",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/mechaMinotaur/idle/1.png"
+  },
+  {
+   "id": "grimReaper/miner",
+   "char": "grimReaper",
+   "name": "Miner",
+   "folder": "miner",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/miner.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/miner/idle/1.png"
+  },
+  {
+   "id": "grimReaper/moaReaper",
+   "char": "grimReaper",
+   "name": "Moa Reaper",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/moaReaper.webp",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/moaReaper.webp"
+  },
+  {
+   "id": "grimReaper/mouseReaper",
+   "char": "grimReaper",
+   "name": "Mouse Reaper",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/mouseReaper.webp",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/mouseReaper.webp"
+  },
+  {
+   "id": "grimReaper/mummy",
+   "char": "grimReaper",
+   "name": "Mummy",
+   "folder": "mummy",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/mummy.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/mummy/idle/1.png"
+  },
+  {
+   "id": "grimReaper/mysterious",
+   "char": "grimReaper",
+   "name": "Mysterious",
+   "folder": "mysterious",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/mysterious.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/mysterious/idle/1.png"
+  },
+  {
+   "id": "grimReaper/nebula",
+   "char": "grimReaper",
+   "name": "Nebula",
+   "folder": "nebula",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/nebula.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/nebula/idle/1.png"
+  },
+  {
+   "id": "grimReaper/neko",
+   "char": "grimReaper",
+   "name": "Neko",
+   "folder": "neko",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/neko.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/neko/idle/1.png"
+  },
+  {
+   "id": "grimReaper/nightmare",
+   "char": "grimReaper",
+   "name": "Nightmare",
+   "folder": "nightmare",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/nightmare.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/nightmare/idle/1.png"
+  },
+  {
+   "id": "grimReaper/orange",
+   "char": "grimReaper",
+   "name": "Orange",
+   "folder": "orange",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/orange.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/orange/idle/1.png"
+  },
+  {
+   "id": "grimReaper/owl",
+   "char": "grimReaper",
+   "name": "Owl",
+   "folder": "owl",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/owl.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/owl/idle/1.png"
+  },
+  {
+   "id": "grimReaper/pharaoh",
+   "char": "grimReaper",
+   "name": "Pharaoh",
+   "folder": "pharaoh",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/pharaoh.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/pharaoh/idle/1.png"
+  },
+  {
+   "id": "grimReaper/pig",
+   "char": "grimReaper",
+   "name": "Pig",
+   "folder": "pig",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/pig.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/pig/idle/1.png"
+  },
+  {
+   "id": "grimReaper/pineapple",
+   "char": "grimReaper",
+   "name": "Pineapple",
+   "folder": "pineapple",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/pineapple.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/pineapple/idle/1.png"
+  },
+  {
+   "id": "grimReaper/pirate",
+   "char": "grimReaper",
+   "name": "Pirate",
+   "folder": "pirate",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/pirate.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/pirate/idle/1.png"
+  },
+  {
+   "id": "grimReaper/pixelvoices",
+   "char": "grimReaper",
+   "name": "Pixelvoices",
+   "folder": "pixelvoices",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/pixelvoices.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/pixelvoices/idle/1.png"
+  },
+  {
+   "id": "grimReaper/policeman",
+   "char": "grimReaper",
+   "name": "Policeman",
+   "folder": "policeman",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/policeman.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/policeman/idle/1.png"
+  },
+  {
+   "id": "grimReaper/prehistoric",
+   "char": "grimReaper",
+   "name": "Prehistoric",
+   "folder": "prehistoric",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/prehistoric.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/prehistoric/idle/1.png"
+  },
+  {
+   "id": "grimReaper/primitivewarrior",
+   "char": "grimReaper",
+   "name": "Primitivewarrior",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/primitivewarrior.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/primitivewarrior.png"
+  },
+  {
+   "id": "grimReaper/purple",
+   "char": "grimReaper",
+   "name": "Purple",
+   "folder": "purple",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/purple.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/purple/idle/1.png"
+  },
+  {
+   "id": "grimReaper/puzzle",
+   "char": "grimReaper",
+   "name": "Puzzle",
+   "folder": "puzzle",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/puzzle.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/puzzle/idle/1.png"
+  },
+  {
+   "id": "grimReaper/ragged",
+   "char": "grimReaper",
+   "name": "Ragged",
+   "folder": "ragged",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/ragged.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/ragged/idle/1.png"
+  },
+  {
+   "id": "grimReaper/rainbow",
+   "char": "grimReaper",
+   "name": "Rainbow",
+   "folder": "rainbow",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/rainbow.webp",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/rainbow/idle/1.png"
+  },
+  {
+   "id": "grimReaper/raven",
+   "char": "grimReaper",
+   "name": "Raven",
+   "folder": "raven",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/raven.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/raven/idle/1.png"
+  },
+  {
+   "id": "grimReaper/red",
+   "char": "grimReaper",
+   "name": "Red",
+   "folder": "red",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/red.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/red/idle/1.png"
+  },
+  {
+   "id": "grimReaper/retro",
+   "char": "grimReaper",
+   "name": "Retro",
+   "folder": "retro",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/retro.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/retro/idle/1.png"
+  },
+  {
+   "id": "grimReaper/retroKnight",
+   "char": "grimReaper",
+   "name": "Retro Knight",
+   "folder": "retroKnight",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/retroKnight.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/retroKnight/idle/1.png"
+  },
+  {
+   "id": "grimReaper/robberReaper",
+   "char": "grimReaper",
+   "name": "Robber Reaper",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/robberReaper.webp",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/robberReaper.webp"
+  },
+  {
+   "id": "grimReaper/rockstar",
+   "char": "grimReaper",
+   "name": "Rockstar",
+   "folder": "rockstar",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/rockstar.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/rockstar/idle/1.png"
+  },
+  {
+   "id": "grimReaper/sakuraOniReaper",
+   "char": "grimReaper",
+   "name": "Sakura Oni Reaper",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/sakuraOniReaper.webp",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/sakuraOniReaper.webp"
+  },
+  {
+   "id": "grimReaper/samurai",
+   "char": "grimReaper",
+   "name": "Samurai",
+   "folder": "samurai",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/samurai.webp",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/samurai/idle/1.png"
+  },
+  {
+   "id": "grimReaper/santa",
+   "char": "grimReaper",
+   "name": "Santa",
+   "folder": "santa",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/santa.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/santa/idle/1.png"
+  },
+  {
+   "id": "grimReaper/shamanReaper",
+   "char": "grimReaper",
+   "name": "Shaman Reaper",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/shamanReaper.webp",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/shamanReaper.webp"
+  },
+  {
+   "id": "grimReaper/shark",
+   "char": "grimReaper",
+   "name": "Shark",
+   "folder": "shark",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/shark.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/shark/idle/1.png"
+  },
+  {
+   "id": "grimReaper/sheep",
+   "char": "grimReaper",
+   "name": "Sheep",
+   "folder": "sheep",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/sheep.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/sheep/idle/1.png"
+  },
+  {
+   "id": "grimReaper/skullwarrior",
+   "char": "grimReaper",
+   "name": "Skullwarrior",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/skullwarrior.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/skullwarrior.png"
+  },
+  {
+   "id": "grimReaper/soldier",
+   "char": "grimReaper",
+   "name": "Soldier",
+   "folder": "soldier",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/soldier.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/soldier/idle/1.png"
+  },
+  {
+   "id": "grimReaper/splitFace",
+   "char": "grimReaper",
+   "name": "Split Face",
+   "folder": "splitFace",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/split face.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/splitFace/idle/1.png"
+  },
+  {
+   "id": "grimReaper/star",
+   "char": "grimReaper",
+   "name": "Star",
+   "folder": "star",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/star.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/star/idle/1.png"
+  },
+  {
+   "id": "grimReaper/steampunk",
+   "char": "grimReaper",
+   "name": "Steampunk",
+   "folder": "steampunk",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/steampunk.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/steampunk/idle/1.png"
+  },
+  {
+   "id": "grimReaper/swamp",
+   "char": "grimReaper",
+   "name": "Swamp",
+   "folder": "swamp",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/swamp.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/swamp/idle/1.png"
+  },
+  {
+   "id": "grimReaper/thumbladyhell",
+   "char": "grimReaper",
+   "name": "Thumb Ladyhell",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/thumb_ladyhell.webp",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/thumb_ladyhell.webp"
+  },
+  {
+   "id": "grimReaper/thumbpharaoh",
+   "char": "grimReaper",
+   "name": "Thumb Pharaoh",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/thumb_pharaoh.webp",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/thumb_pharaoh.webp"
+  },
+  {
+   "id": "grimReaper/thunderbolt",
+   "char": "grimReaper",
+   "name": "Thunderbolt",
+   "folder": "thunderbolt",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/thunderbolt.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/thunderbolt/idle/1.png"
+  },
+  {
+   "id": "grimReaper/tiger",
+   "char": "grimReaper",
+   "name": "Tiger",
+   "folder": "tiger",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/tiger.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/tiger/idle/1.png"
+  },
+  {
+   "id": "grimReaper/toxicreaper",
+   "char": "grimReaper",
+   "name": "Toxicreaper",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/toxicreaper.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/toxicreaper.png"
+  },
+  {
+   "id": "grimReaper/tree",
+   "char": "grimReaper",
+   "name": "Tree",
+   "folder": "tree",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/tree.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/tree/idle/1.png"
+  },
+  {
+   "id": "grimReaper/twinbladeEvil",
+   "char": "grimReaper",
+   "name": "Twinblade Evil",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/twinbladeEvil.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/twinbladeEvil.png"
+  },
+  {
+   "id": "grimReaper/unicorn",
+   "char": "grimReaper",
+   "name": "Unicorn",
+   "folder": "unicorn",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/unicorn.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/unicorn/idle/1.png"
+  },
+  {
+   "id": "grimReaper/valentines2022",
+   "char": "grimReaper",
+   "name": "Valentines2022",
+   "folder": "valentines2022",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/valentines2022.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/valentines2022/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/vampire",
+   "char": "grimReaper",
+   "name": "Vampire",
+   "folder": "vampire",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/vampire.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/vampire/idle/1.png"
+  },
+  {
+   "id": "grimReaper/viking",
+   "char": "grimReaper",
+   "name": "Viking",
+   "folder": "viking",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/viking.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/viking/idle/1.png"
+  },
+  {
+   "id": "grimReaper/voidEye",
+   "char": "grimReaper",
+   "name": "Void Eye",
+   "folder": "voidEye",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/voidEye.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/voidEye/idle/1.png"
+  },
+  {
+   "id": "grimReaper/watermelon",
+   "char": "grimReaper",
+   "name": "Watermelon",
+   "folder": "watermelon",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/watermelon.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/watermelon/idle/1.png"
+  },
+  {
+   "id": "grimReaper/whisperer",
+   "char": "grimReaper",
+   "name": "Whisperer",
+   "folder": "whisperer",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/whisperer.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/whisperer/idle/1.png"
+  },
+  {
+   "id": "grimReaper/wizard",
+   "char": "grimReaper",
+   "name": "Wizard",
+   "folder": "wizard",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/wizard.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/wizard/idle/1.png"
+  },
+  {
+   "id": "grimReaper/X4PqpkR",
+   "char": "grimReaper",
+   "name": "X4Pqpk R",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/X4PqpkR.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/X4PqpkR.png"
+  },
+  {
+   "id": "grimReaper/zeus",
+   "char": "grimReaper",
+   "name": "Zeus",
+   "folder": "zeus",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/zeus.webp",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/zeus/idle/1.png"
+  },
+  {
+   "id": "grimReaper/zombie",
+   "char": "grimReaper",
+   "name": "Zombie",
+   "folder": "zombie",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/Zombie.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/zombie/idle/1.png"
+  },
+  {
+   "id": "grimReaper/archive01",
+   "char": "grimReaper",
+   "name": "Archive 01",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-01.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-01.png"
+  },
+  {
+   "id": "grimReaper/archive02",
+   "char": "grimReaper",
+   "name": "Archive 02",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-02.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-02.png"
+  },
+  {
+   "id": "grimReaper/archive03",
+   "char": "grimReaper",
+   "name": "Archive 03",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-03.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-03.png"
+  },
+  {
+   "id": "grimReaper/archive04",
+   "char": "grimReaper",
+   "name": "Archive 04",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-04.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-04.png"
+  },
+  {
+   "id": "grimReaper/archive05",
+   "char": "grimReaper",
+   "name": "Archive 05",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-05.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-05.png"
+  },
+  {
+   "id": "grimReaper/archive06",
+   "char": "grimReaper",
+   "name": "Archive 06",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-06.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-06.png"
+  },
+  {
+   "id": "grimReaper/archive07",
+   "char": "grimReaper",
+   "name": "Archive 07",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-07.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-07.png"
+  },
+  {
+   "id": "grimReaper/archive08",
+   "char": "grimReaper",
+   "name": "Archive 08",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-08.webp",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-08.webp"
+  },
+  {
+   "id": "grimReaper/archive09",
+   "char": "grimReaper",
+   "name": "Archive 09",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-09.webp",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archive-09.webp"
+  },
+  {
+   "id": "grimReaper/abyss",
+   "char": "grimReaper",
+   "name": "Abyss",
+   "folder": "abyss",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/abyss.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/abyss/idle/1.png"
+  },
+  {
+   "id": "grimReaper/archangel",
+   "char": "grimReaper",
+   "name": "Archangel",
+   "folder": "archangel",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/archangel.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/archangel/idle/1.png"
+  },
+  {
+   "id": "grimReaper/autumn",
+   "char": "grimReaper",
+   "name": "Autumn",
+   "folder": "autumn",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/autumn.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/autumn/idle/1.png"
+  },
+  {
+   "id": "grimReaper/azazel",
+   "char": "grimReaper",
+   "name": "Azazel",
+   "folder": "azazel",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/azazel.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/azazel/idle/1.png"
+  },
+  {
+   "id": "grimReaper/azureKnight",
+   "char": "grimReaper",
+   "name": "Azure Knight",
+   "folder": "azureKnight",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/azure-knight.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/azureKnight/idle/1.png"
+  },
+  {
+   "id": "grimReaper/cyberneon",
+   "char": "grimReaper",
+   "name": "Cyberneon",
+   "folder": "cyberneon",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/cyberneon.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/cyberneon/idle/1.png"
+  },
+  {
+   "id": "grimReaper/darkKnight",
+   "char": "grimReaper",
+   "name": "Dark Knight",
+   "folder": "darkKnight",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/dark-knight.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/darkKnight/idle/1.png"
+  },
+  {
+   "id": "grimReaper/easter2021",
+   "char": "grimReaper",
+   "name": "Easter2021",
+   "folder": "easter2021",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/easter2021.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/easter2021/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/easter2022",
+   "char": "grimReaper",
+   "name": "Easter2022",
+   "folder": "easter2022",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/easter2022.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/easter2022/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/easter2023",
+   "char": "grimReaper",
+   "name": "Easter2023",
+   "folder": "easter2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/easter2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/easter2023/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/easter2024",
+   "char": "grimReaper",
+   "name": "Easter2024",
+   "folder": "easter2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/easter2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/easter2024/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/easter2025",
+   "char": "grimReaper",
+   "name": "Easter2025",
+   "folder": "easter2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/easter2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/easter2025/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/easter2026",
+   "char": "grimReaper",
+   "name": "Easter2026",
+   "folder": "easter2026",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/easter2026.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/easter2026/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/easter2026free",
+   "char": "grimReaper",
+   "name": "Easter2026 Free",
+   "folder": "easter2026_free",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/easter2026-free.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/easter2026_free/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/failed",
+   "char": "grimReaper",
+   "name": "Failed",
+   "folder": "failed",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/failed.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/failed/idle/1.png"
+  },
+  {
+   "id": "grimReaper/fallenKnight",
+   "char": "grimReaper",
+   "name": "Fallen Knight",
+   "folder": "fallenKnight",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/fallen-knight.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/fallenKnight/idle/1.png"
+  },
+  {
+   "id": "grimReaper/halloween2020",
+   "char": "grimReaper",
+   "name": "Halloween2020",
+   "folder": "halloween2020",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/halloween2020.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/halloween2020/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/halloween2021",
+   "char": "grimReaper",
+   "name": "Halloween2021",
+   "folder": "halloween2021",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/halloween2021.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/halloween2021/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/halloween2022",
+   "char": "grimReaper",
+   "name": "Halloween2022",
+   "folder": "halloween2022",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/halloween2022.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/halloween2022/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/halloween2023",
+   "char": "grimReaper",
+   "name": "Halloween2023",
+   "folder": "halloween2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/halloween2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/halloween2023/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/halloween2024",
+   "char": "grimReaper",
+   "name": "Halloween2024",
+   "folder": "halloween2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/halloween2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/halloween2024/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/halloween2025",
+   "char": "grimReaper",
+   "name": "Halloween2025",
+   "folder": "halloween2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/halloween2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/halloween2025/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/halloween2026",
+   "char": "grimReaper",
+   "name": "Halloween2026",
+   "folder": "halloween2026",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/halloween2026.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/halloween2026/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/kitsune",
+   "char": "grimReaper",
+   "name": "Kitsune",
+   "folder": "kitsune",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/kitsune.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/kitsune/idle/1.png"
+  },
+  {
+   "id": "grimReaper/knight",
+   "char": "grimReaper",
+   "name": "Knight",
+   "folder": "knight",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/knight.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/knight/idle/1.png"
+  },
+  {
+   "id": "grimReaper/kraken",
+   "char": "grimReaper",
+   "name": "Kraken",
+   "folder": "kraken",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/kraken.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/kraken/idle/1.png"
+  },
+  {
+   "id": "grimReaper/leprechaun",
+   "char": "grimReaper",
+   "name": "Leprechaun",
+   "folder": "leprechaun",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/leprechaun.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/leprechaun/idle/1.png"
+  },
+  {
+   "id": "grimReaper/lion",
+   "char": "grimReaper",
+   "name": "Lion",
+   "folder": "lion",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/lion.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/lion/idle/1.png"
+  },
+  {
+   "id": "grimReaper/lunar2024",
+   "char": "grimReaper",
+   "name": "Lunar2024",
+   "folder": "lunar2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/lunar2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/lunar2024/idle/1.png"
+  },
+  {
+   "id": "grimReaper/lunar2025",
+   "char": "grimReaper",
+   "name": "Lunar2025",
+   "folder": "lunar2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/lunar2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/lunar2025/idle/1.png"
+  },
+  {
+   "id": "grimReaper/lunar2026",
+   "char": "grimReaper",
+   "name": "Lunar2026",
+   "folder": "lunar2026",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/lunar2026.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/lunar2026/idle/1.png"
+  },
+  {
+   "id": "grimReaper/maskedKnight",
+   "char": "grimReaper",
+   "name": "Masked Knight",
+   "folder": "maskedKnight",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/masked-knight.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/maskedKnight/idle/1.png"
+  },
+  {
+   "id": "grimReaper/mechaminotaur",
+   "char": "grimReaper",
+   "name": "Mechaminotaur",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/mechaminotaur.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/mechaminotaur.png"
+  },
+  {
+   "id": "grimReaper/mysteriousKnight",
+   "char": "grimReaper",
+   "name": "Mysterious Knight",
+   "folder": "mysteriousKnight",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/mysterious-knight.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/mysteriousKnight/idle/1.png"
+  },
+  {
+   "id": "grimReaper/nightOwl",
+   "char": "grimReaper",
+   "name": "Night Owl",
+   "folder": "nightOwl",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/night-owl.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/nightOwl/idle/1.png"
+  },
+  {
+   "id": "grimReaper/nightwolf",
+   "char": "grimReaper",
+   "name": "Night Wolf",
+   "folder": "nightWolf",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/night-wolf.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/nightWolf/idle/1.png"
+  },
+  {
+   "id": "grimReaper/ninja",
+   "char": "grimReaper",
+   "name": "Ninja",
+   "folder": "ninja",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/ninja.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/ninja/idle/1.png"
+  },
+  {
+   "id": "grimReaper/ninja2",
+   "char": "grimReaper",
+   "name": "Ninja2",
+   "folder": "ninja2",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/ninja2.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/ninja2/idle/1.png"
+  },
+  {
+   "id": "grimReaper/oppressed",
+   "char": "grimReaper",
+   "name": "Oppressed",
+   "folder": "oppressed",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/oppressed.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/oppressed/idle/1.png"
+  },
+  {
+   "id": "grimReaper/patrick2023",
+   "char": "grimReaper",
+   "name": "Patrick2023",
+   "folder": "patrick2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/patrick2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/patrick2023/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/patrick2024",
+   "char": "grimReaper",
+   "name": "Patrick2024",
+   "folder": "patrick2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/patrick2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/patrick2024/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/patrick2025",
+   "char": "grimReaper",
+   "name": "Patrick2025",
+   "folder": "patrick2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/patrick2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/patrick2025/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/patrick2026",
+   "char": "grimReaper",
+   "name": "Patrick2026",
+   "folder": "patrick2026",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/patrick2026.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/patrick2026/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/phoenix",
+   "char": "grimReaper",
+   "name": "Phoenix",
+   "folder": "phoenix",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/phoenix.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/phoenix/idle/1.png"
+  },
+  {
+   "id": "grimReaper/photon",
+   "char": "grimReaper",
+   "name": "Photon",
+   "folder": "photon",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/photon.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/photon/idle/1.png"
+  },
+  {
+   "id": "grimReaper/polarBearFroster",
+   "char": "grimReaper",
+   "name": "Polar Bear Froster",
+   "folder": "polarBearFroster",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/polar-bear-froster.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/polarBearFroster/idle/1.png"
+  },
+  {
+   "id": "grimReaper/premium",
+   "char": "grimReaper",
+   "name": "Premium",
+   "folder": "premium",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/premium.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/premium/idle/1.png"
+  },
+  {
+   "id": "grimReaper/rainbow",
+   "char": "grimReaper",
+   "name": "Rainbow",
+   "folder": "rainbow",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/rainbow.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/rainbow/idle/1.png"
+  },
+  {
+   "id": "grimReaper/samurai",
+   "char": "grimReaper",
+   "name": "Samurai",
+   "folder": "samurai",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/samurai.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/samurai/idle/1.png"
+  },
+  {
+   "id": "grimReaper/skullExecutioner",
+   "char": "grimReaper",
+   "name": "Skull Executioner",
+   "folder": "skullExecutioner",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/skull-executioner.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/skullExecutioner/idle/1.png"
+  },
+  {
+   "id": "grimReaper/spectralViking",
+   "char": "grimReaper",
+   "name": "Spectral Viking",
+   "folder": "spectralViking",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/spectral-viking.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/spectralViking/idle/1.png"
+  },
+  {
+   "id": "grimReaper/spring",
+   "char": "grimReaper",
+   "name": "Spring",
+   "folder": "spring",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/spring.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/spring/idle/1.png"
+  },
+  {
+   "id": "grimReaper/summer",
+   "char": "grimReaper",
+   "name": "Summer",
+   "folder": "summer",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/summer.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/summer/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/talos",
+   "char": "grimReaper",
+   "name": "Talos",
+   "folder": "talos",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/talos.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/talos/idle/1.png"
+  },
+  {
+   "id": "grimReaper/ladyhell",
+   "char": "grimReaper",
+   "name": "Ladyhell",
+   "folder": "ladyhell",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/ladyhell.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/ladyhell/idle/1.png"
+  },
+  {
+   "id": "grimReaper/valentines2023",
+   "char": "grimReaper",
+   "name": "Valentines2023",
+   "folder": "valentines2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/valentines2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/valentines2023/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/valentines2024",
+   "char": "grimReaper",
+   "name": "Valentines2024",
+   "folder": "valentines2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/valentines2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/valentines2024/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/valentines2025",
+   "char": "grimReaper",
+   "name": "Valentines2025",
+   "folder": "valentines2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/valentines2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/valentines2025/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/valentines20261",
+   "char": "grimReaper",
+   "name": "Valentines2026 1",
+   "folder": "valentines2026_1",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/valentines2026-1.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/valentines2026_1/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/valentines20262",
+   "char": "grimReaper",
+   "name": "Valentines2026 2",
+   "folder": "valentines2026_2",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/valentines2026-2.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/valentines2026_2/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/valkyrie",
+   "char": "grimReaper",
+   "name": "Valkyrie",
+   "folder": "valkyrie",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/valkyrie.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/valkyrie/idle/1.png"
+  },
+  {
+   "id": "grimReaper/winter",
+   "char": "grimReaper",
+   "name": "Winter",
+   "folder": "winter",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/winter.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/winter/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/xmas2021",
+   "char": "grimReaper",
+   "name": "Xmas2021",
+   "folder": "xmas2021",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/xmas2021.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/xmas2021/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/xmas2022",
+   "char": "grimReaper",
+   "name": "Xmas2022",
+   "folder": "xmas2022",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/xmas2022.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/xmas2022/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/xmas2023",
+   "char": "grimReaper",
+   "name": "Xmas2023",
+   "folder": "xmas2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/xmas2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/xmas2023/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/xmas2024",
+   "char": "grimReaper",
+   "name": "Xmas2024",
+   "folder": "xmas2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/xmas2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/xmas2024/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/xmas2025",
+   "char": "grimReaper",
+   "name": "Xmas2025",
+   "folder": "xmas2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/xmas2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/xmas2025/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/xmas20252",
+   "char": "grimReaper",
+   "name": "Xmas2025 2",
+   "folder": "xmas2025_2",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/xmas2025-2.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/xmas2025_2/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/barbarianWarrior",
+   "char": "grimReaper",
+   "name": "Barbarian Warrior",
+   "folder": "barbarianWarrior",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/barbarianWarrior.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/barbarianWarrior/idle/1.png"
+  },
+  {
+   "id": "grimReaper/buffalo",
+   "char": "grimReaper",
+   "name": "Buffalo",
+   "folder": "buffalo",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/buffalo.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/buffalo/idle/1.png"
+  },
+  {
+   "id": "grimReaper/crimsonNinja",
+   "char": "grimReaper",
+   "name": "Crimson Ninja",
+   "folder": "crimsonNinja",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/crimsonNinja.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/crimsonNinja/idle/1.png"
+  },
+  {
+   "id": "grimReaper/futuristicReaper",
+   "char": "grimReaper",
+   "name": "Futuristic Reaper",
+   "folder": "futuristicReaper",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/futuristicReaper.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/futuristicReaper/idle/1.png"
+  },
+  {
+   "id": "grimReaper/golem",
+   "char": "grimReaper",
+   "name": "Golem",
+   "folder": "golem",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/golem.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/golem/idle/1.png"
+  },
+  {
+   "id": "grimReaper/halloween",
+   "char": "grimReaper",
+   "name": "Halloween",
+   "folder": "halloween",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/halloween.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/halloween/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "grimReaper/iceCreamReaper",
+   "char": "grimReaper",
+   "name": "Ice Cream Reaper",
+   "folder": "iceCreamReaper",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/iceCreamReaper.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/iceCreamReaper/idle/1.png"
+  },
+  {
+   "id": "grimReaper/magician",
+   "char": "grimReaper",
+   "name": "Magician",
+   "folder": "magician",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/magician.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/magician/idle/1.png"
+  },
+  {
+   "id": "grimReaper/phantomDragon",
+   "char": "grimReaper",
+   "name": "Phantom Dragon",
+   "folder": "phantomDragon",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/phantomDragon.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/phantomDragon/idle/1.png"
+  },
+  {
+   "id": "grimReaper/redMoonReaper",
+   "char": "grimReaper",
+   "name": "Red Moon Reaper",
+   "folder": "redMoonReaper",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/redMoonReaper.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/redMoonReaper/idle/1.png"
+  },
+  {
+   "id": "grimReaper/xmas",
+   "char": "grimReaper",
+   "name": "Xmas",
+   "folder": "xmas",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/grim-reaper/xmas.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/grimReaper/xmas/idle/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/angry",
+   "char": "ghostlyReaper",
+   "name": "Angry",
+   "folder": "angry",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/angry.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/angry/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/astronaut",
+   "char": "ghostlyReaper",
+   "name": "Astronaut",
+   "folder": "astronaut",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/astronaut.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/astronaut/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/chain",
+   "char": "ghostlyReaper",
+   "name": "Chain",
+   "folder": "chain",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/chain.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/chain/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/coconut",
+   "char": "ghostlyReaper",
+   "name": "Coconut",
+   "folder": "coconut",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/coconut.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/coconut/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/crybaby",
+   "char": "ghostlyReaper",
+   "name": "Crybaby",
+   "folder": "crybaby",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/crybaby.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/crybaby/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/cultist",
+   "char": "ghostlyReaper",
+   "name": "Cultist",
+   "folder": "cultist",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/cultist.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/cultist/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/cute",
+   "char": "ghostlyReaper",
+   "name": "Cute",
+   "folder": "cute",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/cute.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/cute/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/cyborg",
+   "char": "ghostlyReaper",
+   "name": "Cyborg",
+   "folder": "cyborg",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/cyborg.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/cyborg/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/demonic",
+   "char": "ghostlyReaper",
+   "name": "Demonic",
+   "folder": "demonic",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/demonic.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/demonic/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/dragonLord",
+   "char": "ghostlyReaper",
+   "name": "Dragon Lord",
+   "folder": "dragonLord",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/dragon lord.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/dragonLord/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/fallenKnight",
+   "char": "ghostlyReaper",
+   "name": "Fallen Knight",
+   "folder": "fallenKnight",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/fallen knight.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/fallenKnight/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/kingjustice",
+   "char": "ghostlyReaper",
+   "name": "King Justice",
+   "folder": "kingjustice",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/king justice.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/kingjustice/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/kitty",
+   "char": "ghostlyReaper",
+   "name": "Kitty",
+   "folder": "kitty",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/kitty.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/kitty/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/ladybug",
+   "char": "ghostlyReaper",
+   "name": "Ladybug",
+   "folder": "ladybug",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/ladybug.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/ladybug/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/laser",
+   "char": "ghostlyReaper",
+   "name": "Laser",
+   "folder": "laser",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/laser.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/laser/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/leprechaun",
+   "char": "ghostlyReaper",
+   "name": "Leprechaun",
+   "folder": "leprechaun",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/leprechaun.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/leprechaun/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/mafioso",
+   "char": "ghostlyReaper",
+   "name": "Mafioso",
+   "folder": "mafioso",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/mafioso.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/mafioso/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/mummy",
+   "char": "ghostlyReaper",
+   "name": "Mummy",
+   "folder": "mummy",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/mummy.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/mummy/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/nightmare",
+   "char": "ghostlyReaper",
+   "name": "Nightmare",
+   "folder": "nightmare",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/nightmare.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/nightmare/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/pirate",
+   "char": "ghostlyReaper",
+   "name": "Pirate",
+   "folder": "pirate",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/pirate.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/pirate/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/policeman",
+   "char": "ghostlyReaper",
+   "name": "Policeman",
+   "folder": "policeman",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/policeman.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/policeman/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/samurai",
+   "char": "ghostlyReaper",
+   "name": "Samurai",
+   "folder": "samurai",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/samurai.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/samurai/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/shadow",
+   "char": "ghostlyReaper",
+   "name": "Shadow",
+   "folder": "shadow",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/shadow.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/shadow/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/soulDivider",
+   "char": "ghostlyReaper",
+   "name": "Soul Divider",
+   "folder": "soulDivider",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/soul divider.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/soulDivider/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/standard",
+   "char": "ghostlyReaper",
+   "name": "Standard",
+   "folder": "standard",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/standard.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/standard/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/archive01",
+   "char": "ghostlyReaper",
+   "name": "Archive 01",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/archive-01.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/archive-01.png"
+  },
+  {
+   "id": "ghostlyReaper/archive02",
+   "char": "ghostlyReaper",
+   "name": "Archive 02",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/archive-02.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/archive-02.png"
+  },
+  {
+   "id": "ghostlyReaper/archive03",
+   "char": "ghostlyReaper",
+   "name": "Archive 03",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/archive-03.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/archive-03.png"
+  },
+  {
+   "id": "ghostlyReaper/archive04",
+   "char": "ghostlyReaper",
+   "name": "Archive 04",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/archive-04.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/archive-04.png"
+  },
+  {
+   "id": "ghostlyReaper/archive05",
+   "char": "ghostlyReaper",
+   "name": "Archive 05",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/archive-05.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/archive-05.png"
+  },
+  {
+   "id": "ghostlyReaper/archive06",
+   "char": "ghostlyReaper",
+   "name": "Archive 06",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/archive-06.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/archive-06.png"
+  },
+  {
+   "id": "ghostlyReaper/easter2022",
+   "char": "ghostlyReaper",
+   "name": "Easter2022",
+   "folder": "easter2022",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/easter2022.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/easter2022/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/easter2023",
+   "char": "ghostlyReaper",
+   "name": "Easter2023",
+   "folder": "easter2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/easter2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/easter2023/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/easter2024",
+   "char": "ghostlyReaper",
+   "name": "Easter2024",
+   "folder": "easter2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/easter2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/easter2024/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/easter2025",
+   "char": "ghostlyReaper",
+   "name": "Easter2025",
+   "folder": "easter2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/easter2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/easter2025/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/easter2026",
+   "char": "ghostlyReaper",
+   "name": "Easter2026",
+   "folder": "easter2026",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/easter2026.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/easter2026/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/evilRabbit",
+   "char": "ghostlyReaper",
+   "name": "Evil Rabbit",
+   "folder": "evilRabbit",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/evil-rabbit.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/evilRabbit/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/halloween2021",
+   "char": "ghostlyReaper",
+   "name": "Halloween2021",
+   "folder": "halloween2021",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/halloween2021.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/halloween2021/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/halloween2022",
+   "char": "ghostlyReaper",
+   "name": "Halloween2022",
+   "folder": "halloween2022",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/halloween2022.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/halloween2022/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/halloween2023",
+   "char": "ghostlyReaper",
+   "name": "Halloween2023",
+   "folder": "halloween2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/halloween2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/halloween2023/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/halloween2024",
+   "char": "ghostlyReaper",
+   "name": "Halloween2024",
+   "folder": "halloween2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/halloween2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/halloween2024/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/halloween2025",
+   "char": "ghostlyReaper",
+   "name": "Halloween2025",
+   "folder": "halloween2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/halloween2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/halloween2025/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/halloween2026",
+   "char": "ghostlyReaper",
+   "name": "Halloween2026",
+   "folder": "halloween2026",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/halloween2026.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/halloween2026/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/owl",
+   "char": "ghostlyReaper",
+   "name": "Owl",
+   "folder": "owl",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/owl.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/owl/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/patrick2023",
+   "char": "ghostlyReaper",
+   "name": "Patrick2023",
+   "folder": "patrick2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/patrick2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/patrick2023/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/patrick2024",
+   "char": "ghostlyReaper",
+   "name": "Patrick2024",
+   "folder": "patrick2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/patrick2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/patrick2024/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/patrick2025",
+   "char": "ghostlyReaper",
+   "name": "Patrick2025",
+   "folder": "patrick2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/patrick2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/patrick2025/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/patrick2026",
+   "char": "ghostlyReaper",
+   "name": "Patrick2026",
+   "folder": "patrick2026",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/patrick2026.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/patrick2026/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/xmas2021",
+   "char": "ghostlyReaper",
+   "name": "Xmas2021",
+   "folder": "xmas2021",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/xmas2021.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/xmas2021/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/xmas2022",
+   "char": "ghostlyReaper",
+   "name": "Xmas2022",
+   "folder": "xmas2022",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/xmas2022.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/xmas2022/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/xmas2023",
+   "char": "ghostlyReaper",
+   "name": "Xmas2023",
+   "folder": "xmas2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/xmas2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/xmas2023/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/xmas2024",
+   "char": "ghostlyReaper",
+   "name": "Xmas2024",
+   "folder": "xmas2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/xmas2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/xmas2024/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/xmas2025",
+   "char": "ghostlyReaper",
+   "name": "Xmas2025",
+   "folder": "xmas2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/xmas2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/xmas2025/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghostlyReaper/cyclops",
+   "char": "ghostlyReaper",
+   "name": "Cyclops",
+   "folder": "cyclops",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/cyclops.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/cyclops/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/headless",
+   "char": "ghostlyReaper",
+   "name": "Headless",
+   "folder": "headless",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/headless.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/headless/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/jungleReaper",
+   "char": "ghostlyReaper",
+   "name": "Jungle Reaper",
+   "folder": "jungleReaper",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/jungleReaper.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/jungleReaper/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/miner",
+   "char": "ghostlyReaper",
+   "name": "Miner",
+   "folder": "miner",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/miner.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/miner/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/redMoonReaper",
+   "char": "ghostlyReaper",
+   "name": "Red Moon Reaper",
+   "folder": "redMoonReaper",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/redMoonReaper.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/redMoonReaper/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/ashenApothecary",
+   "char": "ghostlyReaper",
+   "name": "Ashen Apothecary",
+   "folder": "ashenApothecary",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/ashenApothecary.webp",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/ashenApothecary/flying/1.png"
+  },
+  {
+   "id": "ghostlyReaper/thornMargrave",
+   "char": "ghostlyReaper",
+   "name": "Thorn Margrave",
+   "folder": "thornMargrave",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghostly-reaper/thornMargrave.webp",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghostlyReaper/thornMargrave/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/anarchess",
+   "char": "pumpkinGhost",
+   "name": "Anarchess",
+   "folder": "anarchess",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/anarchess.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/anarchess/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/bomb",
+   "char": "pumpkinGhost",
+   "name": "Bomb",
+   "folder": "bomb",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/bomb.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/bomb/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/chef",
+   "char": "pumpkinGhost",
+   "name": "Chef",
+   "folder": "chef",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/chef.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/chef/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/cool",
+   "char": "pumpkinGhost",
+   "name": "Cool",
+   "folder": "cool",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/cool.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/cool/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/cultist",
+   "char": "pumpkinGhost",
+   "name": "Cultist",
+   "folder": "cultist",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/cultist.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/cultist/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/cyborg",
+   "char": "pumpkinGhost",
+   "name": "Cyborg",
+   "folder": "cyborg",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/cyborg.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/cyborg/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/darkmatter",
+   "char": "pumpkinGhost",
+   "name": "Darkmatter",
+   "folder": "darkmatter",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/darkmatter.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/darkmatter/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/demonic",
+   "char": "pumpkinGhost",
+   "name": "Demonic",
+   "folder": "demonic",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/demonic.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/demonic/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/dragonLord",
+   "char": "pumpkinGhost",
+   "name": "Dragon Lord",
+   "folder": "dragonLord",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/dragon Lord.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/dragonLord/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/farmer",
+   "char": "pumpkinGhost",
+   "name": "Farmer",
+   "folder": "farmer",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/farmer.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/farmer/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/frosty",
+   "char": "pumpkinGhost",
+   "name": "Frosty",
+   "folder": "frosty",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/frosty.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/frosty/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/ghostly",
+   "char": "pumpkinGhost",
+   "name": "Ghostly",
+   "folder": "ghostly",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/ghostly.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/ghostly/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/headless",
+   "char": "pumpkinGhost",
+   "name": "Headless",
+   "folder": "headless",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/headless.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/headless/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/hooded",
+   "char": "pumpkinGhost",
+   "name": "Hooded",
+   "folder": "hooded",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/hooded.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/hooded/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/jungle",
+   "char": "pumpkinGhost",
+   "name": "Jungle",
+   "folder": "jungle",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/jungle.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/jungle/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/knight",
+   "char": "pumpkinGhost",
+   "name": "Knight",
+   "folder": "knight",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/knight.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/knight/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/laser",
+   "char": "pumpkinGhost",
+   "name": "Laser",
+   "folder": "laser",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/laser.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/laser/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/leprechaun",
+   "char": "pumpkinGhost",
+   "name": "Leprechaun",
+   "folder": "leprechaun",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/leprechaun.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/leprechaun/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/mummy",
+   "char": "pumpkinGhost",
+   "name": "Mummy",
+   "folder": "mummy",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/mummy.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/mummy/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/nightmare",
+   "char": "pumpkinGhost",
+   "name": "Nightmare",
+   "folder": "nightmare",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/nightmare.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/nightmare/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/ninja",
+   "char": "pumpkinGhost",
+   "name": "Ninja",
+   "folder": "ninja",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/ninja.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/ninja/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/owl",
+   "char": "pumpkinGhost",
+   "name": "Owl",
+   "folder": "owl",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/owl.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/owl/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/pirate",
+   "char": "pumpkinGhost",
+   "name": "Pirate",
+   "folder": "pirate",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/pirate.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/pirate/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/pirate_2",
+   "char": "pumpkinGhost",
+   "name": "Pirate 2",
+   "folder": "pirate_2",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/pirate_2.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/pirate_2/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/policeman",
+   "char": "pumpkinGhost",
+   "name": "Policeman",
+   "folder": "policeman",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/policeman.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/policeman/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/rebellious",
+   "char": "pumpkinGhost",
+   "name": "Rebellious",
+   "folder": "rebellious",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/rebellious.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/rebellious/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/robber",
+   "char": "pumpkinGhost",
+   "name": "Robber",
+   "folder": "robber",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/robber.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/robber/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/samurai",
+   "char": "pumpkinGhost",
+   "name": "Samurai",
+   "folder": "samurai",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/samurai.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/samurai/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/splitFace",
+   "char": "pumpkinGhost",
+   "name": "Split Face",
+   "folder": "splitFace",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/split face.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/splitFace/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/standard",
+   "char": "pumpkinGhost",
+   "name": "Standard",
+   "folder": "standard",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/standard.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/standard/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/waiter",
+   "char": "pumpkinGhost",
+   "name": "Waiter",
+   "folder": "waiter",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/waiter.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/waiter/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/archive01",
+   "char": "pumpkinGhost",
+   "name": "Archive 01",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-01.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-01.png"
+  },
+  {
+   "id": "pumpkinGhost/archive02",
+   "char": "pumpkinGhost",
+   "name": "Archive 02",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-02.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-02.png"
+  },
+  {
+   "id": "pumpkinGhost/archive03",
+   "char": "pumpkinGhost",
+   "name": "Archive 03",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-03.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-03.png"
+  },
+  {
+   "id": "pumpkinGhost/archive04",
+   "char": "pumpkinGhost",
+   "name": "Archive 04",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-04.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-04.png"
+  },
+  {
+   "id": "pumpkinGhost/archive05",
+   "char": "pumpkinGhost",
+   "name": "Archive 05",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-05.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-05.png"
+  },
+  {
+   "id": "pumpkinGhost/archive06",
+   "char": "pumpkinGhost",
+   "name": "Archive 06",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-06.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-06.png"
+  },
+  {
+   "id": "pumpkinGhost/archive07",
+   "char": "pumpkinGhost",
+   "name": "Archive 07",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-07.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-07.png"
+  },
+  {
+   "id": "pumpkinGhost/archive08",
+   "char": "pumpkinGhost",
+   "name": "Archive 08",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-08.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-08.png"
+  },
+  {
+   "id": "pumpkinGhost/archive09",
+   "char": "pumpkinGhost",
+   "name": "Archive 09",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-09.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-09.png"
+  },
+  {
+   "id": "pumpkinGhost/archive10",
+   "char": "pumpkinGhost",
+   "name": "Archive 10",
+   "folder": null,
+   "cdn": false,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-10.png",
+   "thumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/archive-10.png"
+  },
+  {
+   "id": "pumpkinGhost/easter2022",
+   "char": "pumpkinGhost",
+   "name": "Easter2022",
+   "folder": "easter2022",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/easter2022.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/easter2022/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/easter2023",
+   "char": "pumpkinGhost",
+   "name": "Easter2023",
+   "folder": "easter2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/easter2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/easter2023/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/easter2024",
+   "char": "pumpkinGhost",
+   "name": "Easter2024",
+   "folder": "easter2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/easter2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/easter2024/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/easter2025",
+   "char": "pumpkinGhost",
+   "name": "Easter2025",
+   "folder": "easter2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/easter2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/easter2025/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/easter2026",
+   "char": "pumpkinGhost",
+   "name": "Easter2026",
+   "folder": "easter2026",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/easter2026.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/easter2026/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/fallenKnight",
+   "char": "pumpkinGhost",
+   "name": "Fallen Knight",
+   "folder": "fallenKnight",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/fallen-knight.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/fallenKnight/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/halloween2021",
+   "char": "pumpkinGhost",
+   "name": "Halloween2021",
+   "folder": "halloween2021",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/halloween2021.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/halloween2021/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/halloween2022",
+   "char": "pumpkinGhost",
+   "name": "Halloween2022",
+   "folder": "halloween2022",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/halloween2022.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/halloween2022/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/halloween2023",
+   "char": "pumpkinGhost",
+   "name": "Halloween2023",
+   "folder": "halloween2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/halloween2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/halloween2023/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/halloween2024",
+   "char": "pumpkinGhost",
+   "name": "Halloween2024",
+   "folder": "halloween2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/halloween2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/halloween2024/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/halloween2025",
+   "char": "pumpkinGhost",
+   "name": "Halloween2025",
+   "folder": "halloween2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/halloween2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/halloween2025/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/halloween2026",
+   "char": "pumpkinGhost",
+   "name": "Halloween2026",
+   "folder": "halloween2026",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/halloween2026.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/halloween2026/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/halloween2026quest",
+   "char": "pumpkinGhost",
+   "name": "Halloween2026 Quest",
+   "folder": "halloween2026_quest",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/halloween2026-quest.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/halloween2026_quest/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/headless2",
+   "char": "pumpkinGhost",
+   "name": "Headless 2",
+   "folder": "headless_2",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/headless-2.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/headless_2/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/patrick2023",
+   "char": "pumpkinGhost",
+   "name": "Patrick2023",
+   "folder": "patrick2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/patrick2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/patrick2023/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/patrick2024",
+   "char": "pumpkinGhost",
+   "name": "Patrick2024",
+   "folder": "patrick2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/patrick2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/patrick2024/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/patrick2025",
+   "char": "pumpkinGhost",
+   "name": "Patrick2025",
+   "folder": "patrick2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/patrick2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/patrick2025/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/patrick2026",
+   "char": "pumpkinGhost",
+   "name": "Patrick2026",
+   "folder": "patrick2026",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/patrick2026.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/patrick2026/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/phantom",
+   "char": "pumpkinGhost",
+   "name": "Phantom",
+   "folder": "phantom",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/phantom.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/phantom/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/xmas2021",
+   "char": "pumpkinGhost",
+   "name": "Xmas2021",
+   "folder": "xmas2021",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/xmas2021.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/xmas2021/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/xmas2022",
+   "char": "pumpkinGhost",
+   "name": "Xmas2022",
+   "folder": "xmas2022",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/xmas2022.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/xmas2022/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/xmas2023v2",
+   "char": "pumpkinGhost",
+   "name": "Xmas2023v2",
+   "folder": "xmas2023v2",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/xmas2023v2.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/xmas2023v2/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/xmas2024",
+   "char": "pumpkinGhost",
+   "name": "Xmas2024",
+   "folder": "xmas2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/xmas2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/xmas2024/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/xmas2025",
+   "char": "pumpkinGhost",
+   "name": "Xmas2025",
+   "folder": "xmas2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/xmas2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/xmas2025/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/oppressed",
+   "char": "pumpkinGhost",
+   "name": "Oppressed",
+   "folder": "oppressed",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/oppressed.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/oppressed/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/redMoonReaper",
+   "char": "pumpkinGhost",
+   "name": "Red Moon Reaper",
+   "folder": "redMoonReaper",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/redMoonReaper.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/redMoonReaper/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/xmas2023",
+   "char": "pumpkinGhost",
+   "name": "Xmas2023",
+   "folder": "xmas2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/xmas2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/xmas2023/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "pumpkinGhost/anubis",
+   "char": "pumpkinGhost",
+   "name": "Anubis",
+   "folder": "anubis",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/anubis.webp",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/anubis/flying/1.png"
+  },
+  {
+   "id": "pumpkinGhost/ravenOracle",
+   "char": "pumpkinGhost",
+   "name": "Raven Oracle",
+   "folder": "ravenOracle",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/pumpkin-ghost/ravenOracle.webp",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/pumpkinGhost/ravenOracle/flying/1.png"
+  },
+  {
+   "id": "ghost/cultist",
+   "char": "ghost",
+   "name": "Cultist",
+   "folder": "cultist",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/cultist.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/cultist/flying/1.png"
+  },
+  {
+   "id": "ghost/cyborg",
+   "char": "ghost",
+   "name": "Cyborg",
+   "folder": "cyborg",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/cyborg.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/cyborg/flying/1.png"
+  },
+  {
+   "id": "ghost/dapper",
+   "char": "ghost",
+   "name": "Dapper",
+   "folder": "dapper",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/dapper.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/dapper/flying/1.png"
+  },
+  {
+   "id": "ghost/demon",
+   "char": "ghost",
+   "name": "Demon",
+   "folder": "demon",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/demon.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/demon/flying/1.png"
+  },
+  {
+   "id": "ghost/dragonLord",
+   "char": "ghost",
+   "name": "Dragon Lord",
+   "folder": "dragonLord",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/dragon-lord.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/dragonLord/flying/1.png"
+  },
+  {
+   "id": "ghost/easter2022",
+   "char": "ghost",
+   "name": "Easter2022",
+   "folder": "easter2022",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/easter2022.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/easter2022/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/easter2023",
+   "char": "ghost",
+   "name": "Easter2023",
+   "folder": "easter2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/easter2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/easter2023/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/easter2024",
+   "char": "ghost",
+   "name": "Easter2024",
+   "folder": "easter2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/easter2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/easter2024/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/easter2025",
+   "char": "ghost",
+   "name": "Easter2025",
+   "folder": "easter2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/easter2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/easter2025/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/easter2026",
+   "char": "ghost",
+   "name": "Easter2026",
+   "folder": "easter2026",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/easter2026.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/easter2026/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/easter2026free",
+   "char": "ghost",
+   "name": "Easter2026 Free",
+   "folder": "easter2026_free",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/easter2026-free.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/easter2026_free/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/enamored",
+   "char": "ghost",
+   "name": "Enamored",
+   "folder": "enamored",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/enamored.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/enamored/flying/1.png"
+  },
+  {
+   "id": "ghost/fallenKnight",
+   "char": "ghost",
+   "name": "Fallen Knight",
+   "folder": "fallenKnight",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/fallen-knight.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/fallenKnight/flying/1.png"
+  },
+  {
+   "id": "ghost/halloween2021",
+   "char": "ghost",
+   "name": "Halloween2021",
+   "folder": "halloween2021",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/halloween2021.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/halloween2021/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/halloween2022",
+   "char": "ghost",
+   "name": "Halloween2022",
+   "folder": "halloween2022",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/halloween2022.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/halloween2022/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/halloween2023",
+   "char": "ghost",
+   "name": "Halloween2023",
+   "folder": "halloween2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/halloween2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/halloween2023/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/halloween2024",
+   "char": "ghost",
+   "name": "Halloween2024",
+   "folder": "halloween2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/halloween2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/halloween2024/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/halloween2025",
+   "char": "ghost",
+   "name": "Halloween2025",
+   "folder": "halloween2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/halloween2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/halloween2025/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/halloween2026",
+   "char": "ghost",
+   "name": "Halloween2026",
+   "folder": "halloween2026",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/halloween2026.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/halloween2026/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/ice",
+   "char": "ghost",
+   "name": "Ice",
+   "folder": "ice",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/ice.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/ice/flying/1.png"
+  },
+  {
+   "id": "ghost/laser",
+   "char": "ghost",
+   "name": "Laser",
+   "folder": "laser",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/laser.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/laser/flying/1.png"
+  },
+  {
+   "id": "ghost/leprechaun",
+   "char": "ghost",
+   "name": "Leprechaun",
+   "folder": "leprechaun",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/leprechaun.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/leprechaun/flying/1.png"
+  },
+  {
+   "id": "ghost/lunarPriestess",
+   "char": "ghost",
+   "name": "Lunar Priestess",
+   "folder": "lunarPriestess",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/lunar-priestess.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/lunarPriestess/flying/1.png"
+  },
+  {
+   "id": "ghost/mummy",
+   "char": "ghost",
+   "name": "Mummy",
+   "folder": "mummy",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/mummy.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/mummy/flying/1.png"
+  },
+  {
+   "id": "ghost/nightmare",
+   "char": "ghost",
+   "name": "Nightmare",
+   "folder": "nightmare",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/nightmare.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/nightmare/flying/1.png"
+  },
+  {
+   "id": "ghost/owl",
+   "char": "ghost",
+   "name": "Owl",
+   "folder": "owl",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/owl.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/owl/flying/1.png"
+  },
+  {
+   "id": "ghost/patrick2023",
+   "char": "ghost",
+   "name": "Patrick2023",
+   "folder": "patrick2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/patrick2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/patrick2023/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/patrick2024",
+   "char": "ghost",
+   "name": "Patrick2024",
+   "folder": "patrick2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/patrick2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/patrick2024/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/patrick2025",
+   "char": "ghost",
+   "name": "Patrick2025",
+   "folder": "patrick2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/patrick2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/patrick2025/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/patrick2026",
+   "char": "ghost",
+   "name": "Patrick2026",
+   "folder": "patrick2026",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/patrick2026.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/patrick2026/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/pirate",
+   "char": "ghost",
+   "name": "Pirate",
+   "folder": "pirate",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/pirate.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/pirate/flying/1.png"
+  },
+  {
+   "id": "ghost/police",
+   "char": "ghost",
+   "name": "Police",
+   "folder": "police",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/police.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/police/flying/1.png"
+  },
+  {
+   "id": "ghost/pureSoul",
+   "char": "ghost",
+   "name": "Pure Soul",
+   "folder": "pureSoul",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/pure-soul.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/pureSoul/flying/1.png"
+  },
+  {
+   "id": "ghost/samurai",
+   "char": "ghost",
+   "name": "Samurai",
+   "folder": "samurai",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/samurai.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/samurai/flying/1.png"
+  },
+  {
+   "id": "ghost/screamingGhost",
+   "char": "ghost",
+   "name": "Screaming Ghost",
+   "folder": "screamingGhost",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/screaming-ghost.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/screamingGhost/flying/1.png"
+  },
+  {
+   "id": "ghost/shadow",
+   "char": "ghost",
+   "name": "Shadow",
+   "folder": "shadow",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/shadow.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/shadow/flying/1.png"
+  },
+  {
+   "id": "ghost/shark",
+   "char": "ghost",
+   "name": "Shark",
+   "folder": "shark",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/shark.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/shark/flying/1.png"
+  },
+  {
+   "id": "ghost/standard",
+   "char": "ghost",
+   "name": "Standard",
+   "folder": "standard",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/standard.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/standard/flying/1.png"
+  },
+  {
+   "id": "ghost/toxic",
+   "char": "ghost",
+   "name": "Toxic",
+   "folder": "toxic",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/toxic.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/toxic/flying/1.png"
+  },
+  {
+   "id": "ghost/witch",
+   "char": "ghost",
+   "name": "Witch",
+   "folder": "witch",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/witch.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/witch/flying/1.png"
+  },
+  {
+   "id": "ghost/xmas2021",
+   "char": "ghost",
+   "name": "Xmas2021",
+   "folder": "xmas2021",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/xmas2021.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/xmas2021/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/xmas2022",
+   "char": "ghost",
+   "name": "Xmas2022",
+   "folder": "xmas2022",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/xmas2022.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/xmas2022/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/xmas2023v2",
+   "char": "ghost",
+   "name": "Xmas2023v2",
+   "folder": "xmas2023v2",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/xmas2023v2.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/xmas2023v2/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/xmas2024",
+   "char": "ghost",
+   "name": "Xmas2024",
+   "folder": "xmas2024",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/xmas2024.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/xmas2024/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/xmas2025",
+   "char": "ghost",
+   "name": "Xmas2025",
+   "folder": "xmas2025",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/xmas2025.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/xmas2025/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/xmas20252",
+   "char": "ghost",
+   "name": "Xmas2025 2",
+   "folder": "xmas2025_2",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/xmas2025-2.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/xmas2025_2/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/demonic",
+   "char": "ghost",
+   "name": "Demonic",
+   "folder": "demonic",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/demonic.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/demonic/flying/1.png"
+  },
+  {
+   "id": "ghost/earthlyGhost",
+   "char": "ghost",
+   "name": "Earthly Ghost",
+   "folder": "earthlyGhost",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/earthlyGhost.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/earthlyGhost/flying/1.png"
+  },
+  {
+   "id": "ghost/headless",
+   "char": "ghost",
+   "name": "Headless",
+   "folder": "headless",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/headless.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/headless/flying/1.png"
+  },
+  {
+   "id": "ghost/redMoonGhost",
+   "char": "ghost",
+   "name": "Red Moon Ghost",
+   "folder": "redMoonGhost",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/redMoonGhost.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/redMoonGhost/flying/1.png"
+  },
+  {
+   "id": "ghost/xmas2023",
+   "char": "ghost",
+   "name": "Xmas2023",
+   "folder": "xmas2023",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/xmas2023.png",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/xmas2023/flying/1.png",
+   "event": true
+  },
+  {
+   "id": "ghost/arcticOracle",
+   "char": "ghost",
+   "name": "Arctic Oracle",
+   "folder": "arcticOracle",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/arcticOracle.webp",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/arcticOracle/flying/1.png"
+  },
+  {
+   "id": "ghost/emberWeaver",
+   "char": "ghost",
+   "name": "Ember Weaver",
+   "folder": "emberWeaver",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/emberWeaver.webp",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/emberWeaver/flying/1.png"
+  },
+  {
+   "id": "ghost/mossGuardian",
+   "char": "ghost",
+   "name": "Moss Guardian",
+   "folder": "mossGuardian",
+   "cdn": true,
+   "fallbackThumb": "https://flamedragonhub.pages.dev/assets/skins/ghost/mossGuardian.webp",
+   "thumb": "https://cdn.eu.evoworld.io/sprites/characters/ghost/mossGuardian/flying/1.png"
+  }
+ ],
+ "effects": [
+  {
+   "id": "bat_swarm",
+   "name": "Bat Swarm",
+   "kind": "kill",
+   "path": "/sprites/effects/kill/bat_swarm/",
+   "frames": 16,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/effects/kill/bat_swarm/1.png"
+  },
+  {
+   "id": "bone_burst",
+   "name": "Bone Burst",
+   "kind": "kill",
+   "path": "/sprites/effects/kill/bone_burst/",
+   "frames": 15,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/effects/kill/bone_burst/1.png"
+  },
+  {
+   "id": "chomp_snap",
+   "name": "Chomp Snap",
+   "kind": "kill",
+   "path": "/sprites/effects/kill/chomp_snap/",
+   "frames": 13,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/effects/kill/chomp_snap/1.png"
+  },
+  {
+   "id": "dust",
+   "name": "Dust",
+   "kind": "kill",
+   "path": "/sprites/effects/kill/dust/",
+   "frames": 3,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/effects/kill/dust/1.png"
+  },
+  {
+   "id": "exploding_nova",
+   "name": "Exploding Nova",
+   "kind": "kill",
+   "path": "/sprites/effects/kill/exploding_nova/",
+   "frames": 10,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/effects/kill/exploding_nova/1.png"
+  },
+  {
+   "id": "exploding_skull",
+   "name": "Exploding Skull",
+   "kind": "kill",
+   "path": "/sprites/effects/kill/exploding_skull/",
+   "frames": 14,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/effects/kill/exploding_skull/1.png"
+  },
+  {
+   "id": "heart_break",
+   "name": "Heart Break",
+   "kind": "kill",
+   "path": "/sprites/effects/kill/heart_break/",
+   "frames": 14,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/effects/kill/heart_break/1.png"
+  },
+  {
+   "id": "confetti_pop",
+   "name": "Confetti Pop",
+   "kind": "lvlup",
+   "path": "/sprites/effects/lvlup/confetti_pop/",
+   "frames": 15,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/effects/lvlup/confetti_pop/1.png"
+  },
+  {
+   "id": "fireworks_double",
+   "name": "Double Fireworks",
+   "kind": "lvlup",
+   "path": "/sprites/effects/lvlup/fireworks_double/",
+   "frames": 12,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/effects/lvlup/fireworks_double/1.png"
+  },
+  {
+   "id": "fireworks",
+   "name": "Fireworks",
+   "kind": "lvlup",
+   "path": "/sprites/effects/lvlup/fireworks/",
+   "frames": 10,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/effects/lvlup/fireworks/1.png"
+  },
+  {
+   "id": "leaf_vortex",
+   "name": "Leaf Vortex",
+   "kind": "lvlup",
+   "path": "/sprites/effects/lvlup/leaf_vortex/",
+   "frames": 19,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/effects/lvlup/leaf_vortex/1.png"
+  },
+  {
+   "id": "level_up_pop",
+   "name": "Level Up Pop",
+   "kind": "lvlup",
+   "path": "/sprites/effects/lvlup/level_up_pop/",
+   "frames": 15,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/effects/lvlup/level_up_pop/1.png"
+  },
+  {
+   "id": "pixel_ascend",
+   "name": "Pixel Ascend",
+   "kind": "lvlup",
+   "path": "/sprites/effects/lvlup/pixel_ascend/",
+   "frames": 15,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/effects/lvlup/pixel_ascend/1.png"
+  },
+  {
+   "id": "stars",
+   "name": "Stars",
+   "kind": "lvlup",
+   "path": "/sprites/effects/lvlup/stars/",
+   "frames": 19,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/effects/lvlup/stars/1.png"
+  },
+  {
+   "id": "thunderbolt",
+   "name": "Thunderbolt",
+   "kind": "lvlup",
+   "path": "/sprites/effects/lvlup/thunderbolt/",
+   "frames": 16,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/effects/lvlup/thunderbolt/1.png"
+  }
+ ],
+ "pets": [
+  {
+   "id": 1,
+   "frames": 8,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/1/1.png"
+  },
+  {
+   "id": 2,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/2/1.png"
+  },
+  {
+   "id": 3,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/3/1.png"
+  },
+  {
+   "id": 4,
+   "frames": 8,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/4/1.png"
+  },
+  {
+   "id": 5,
+   "frames": 5,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/5/1.png"
+  },
+  {
+   "id": 6,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/6/1.png"
+  },
+  {
+   "id": 7,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/7/1.png"
+  },
+  {
+   "id": 8,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/8/1.png"
+  },
+  {
+   "id": 9,
+   "frames": 8,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/9/1.png"
+  },
+  {
+   "id": 10,
+   "frames": 8,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/10/1.png"
+  },
+  {
+   "id": 11,
+   "frames": 8,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/11/1.png"
+  },
+  {
+   "id": 12,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/12/1.png"
+  },
+  {
+   "id": 13,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/13/1.png"
+  },
+  {
+   "id": 14,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/14/1.png"
+  },
+  {
+   "id": 15,
+   "frames": 6,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/15/1.png"
+  },
+  {
+   "id": 16,
+   "frames": 5,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/16/1.png"
+  },
+  {
+   "id": 17,
+   "frames": 5,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/17/1.png"
+  },
+  {
+   "id": 18,
+   "frames": 5,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/18/1.png"
+  },
+  {
+   "id": 19,
+   "frames": 2,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/19/1.png"
+  },
+  {
+   "id": 20,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/20/1.png"
+  },
+  {
+   "id": 21,
+   "frames": 5,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/21/1.png"
+  },
+  {
+   "id": 22,
+   "frames": 10,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/22/1.png"
+  },
+  {
+   "id": 23,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/23/1.png"
+  },
+  {
+   "id": 24,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/24/1.png"
+  },
+  {
+   "id": 25,
+   "frames": 8,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/25/1.png"
+  },
+  {
+   "id": 26,
+   "frames": 5,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/26/1.png"
+  },
+  {
+   "id": 27,
+   "frames": 5,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/27/1.png"
+  },
+  {
+   "id": 28,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/28/1.png"
+  },
+  {
+   "id": 29,
+   "frames": 3,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/29/1.png"
+  },
+  {
+   "id": 30,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/30/1.png"
+  },
+  {
+   "id": 31,
+   "frames": 6,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/31/1.png"
+  },
+  {
+   "id": 32,
+   "frames": 6,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/32/1.png"
+  },
+  {
+   "id": 33,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/33/1.png"
+  },
+  {
+   "id": 34,
+   "frames": 12,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/34/1.png"
+  },
+  {
+   "id": 35,
+   "frames": 5,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/35/1.png"
+  },
+  {
+   "id": 36,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/36/1.png"
+  },
+  {
+   "id": 37,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/37/1.png"
+  },
+  {
+   "id": 38,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/38/1.png"
+  },
+  {
+   "id": 39,
+   "frames": 5,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/39/1.png"
+  },
+  {
+   "id": 40,
+   "frames": 8,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/40/1.png"
+  },
+  {
+   "id": 41,
+   "frames": 4,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/41/1.png"
+  },
+  {
+   "id": 42,
+   "frames": 5,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/pets/42/1.png"
+  }
+ ],
+ "tombstones": [
+  {
+   "id": "azazel",
+   "name": "Azazel",
+   "frames": 7,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/tombstones/azazel/1.png"
+  },
+  {
+   "id": "brokenHeart",
+   "name": "Broken Heart",
+   "frames": 10,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/tombstones/brokenHeart/1.png"
+  },
+  {
+   "id": "coffin",
+   "name": "Coffin",
+   "frames": 10,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/tombstones/coffin/1.png"
+  },
+  {
+   "id": "demonic",
+   "name": "Demonic",
+   "frames": 9,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/tombstones/demonic/1.png"
+  },
+  {
+   "id": "flowers",
+   "name": "Flowers",
+   "frames": 7,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/tombstones/flowers/1.png"
+  },
+  {
+   "id": "kitsune",
+   "name": "Kitsune",
+   "frames": 8,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/tombstones/kitsune/1.png"
+  },
+  {
+   "id": "phoenix",
+   "name": "Phoenix",
+   "frames": 14,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/tombstones/phoenix/1.png"
+  },
+  {
+   "id": "pixel",
+   "name": "Pixel",
+   "frames": 6,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/tombstones/pixel/1.png"
+  },
+  {
+   "id": "skeleton",
+   "name": "Skeleton",
+   "frames": 10,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/tombstones/skeleton/1.png"
+  },
+  {
+   "id": "stone",
+   "name": "Stone",
+   "frames": 9,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/tombstones/stone/1.png"
+  },
+  {
+   "id": "sweetSoul",
+   "name": "Sweet Soul",
+   "frames": 10,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/tombstones/sweetSoul/1.png"
+  },
+  {
+   "id": "talos",
+   "name": "Talos",
+   "frames": 13,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/tombstones/talos/1.png"
+  },
+  {
+   "id": "wooden",
+   "name": "Wooden",
+   "frames": 9,
+   "thumb": "https://cdn.eu.evoworld.io/sprites/tombstones/wooden/1.png"
+  }
+ ]
+}

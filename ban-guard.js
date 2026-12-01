@@ -24,7 +24,7 @@ function showModerationNotice(message) {
     notice = document.createElement("div");
     notice.id = "fdh-account-access-notice";
     notice.setAttribute("role", "status");
-    notice.style.cssText = "position:fixed;z-index:1000001;top:14px;left:50%;transform:translateX(-50%);width:min(520px,calc(100% - 28px));padding:14px 17px;border:1px solid rgba(239,194,105,.55);border-radius:13px;background:rgba(24,17,8,.97);color:#ffe4aa;box-shadow:0 12px 35px #0009;font:700 13px/1.6 Arial,sans-serif;text-align:center";
+    notice.style.cssText = "position:fixed;z-index:1000001;top:14px;left:50%;transform:translateX(-50%);width:min(520px,calc(100% - 28px));padding:14px 17px;border:1px solid rgba(255, 77, 90, .55);border-radius:13px;background:rgba(18, 10, 28, .97);color:#c9a9ff;box-shadow:0 12px 35px #0009;font:700 13px/1.6 Arial,sans-serif;text-align:center";
     document.body.appendChild(notice);
   }
   notice.textContent = message;

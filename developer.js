@@ -1126,7 +1126,7 @@ async function loadPublicReviewsAdmin() {
       const rating = document.createElement("span");
       const score = Math.max(1, Math.min(5, Number(data.rating) || 1));
       rating.textContent = "★".repeat(score) + "☆".repeat(5-score);
-      rating.style.color = "#f4d27a";
+      rating.style.color = "#c9a9ff";
       head.append(author, rating);
       const comment = document.createElement("p");
       comment.className = "muted";

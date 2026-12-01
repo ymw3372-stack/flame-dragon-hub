@@ -14,34 +14,34 @@
   <style>
     .account-page{max-width:1040px;margin:38px auto;padding:18px}
     .account-layout{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:20px;align-items:start}
-    .account-profile-card{padding:26px;color:#f8fafc;background:linear-gradient(145deg,#171b27,#10121b);border:1px solid rgba(255,138,36,.42);border-radius:24px;box-shadow:0 14px 42px rgba(0,0,0,.25);text-align:center}
-    .account-profile-card h2{margin:0 0 8px;color:#ffb16e}
-    .account-profile-card .profile-avatar{width:112px;height:112px;margin:18px auto 12px;border-radius:50%;border:2px solid #ff963d;display:flex;align-items:center;justify-content:center;font-size:54px;background-color:rgba(255,150,61,.12);background-position:center;background-size:cover;background-repeat:no-repeat;overflow:hidden}
+    .account-profile-card{padding:26px;color:#f8fafc;background:linear-gradient(145deg,#171b27,#10121b);border:1px solid rgba(255, 77, 90, .42);border-radius:24px;box-shadow:0 14px 42px rgba(0,0,0,.25);text-align:center}
+    .account-profile-card h2{margin:0 0 8px;color:#c9a9ff}
+    .account-profile-card .profile-avatar{width:112px;height:112px;margin:18px auto 12px;border-radius:50%;border:2px solid #ff4d5a;display:flex;align-items:center;justify-content:center;font-size:54px;background-color:rgba(255, 77, 90, .12);background-position:center;background-size:cover;background-repeat:no-repeat;overflow:hidden}
     .account-profile-card .avatar-options{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:7px;margin:14px 0}
-    .account-profile-card .avatar-options button{min-width:40px;min-height:38px;border:1px solid rgba(255,150,61,.4);border-radius:10px;background:rgba(255,150,61,.1);color:white;cursor:pointer;font-size:20px}
-    .account-profile-card .upload-avatar{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 12px;border:1px solid rgba(255,150,61,.45);border-radius:10px;background:rgba(255,150,61,.12);color:#ffcf9e;cursor:pointer;font-size:13px}
+    .account-profile-card .avatar-options button{min-width:40px;min-height:38px;border:1px solid rgba(255, 77, 90, .4);border-radius:10px;background:rgba(255, 77, 90, .1);color:white;cursor:pointer;font-size:20px}
+    .account-profile-card .upload-avatar{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 12px;border:1px solid rgba(255, 77, 90, .45);border-radius:10px;background:rgba(255, 77, 90, .12);color:#c9a9ff;cursor:pointer;font-size:13px}
     .account-profile-card .upload-avatar input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
     .account-profile-card .profile-info p,.account-profile-card .profile-hint{color:#b8becb;font-size:13px}
-    .account-profile-card .profile-button{margin-top:8px;padding:10px 15px;border:1px solid rgba(255,150,61,.4);border-radius:11px;color:#ffcf9e;background:rgba(255,150,61,.1);cursor:pointer}
+    .account-profile-card .profile-button{margin-top:8px;padding:10px 15px;border:1px solid rgba(255, 77, 90, .4);border-radius:11px;color:#c9a9ff;background:rgba(255, 77, 90, .1);cursor:pointer}
     .account-profile-stats{margin-top:20px;padding-top:15px;border-top:1px solid rgba(255,255,255,.1);color:#cbd5e1}
-    .account-profile-stats strong{display:block;color:#ffb16e;font-size:24px}
-    .account-back{display:inline-block;margin:0 0 18px;padding:10px 16px;color:#ffb16e;background:rgba(255,138,36,.09);border:1px solid rgba(255,138,36,.35);border-radius:14px;text-decoration:none}
+    .account-profile-stats strong{display:block;color:#c9a9ff;font-size:24px}
+    .account-back{display:inline-block;margin:0 0 18px;padding:10px 16px;color:#c9a9ff;background:rgba(255, 77, 90, .09);border:1px solid rgba(255, 77, 90, .35);border-radius:14px;text-decoration:none}
     .account-page{max-width:1100px}
-    .account-section-label{margin:0 0 16px;color:#ffb16e;font-size:22px;font-weight:800;text-align:left}
+    .account-section-label{margin:0 0 16px;color:#c9a9ff;font-size:22px;font-weight:800;text-align:left}
     .account-profile-card,.account-card{min-width:0}
-    .account-card{padding:26px;color:#f8fafc;background:linear-gradient(145deg,#171b27,#10121b);border:1px solid rgba(255,138,36,.42);border-radius:24px;box-shadow:0 14px 42px rgba(0,0,0,.25);text-align:left}
-    .account-card h1{margin:0 0 10px;color:#ffb16e;font-size:28px}
+    .account-card{padding:26px;color:#f8fafc;background:linear-gradient(145deg,#171b27,#10121b);border:1px solid rgba(255, 77, 90, .42);border-radius:24px;box-shadow:0 14px 42px rgba(0,0,0,.25);text-align:left}
+    .account-card h1{margin:0 0 10px;color:#c9a9ff;font-size:28px}
     .account-card .account-subtitle{color:#b8becb;line-height:1.6}
-    .account-card label{display:block;margin:16px 0 7px;color:#e7d9d0;font-size:13px;font-weight:700}
-    .account-card input[type=email],.account-card input[type=password]{display:block;width:100%;min-height:44px;padding:11px 13px;border:1px solid rgba(255,150,61,.3);border-radius:10px;background:#0c1019;color:#fff;outline:none}
-    .account-card input:focus{border-color:#ff963d;box-shadow:0 0 0 3px rgba(255,150,61,.12)}
-    .account-card button{width:100%;min-height:43px;margin-top:11px;padding:10px 14px;border:1px solid rgba(255,150,61,.4);border-radius:10px;background:rgba(255,150,61,.12);color:#ffcf9e;font-weight:700;cursor:pointer}
+    .account-card label{display:block;margin:16px 0 7px;color:#c9a9ff;font-size:13px;font-weight:700}
+    .account-card input[type=email],.account-card input[type=password]{display:block;width:100%;min-height:44px;padding:11px 13px;border:1px solid rgba(255, 77, 90, .3);border-radius:10px;background:#0c1019;color:#fff;outline:none}
+    .account-card input:focus{border-color:#ff4d5a;box-shadow:0 0 0 3px rgba(255, 77, 90, .12)}
+    .account-card button{width:100%;min-height:43px;margin-top:11px;padding:10px 14px;border:1px solid rgba(255, 77, 90, .4);border-radius:10px;background:rgba(255, 77, 90, .12);color:#c9a9ff;font-weight:700;cursor:pointer}
     .account-card .account-primary{background:linear-gradient(100deg,#e65b27,#b82d45);border-color:#ff8b52;color:white}
     .account-card .account-google{background:#f7f7f7;color:#252525;border-color:#ddd}
     .account-card .account-forgot{background:transparent;border-color:transparent;text-decoration:underline}
-    #authStatus{padding:12px;border-radius:10px;background:rgba(255,150,61,.08);color:#ffd2a8;line-height:1.5}
+    #authStatus{padding:12px;border-radius:10px;background:rgba(255, 77, 90, .08);color:#c9a9ff;line-height:1.5}
     .upload-avatar{cursor:pointer}
-    #avatarUpload{display:block;width:100%;max-width:260px;margin:8px auto;color:#d8c4b6;font-size:12px}
+    #avatarUpload{display:block;width:100%;max-width:260px;margin:8px auto;color:#c9a9ff;font-size:12px}
     @media(max-width:760px){.account-layout{grid-template-columns:1fr}.account-page{margin:18px auto;padding:14px}.account-card{padding:20px}}
   
         .settings-grid {
@@ -204,7 +204,7 @@
     .account-login-help ul{margin:8px 0;padding-left:20px}
     .account-login-help li{margin:7px 0}
     .account-login-help strong{color:#ffb5bd}
-    .account-login-help em{color:#ffd0a8;font-style:normal}
+    .account-login-help em{color:#c9a9ff;font-style:normal}
     .account-login-help .account-help-note{margin:9px 0 0;color:#b8aab8;font-size:12px}
   </style>
 
@@ -222,13 +222,13 @@ body::after{content:"";display:block!important;position:fixed;inset:-30%;z-index
 </style>
 <style>
 .account-login-help{margin:18px 0}
-.login-help-card{display:flex;align-items:center;gap:14px;width:100%;padding:15px 17px;border:1px solid rgba(255,138,36,.38);border-radius:15px;background:linear-gradient(115deg,rgba(255,80,60,.12),rgba(70,70,160,.12));color:#fff;text-decoration:none;transition:transform .2s,border-color .2s,background .2s;cursor:pointer}
-.login-help-card:hover{transform:translateY(-2px);border-color:rgba(255,190,100,.8);background:linear-gradient(115deg,rgba(255,80,60,.19),rgba(70,70,160,.18))}
+.login-help-card{display:flex;align-items:center;gap:14px;width:100%;padding:15px 17px;border:1px solid rgba(255, 77, 90, .38);border-radius:15px;background:linear-gradient(115deg,rgba(255,80,60,.12),rgba(70,70,160,.12));color:#fff;text-decoration:none;transition:transform .2s,border-color .2s,background .2s;cursor:pointer}
+.login-help-card:hover{transform:translateY(-2px);border-color:rgba(255, 77, 90, .8);background:linear-gradient(115deg,rgba(255,80,60,.19),rgba(70,70,160,.18))}
 .login-help-card-icon{display:grid;place-items:center;flex:0 0 42px;width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,#ff634f,#a52d72);font-size:25px;font-weight:900;box-shadow:0 5px 18px #ff3d5533}
 .login-help-card-copy{display:flex;flex-direction:column;gap:4px;min-width:0}
-.login-help-card-copy strong{color:#ffe0a8;font-size:16px}
+.login-help-card-copy strong{color:#c9a9ff;font-size:16px}
 .login-help-card-copy small{color:#c9bdca;font-size:12px;line-height:1.5}
-.login-help-card-arrow{margin-left:auto;color:#ffd18c;font-size:24px}
+.login-help-card-arrow{margin-left:auto;color:#c9a9ff;font-size:24px}
 @media(prefers-reduced-motion:reduce){.login-help-card{transition:none}}
 </style>
 
@@ -248,6 +248,7 @@ body::after{content:"";display:block!important;position:fixed;inset:-30%;z-index
       <a href="settings.html">Settings</a>
       <a href="account.html" class="active" aria-current="page">Account</a>
         <a href="contact.html">Contact</a>
+        <a href="legal.html">Legal</a>
         <a href="developer.html" class="developer-link" title="Owner access">✦ Developer</a>
   </nav>
   </header>

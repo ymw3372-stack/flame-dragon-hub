@@ -1,6 +1,6 @@
 {
-  "latestVersion": "3.2.0",
-  "minimumVersion": "1.7.0",
-  "downloadUrl": "https://github.com/ymw3372-stack/flame-dragon-hub/releases/download/3.2.0/FLAME_DRAGON_HUB_Extension_v3.2.0.1.zip",
-  "message": "FLAME DRAGON HUB v3.2.0 is available. The extension includes enhanced Effects and all new Skins. Download the ZIP, extract it, and load the extracted folder in Chrome."
+  "latestVersion": "3.3.0",
+  "minimumVersion": "3.3.0",
+  "downloadUrl": "https://flamedragonhub.pages.dev/downloads/FLAME_DRAGON_SKINS_EFFECTS_v3.3.0.zip",
+  "message": "FLAME DRAGON HUB 3.3.0 is one extension: SKINS & EFFECTS (skins, pets, tombstones, level-up and kill effects). It updates its catalog automatically — no reinstall for new skins."
 }

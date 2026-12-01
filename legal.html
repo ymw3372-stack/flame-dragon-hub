@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="apple-touch-icon" href="/assets/logo.png">
+  <meta name="theme-color" content="#04030a">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Legal — Privacy, Security &amp; Terms · FLAME DRAGON HUB</title>
+  <meta name="description" content="FLAME DRAGON HUB legal page: privacy policy, security, terms of service, disclaimer, cookies and local storage, and contact information.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="motion.css">
+  <style>
+    /* Legal page — FLAME DRAGON identity (black, fire red, dark violet). */
+    :root {
+      --lg-ink: #04030a;
+      --lg-ink-2: #0a0714;
+      --lg-panel: rgba(18, 11, 32, .72);
+      --lg-fire: #ff2d3f;
+      --lg-fire-2: #ff6b4a;
+      --lg-violet: #7c3aed;
+      --lg-violet-2: #a855f7;
+      --lg-violet-3: #c084fc;
+      --lg-text: #f4f0ff;
+      --lg-text-2: #b3a8cc;
+      --lg-text-3: #837a9c;
+      --lg-line: rgba(168, 85, 247, .22);
+      --lg-line-fire: rgba(255, 45, 63, .38);
+      --lg-ease: cubic-bezier(.22, .61, .36, 1);
+      --lg-spring: cubic-bezier(.34, 1.56, .64, 1);
+    }
+
+    body.legal-page {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(closest-side, rgba(255, 45, 63, .16), transparent 70%) 8% 4% / 60% 60% no-repeat,
+        radial-gradient(closest-side, rgba(124, 58, 237, .22), transparent 70%) 92% 18% / 62% 62% no-repeat,
+        radial-gradient(closest-side, rgba(168, 85, 247, .14), transparent 70%) 50% 112% / 70% 60% no-repeat,
+        linear-gradient(160deg, #04030a 0%, #0a0714 45%, #04030a 100%);
+      color: var(--lg-text);
+      font-family: Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+      text-align: left;
+      overflow-x: hidden;
+    }
+    body.legal-page::before {
+      content: '';
+      position: fixed; inset: 0; z-index: 0; pointer-events: none;
+      background-image:
+        linear-gradient(rgba(168, 85, 247, .07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 45, 63, .06) 1px, transparent 1px);
+      background-size: 30px 30px;
+      -webkit-mask-image: radial-gradient(120% 80% at 50% 0%, #000 18%, transparent 76%);
+      mask-image: radial-gradient(120% 80% at 50% 0%, #000 18%, transparent 76%);
+      animation: lgGrid 10s ease-in-out infinite alternate;
+    }
+    @keyframes lgGrid { from { opacity: .5; } to { opacity: 1; } }
+
+    .legal-progress {
+      position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+      z-index: 60;
+      background: linear-gradient(90deg, var(--lg-fire), var(--lg-violet-2));
+      box-shadow: 0 0 14px rgba(255, 45, 63, .8);
+      transition: width .12s linear;
+    }
+
+    .legal-wrap { position: relative; z-index: 1; max-width: 1120px; margin: 0 auto; padding: 0 20px 80px; }
+
+    .legal-hero { padding: 54px 0 26px; }
+    .legal-eyebrow {
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 6px 12px; border-radius: 999px;
+      font-size: 10px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase;
+      color: var(--lg-violet-3);
+      border: 1px solid var(--lg-line);
+      background: rgba(168, 85, 247, .12);
+    }
+    .legal-eyebrow::before {
+      content: ''; width: 6px; height: 6px; border-radius: 50%;
+      background: var(--lg-fire); box-shadow: 0 0 10px var(--lg-fire);
+      animation: lgPulse 2s ease-in-out infinite;
+    }
+    @keyframes lgPulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
+
+    .legal-hero h1 {
+      margin: 16px 0 10px;
+      font-size: clamp(34px, 6vw, 62px);
+      line-height: 1.02;
+      letter-spacing: -.03em;
+      font-weight: 800;
+      background: linear-gradient(112deg, #ffffff 2%, #ff8b98 16%, #ff2d3f 34%, #c084fc 62%, #7c3aed 84%, #ffffff 99%);
+      background-size: 220% 100%;
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      animation: lgSheen 9s ease-in-out infinite;
+    }
+    @keyframes lgSheen { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+    .legal-hero p { max-width: 62ch; color: var(--lg-text-2); font-size: 15px; line-height: 1.65; margin: 0; }
+
+    .legal-meta {
+      display: flex; flex-wrap: wrap; gap: 10px 22px;
+      margin-top: 22px; font-size: 12px; color: var(--lg-text-3);
+    }
+    .legal-meta b { color: var(--lg-text); font-weight: 700; }
+
+    .legal-layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 34px; align-items: start; }
+
+    .legal-toc {
+      position: sticky; top: 20px;
+      padding: 16px;
+      border-radius: 16px;
+      border: 1px solid var(--lg-line);
+      background: linear-gradient(165deg, rgba(24, 14, 40, .82), rgba(8, 5, 16, .86));
+      backdrop-filter: blur(10px);
+    }
+    .legal-toc h2 {
+      margin: 0 0 10px; font-size: 10px; letter-spacing: .2em; text-transform: uppercase;
+      color: var(--lg-text-3); font-weight: 800;
+    }
+    .legal-toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; counter-reset: toc; }
+    .legal-toc a {
+      display: flex; gap: 9px; align-items: baseline;
+      padding: 8px 9px; border-radius: 9px;
+      font-size: 12.5px; font-weight: 600;
+      color: var(--lg-text-2); text-decoration: none;
+      transition: color .22s var(--lg-ease), background .22s var(--lg-ease), transform .22s var(--lg-spring);
+    }
+    .legal-toc a::before {
+      counter-increment: toc; content: counter(toc, decimal-leading-zero);
+      font-size: 9.5px; font-weight: 800; color: var(--lg-violet-2);
+    }
+    .legal-toc a:hover { color: #fff; background: rgba(255, 45, 63, .1); transform: translateX(2px); }
+    .legal-toc a.is-current {
+      color: #fff;
+      background: linear-gradient(100deg, rgba(255, 45, 63, .2), rgba(124, 58, 237, .24));
+      box-shadow: inset 0 0 0 1px rgba(255, 45, 63, .34);
+    }
+
+    .legal-body { min-width: 0; display: grid; gap: 18px; }
+
+    .legal-card {
+      position: relative;
+      padding: 26px 26px 24px;
+      border-radius: 18px;
+      border: 1px solid var(--lg-line);
+      background: linear-gradient(165deg, rgba(20, 12, 34, .84), rgba(7, 4, 14, .9));
+      overflow: hidden;
+    }
+    .legal-card::before {
+      content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 2px;
+      background: linear-gradient(180deg, var(--lg-fire), var(--lg-violet-2));
+      opacity: .85;
+    }
+    .legal-card h2 {
+      position: relative;
+      display: inline-block;
+      margin: 0 0 14px;
+      font-size: clamp(20px, 2.6vw, 26px);
+      font-weight: 800; letter-spacing: -.02em; color: #fff;
+    }
+    .legal-card h2::after {
+      content: ''; position: absolute; left: 0; right: 0; bottom: -7px; height: 2px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--lg-fire), var(--lg-violet-2));
+      transform: scaleX(0); transform-origin: left center;
+      transition: transform .6s var(--lg-spring);
+    }
+    .legal-card.is-visible h2::after { transform: scaleX(1); }
+
+    .legal-card h3 {
+      margin: 20px 0 8px;
+      font-size: 13px; letter-spacing: .04em; text-transform: uppercase;
+      color: var(--lg-violet-3); font-weight: 800;
+    }
+    .legal-card p, .legal-card li { color: var(--lg-text-2); font-size: 14px; line-height: 1.72; }
+    .legal-card p { margin: 0 0 12px; }
+    .legal-card ul { margin: 0 0 12px; padding-left: 20px; display: grid; gap: 6px; }
+    .legal-card li::marker { color: var(--lg-fire); }
+    .legal-card a { color: var(--lg-violet-3); text-decoration: none; border-bottom: 1px solid rgba(192, 132, 252, .35); }
+    .legal-card a:hover { color: #fff; border-bottom-color: #fff; }
+    .legal-card strong { color: #fff; font-weight: 700; }
+    .legal-card code {
+      padding: 1px 5px; border-radius: 5px;
+      font-size: 12px;
+      background: rgba(168, 85, 247, .14);
+      border: 1px solid rgba(168, 85, 247, .24);
+      color: #e9dcff;
+    }
+
+    .legal-callout {
+      margin: 14px 0;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--lg-line-fire);
+      background: linear-gradient(100deg, rgba(255, 45, 63, .12), rgba(124, 58, 237, .12));
+      font-size: 13px; color: #ffd9de;
+    }
+    .legal-callout strong { color: #fff; }
+
+    .legal-table { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: 12.5px; }
+    .legal-table th, .legal-table td {
+      text-align: left; padding: 8px 10px;
+      border-bottom: 1px solid rgba(168, 85, 247, .14);
+      color: var(--lg-text-2);
+      vertical-align: top;
+    }
+    .legal-table th { color: var(--lg-text-3); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
+    .legal-table code { white-space: nowrap; }
+
+    .legal-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+    .legal-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 11px 18px; border-radius: 12px;
+      font-size: 12.5px; font-weight: 800; letter-spacing: .03em;
+      color: #fff; text-decoration: none;
+      border: 1px solid rgba(255, 255, 255, .12);
+      background: linear-gradient(120deg, #b3132a, #7c3aed 58%, #4c1d95);
+      background-size: 180% 100%;
+      box-shadow: 0 10px 24px -14px rgba(255, 45, 63, .95);
+      transition: transform .22s var(--lg-spring), background-position .5s var(--lg-ease), box-shadow .3s var(--lg-ease);
+    }
+    .legal-btn:hover { transform: translateY(-2px); background-position: 100% 0; box-shadow: 0 14px 28px -14px rgba(168, 85, 247, .95); }
+    .legal-btn--ghost {
+      background: rgba(168, 85, 247, .1);
+      border-color: var(--lg-line);
+      color: var(--lg-violet-3);
+      box-shadow: none;
+    }
+    .legal-btn--ghost:hover { background: rgba(168, 85, 247, .2); color: #fff; }
+
+    .legal-reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s var(--lg-ease), transform .6s var(--lg-ease); }
+    .legal-reveal.is-visible { opacity: 1; transform: none; }
+
+    .legal-footer { margin-top: 34px; text-align: center; color: var(--lg-text-3); font-size: 12px; }
+    .legal-footer a { color: var(--lg-violet-3); text-decoration: none; }
+
+    .to-top {
+      position: fixed; right: 20px; bottom: 20px; z-index: 50;
+      width: 44px; height: 44px; border-radius: 50%;
+      display: grid; place-items: center;
+      color: #fff; cursor: pointer;
+      border: 1px solid var(--lg-line-fire);
+      background: rgba(18, 8, 26, .9);
+      box-shadow: 0 10px 26px -14px rgba(255, 45, 63, .95);
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity .3s var(--lg-ease), transform .35s var(--lg-spring);
+    }
+    .to-top.is-on { opacity: 1; transform: none; pointer-events: auto; }
+    .to-top:hover { border-color: var(--lg-violet-2); }
+
+    @media (max-width: 900px) {
+      .legal-layout { grid-template-columns: minmax(0, 1fr); }
+      .legal-toc { position: static; }
+      .legal-toc ol { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .legal-reveal { opacity: 1; transform: none; }
+      .legal-card h2::after { transform: scaleX(1); }
+      .legal-hero h1, body.legal-page::before, .legal-eyebrow::before { animation: none; }
+    }
+  </style>
+</head>
+
+<body class="legal-page">
+  <div class="legal-progress" id="legalProgress" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/logo.png" alt="FLAME DRAGON HUB">
+      <span>FLAME DRAGON HUB</span>
+    </div>
+    <nav class="navigation" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="evolutions.html">Evolutions</a>
+      <a href="skins.html">Skins</a>
+      <a href="favorites.html">App &amp; Extension</a>
+      <a href="settings.html">Settings</a>
+      <a href="contact.html">Contact</a>
+      <a href="legal.html" class="is-active" aria-current="page">Legal</a>
+      <a href="developer.html" class="developer-link" title="Owner access">✦ Developer</a>
+    </nav>
+  </header>
+
+  <main class="legal-wrap">
+    <section class="legal-hero">
+      <span class="legal-eyebrow">Legal &amp; trust centre</span>
+      <h1>Rules, privacy<br>and the fine print.</h1>
+      <p>
+        FLAME DRAGON HUB is a free, community-made companion for EvoWorld. This page explains
+        exactly what the website and the two browser extensions store, what they never touch,
+        and the terms you accept by using them. It is written to match what the code actually
+        does — nothing here claims a protection that is not implemented.
+      </p>
+      <div class="legal-meta">
+        <span>Last updated: <b>30 November 2026</b></span>
+        <span>Applies to: <b>flame-dragon-hub website</b></span>
+        <span>Extension: <b>FLAME DRAGON SKINS &amp; EFFECTS 3.3.0</b></span>
+      </div>
+    </section>
+
+    <div class="legal-layout">
+      <aside class="legal-toc" aria-label="On this page">
+        <h2>On this page</h2>
+        <ol>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#terms">Terms of Service</a></li>
+          <li><a href="#disclaimer">Disclaimer</a></li>
+          <li><a href="#cookies">Cookies &amp; Local Storage</a></li>
+          <li><a href="#contact">Contact Information</a></li>
+          <li><a href="#changes">Changes &amp; Last Updated</a></li>
+        </ol>
+      </aside>
+
+      <div class="legal-body">
+        <article class="legal-card legal-reveal" id="privacy">
+          <h2>1. Privacy Policy</h2>
+          <p>
+            We keep this short because the service collects very little. There are three places
+            data can exist: your browser, your FLAME DRAGON HUB account, and our hosting logs.
+          </p>
+
+          <h3>What an account stores</h3>
+          <ul>
+            <li>Your <strong>email address</strong> and a <strong>password</strong>, handled by Google Firebase Authentication. The password is stored as a Firebase-managed credential; we never see or keep it in readable form.</li>
+            <li>Your <strong>display name</strong> and optional <strong>profile picture</strong>, which you choose on the account page.</li>
+            <li>Your <strong>language</strong>, theme and background preferences, saved in your browser (see section 5), not on a server.</li>
+            <li>Reviews you choose to publish on the Contact page: the message, the display name you attach to it, and the time it was posted.</li>
+          </ul>
+
+          <h3>What we never collect</h3>
+          <ul>
+            <li>Your EvoWorld / FlyOrDie game password. We never ask for it in any channel, and the extensions cannot read it.</li>
+            <li>Payment card details. FLAME DRAGON HUB does not sell anything, so no card data exists anywhere in this project.</li>
+            <li>Your game progress, inventory, chat, or anything inside the game client. The extensions only change which image your own browser loads.</li>
+          </ul>
+
+          <h3>How data is used</h3>
+          <ul>
+            <li>To sign you in and keep your session alive.</li>
+            <li>To show your name and picture on your profile and on reviews you publish.</li>
+            <li>To remember the look you picked, so the site opens the way you left it.</li>
+            <li>To understand, in aggregate, which pages are used. The site counts anonymous download-button clicks and page visits without storing an identifier that points back to a person.</li>
+          </ul>
+
+          <div class="legal-callout">
+            <strong>No selling, no advertising profiles.</strong> We do not sell, rent or trade personal data,
+            and we do not build advertising profiles.
+          </div>
+
+          <h3>Third parties that are involved</h3>
+          <ul>
+            <li><strong>Google Firebase</strong> (Authentication and Firestore) hosts accounts and the public review list. Firebase receives your email, your session token and the content you publish.</li>
+            <li><strong>EvoWorld's own CDN</strong> serves the game sprites. The extensions point your browser at those official files; EvoWorld sees the same image requests it would see without us.</li>
+            <li><strong>Cloudflare Pages / GitHub Pages</strong> host this website and the extension catalog file. Like any web server, they record standard request logs including IP addresses.</li>
+            <li><strong>Google Fonts / gstatic</strong> may serve scripts used by the account page. No analytics pixel is injected by us beyond the anonymous counters described above.</li>
+          </ul>
+
+          <h3>Your choices</h3>
+          <ul>
+            <li>You can use the website and both extensions without creating an account.</li>
+            <li>You can clear everything stored in your browser from the Settings page or your browser's site-data menu.</li>
+            <li>You can request deletion of your account and its reviews by writing to the address in section 6. We will remove the account record and the reviews that belong to it.</li>
+          </ul>
+        </article>
+
+        <article class="legal-card legal-reveal" id="security">
+          <h2>2. Security</h2>
+          <p>
+            This section describes the protections that are actually in place. Where something is
+            handled by a third party, we say so instead of implying we built it.
+          </p>
+
+          <h3>In transit</h3>
+          <ul>
+            <li>The website and the catalog files are served over <strong>HTTPS</strong> only.</li>
+            <li>Sign-in and account calls go directly to Google Firebase over HTTPS. There is no FLAME DRAGON server in the middle that could read your password.</li>
+          </ul>
+
+          <h3>Accounts</h3>
+          <ul>
+            <li>Authentication is Firebase Authentication with email/password and optional Google sign-in. Password hashing, rate limiting and token signing are Firebase's responsibility.</li>
+            <li>Firestore security rules restrict the public review collection: anyone may read published reviews, only signed-in users may create them, and only the owner account may pin or remove one.</li>
+            <li>No API keys or secrets are stored in this repository other than the public Firebase web configuration, which is designed to be public and is protected by those rules.</li>
+          </ul>
+
+          <h3>The extensions</h3>
+          <ul>
+            <li><strong>SKINS &amp; EFFECTS</strong> asks for one functional permission: the ability to redirect image requests on EvoWorld's own domains. It also stores its settings locally and reads the catalog JSON over HTTPS.</li>
+            <li>It registers <strong>no content script</strong>. Nothing of ours runs while an EvoWorld page loads.</li>
+            <li>The <strong>“Scan the game tab”</strong> button is the one exception, and only when you press it. It asks Chrome to run a short read-only function in the game tab you already have open, which collects the sprite file names that the page has already displayed. It reads attributes and resource timings only: it does not change the page, does not touch the canvas, the network traffic or your account, and it runs once per click.</li>
+            <li>The extension does not evaluate downloaded code or load a script from a server. The catalog is data (JSON); the only code that runs is the code inside the ZIP you installed, which you can read.</li>
+            <li>It does not ask for cookies of evoworld.io, your history, downloads, or clipboard access.</li>
+          </ul>
+
+          <div class="legal-callout">
+            <strong>Honest limit:</strong> this is a static site plus browser extensions maintained by one person.
+            There is no bug bounty, no 24/7 security team, and no formal certification. If you find a problem,
+            please report it to the address in section 6 instead of publishing it.
+          </div>
+        </article>
+
+        <article class="legal-card legal-reveal" id="terms">
+          <h2>3. Terms of Service</h2>
+          <h3>Acceptance</h3>
+          <p>
+            By using the FLAME DRAGON HUB website or either extension you agree to these terms.
+            If you do not agree, please stop using them.
+          </p>
+
+          <h3>What the service is</h3>
+          <p>
+            FLAME DRAGON HUB is an unofficial, fan-made tool. It shows a library of EvoWorld skins,
+            and the extensions change which sprite <em>your own browser</em> loads for a character,
+            pet, tombstone, effect, world look or cursor. Nothing is uploaded to the game and nothing
+            changes for other players' clients beyond what the game itself serves.
+          </p>
+
+          <h3>Accounts</h3>
+          <ul>
+            <li>You must provide a valid email address and keep your password safe.</li>
+            <li>Your FLAME DRAGON HUB account is separate from your EvoWorld account. Never reuse your game password here.</li>
+            <li>One person, one account. Accounts may not be sold, shared or transferred.</li>
+            <li>We may suspend or remove an account that abuses the service, publishes harmful reviews, or attempts to break the site.</li>
+          </ul>
+
+          <h3>Acceptable use</h3>
+          <ul>
+            <li>Do not use the service to harass other players, to publish someone else's personal data, or to distribute malware.</li>
+            <li>Do not re-upload the extensions as your own work, or strip the credits and license notices.</li>
+            <li>Do not attempt to overload the site, the catalog endpoints, or the Firebase project.</li>
+          </ul>
+
+          <h3>Availability and changes</h3>
+          <p>
+            The service is provided free and as-is. Features can change, break, or be removed.
+            The catalog format is versioned so that an extension you already installed keeps working
+            with the copy it bundled, even if a newer catalog cannot be downloaded.
+          </p>
+
+          <h3>Ending use</h3>
+          <p>
+            You can stop at any time by removing the extensions and clearing your browser data.
+            You may ask us to delete your account as described in section 6.
+          </p>
+        </article>
+
+        <article class="legal-card legal-reveal" id="disclaimer">
+          <h2>4. Disclaimer</h2>
+          <p>
+            FLAME DRAGON HUB is <strong>not affiliated with, endorsed by, or connected to</strong>
+            EvoWorld.io, FlyOrDie.io or PixelVoices. All game artwork, names and trademarks belong to
+            their respective owners.
+          </p>
+          <ul>
+            <li>The extensions only <strong>link to</strong> sprites that the game's own CDN already serves. No game asset is copied into this project.</li>
+            <li>Visual modifications may conflict with the game's rules. EvoWorld has not confirmed that skin or world changes are allowed. <strong>You use these tools at your own risk</strong>, including the risk that an account is restricted.</li>
+            <li>The service is provided without warranties of any kind. We are not liable for lost progress, account actions taken by the game, or damage caused by third-party services.</li>
+            <li>Skin availability depends on EvoWorld's CDN. If the game removes or renames a sprite, a redirect can stop working until the catalog is updated.</li>
+            <li>Texture-pack previews are illustrations of the theme; they are not a promise that every in-game surface is repainted.</li>
+          </ul>
+        </article>
+
+        <article class="legal-card legal-reveal" id="cookies">
+          <h2>5. Cookies &amp; Local Storage</h2>
+          <p>
+            FLAME DRAGON HUB does not set advertising cookies and does not run a cookie-consent wall,
+            because there is nothing to consent to beyond what is listed here.
+          </p>
+
+          <h3>Website storage</h3>
+          <table class="legal-table">
+            <thead><tr><th>Key</th><th>What it holds</th><th>Lifetime</th></tr></thead>
+            <tbody>
+              <tr><td><code>flameDragonLanguage</code>, <code>fdhLanguage</code></td><td>Your chosen site language</td><td>Until cleared</td></tr>
+              <tr><td><code>flameDragonBg</code>, <code>flameDragonAccent</code>, <code>flameDragonGlow</code></td><td>Background, accent colour and light level</td><td>Until cleared</td></tr>
+              <tr><td><code>flameDragonFavorites</code></td><td>Skin ids you starred</td><td>Until cleared</td></tr>
+              <tr><td><code>flameDragonProfileName</code>, <code>flameDragonProfileImage</code>, <code>flameDragonProfileAvatar</code></td><td>Your local profile display</td><td>Until cleared</td></tr>
+              <tr><td><code>fdhHasAccountSession</code></td><td>“1” while you are signed in, used to hide sign-in prompts</td><td>Until sign-out or cleared</td></tr>
+              <tr><td><code>fdhYtVisitCount</code>, <code>fdhPublicReviewLastSent</code></td><td>Visit counter for the intro prompt, and the last review you posted</td><td>Until cleared</td></tr>
+              <tr><td><code>flameDragonCustomSkins</code>, <code>flameDragonTextureFavorites</code>, <code>fdhPinnedReviewId</code></td><td>Local custom skins, starred texture packs, pinned review fallback</td><td>Until cleared</td></tr>
+            </tbody>
+          </table>
+          <p>
+            Firebase Authentication keeps your session in the browser's IndexedDB. That is what lets you
+            stay signed in between visits; signing out removes it.
+          </p>
+
+          <h3>Extension storage</h3>
+          <table class="legal-table">
+            <thead><tr><th>Key</th><th>What it holds</th></tr></thead>
+            <tbody>
+              <tr><td><code>fdh.catalog</code></td><td>The downloaded skins/effects catalog and its version, so the popup opens instantly</td></tr>
+              <tr><td><code>fdh.redirects</code></td><td>Your redirect choices (which official skin replaces which)</td></tr>
+              <tr><td><code>fdh.*.settings</code></td><td>Whether automatic catalog checks are on</td></tr>
+            </tbody>
+          </table>
+          <p>
+            Everything above lives in <code>chrome.storage.local</code> on your machine. Uninstalling an
+            extension removes it. Nothing in this storage is uploaded to us.
+          </p>
+        </article>
+
+        <article class="legal-card legal-reveal" id="contact">
+          <h2>6. Contact Information</h2>
+          <p>
+            For privacy requests, account deletion, bug reports or legal questions, use one of these:
+          </p>
+          <ul>
+            <li>Email: <a href="mailto:ymw3372@gmail.com">ymw3372@gmail.com</a></li>
+            <li>Contact form and public reviews: <a href="contact.html">contact.html</a></li>
+            <li>Source code and releases: <a href="https://github.com/ymw3372-stack/flame-dragon-hub" target="_blank" rel="noopener">github.com/ymw3372-stack/flame-dragon-hub</a></li>
+          </ul>
+          <p>
+            Please do not send your EvoWorld password, and do not send screenshots that contain personal
+            information you would not want stored in an email thread.
+          </p>
+          <div class="legal-actions">
+            <a class="legal-btn" href="contact.html">Open the contact page</a>
+            <a class="legal-btn legal-btn--ghost" href="index.html">Back to the hub</a>
+          </div>
+        </article>
+
+        <article class="legal-card legal-reveal" id="changes">
+          <h2>7. Changes &amp; Last Updated</h2>
+          <p>
+            <strong>Last updated: 1 December 2026.</strong> This revision follows the removal of the
+            Worlds extension and PC Cursor Studio: <strong>FLAME DRAGON SKINS &amp; EFFECTS 3.3.0</strong>
+            is now the only extension. It registers no content script; the on-demand, read-only game-tab
+            scan that picks up unlisted skins is described above.
+          </p>
+          <p>
+            When the way the service handles data changes, this page is updated in the same release and
+            the date above changes. Continuing to use the site or the extensions after an update means
+            you accept the revised text.
+          </p>
+        </article>
+
+        <footer class="legal-footer">
+          <p>FLAME DRAGON HUB · unofficial EvoWorld companion · <a href="index.html">Home</a> · <a href="contact.html">Contact</a></p>
+        </footer>
+      </div>
+    </div>
+  </main>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg>
+  </button>
+
+  <script>
+    (() => {
+      const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const cards = [...document.querySelectorAll('.legal-reveal')];
+      const links = [...document.querySelectorAll('.legal-toc a')];
+      const progress = document.getElementById('legalProgress');
+      const toTop = document.getElementById('toTop');
+
+      if ('IntersectionObserver' in window && !reduce) {
+        const io = new IntersectionObserver((entries) => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) entry.target.classList.add('is-visible');
+          }
+        }, { rootMargin: '-8% 0px -18% 0px', threshold: 0.08 });
+        cards.forEach((card) => io.observe(card));
+      } else {
+        cards.forEach((card) => card.classList.add('is-visible'));
+      }
+
+      const sectionObserver = 'IntersectionObserver' in window
+        ? new IntersectionObserver((entries) => {
+          for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            const id = entry.target.id;
+            links.forEach((a) => a.classList.toggle('is-current', a.getAttribute('href') === '#' + id));
+          }
+        }, { rootMargin: '-30% 0px -55% 0px' })
+        : null;
+      if (sectionObserver) cards.forEach((card) => sectionObserver.observe(card));
+
+      const onScroll = () => {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (doc.scrollTop / max) * 100 : 0;
+        if (progress) progress.style.width = pct.toFixed(2) + '%';
+        if (toTop) toTop.classList.toggle('is-on', doc.scrollTop > 480);
+      };
+      document.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      if (toTop) toTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+      });
+    })();
+  </script>
+</body>
+</html>
