@@ -28,10 +28,6 @@ const skinsData = {
         "name": "Barbarianreaper"
       },
       {
-        "file": "basilic.webp",
-        "name": "Basilic"
-      },
-      {
         "file": "bear.png",
         "name": "bear"
       },
@@ -220,24 +216,12 @@ const skinsData = {
         "name": "leopard"
       },
       {
-        "file": "magmaReaper.webp",
-        "name": "Magmareaper"
-      },
-      {
         "file": "mechaMinotaur.webp",
         "name": "mechaMinotaur"
       },
       {
         "file": "miner.png",
         "name": "miner"
-      },
-      {
-        "file": "moaReaper.webp",
-        "name": "Moareaper"
-      },
-      {
-        "file": "mouseReaper.webp",
-        "name": "Mousereaper"
       },
       {
         "file": "mummy.png",
@@ -332,16 +316,8 @@ const skinsData = {
         "name": "retroKnight"
       },
       {
-        "file": "robberReaper.webp",
-        "name": "Robberreaper"
-      },
-      {
         "file": "rockstar.png",
         "name": "rockstar"
-      },
-      {
-        "file": "sakuraOniReaper.webp",
-        "name": "Sakuraonireaper"
       },
       {
         "file": "samurai.webp",
@@ -350,10 +326,6 @@ const skinsData = {
       {
         "file": "santa.png",
         "name": "santa"
-      },
-      {
-        "file": "shamanReaper.webp",
-        "name": "Shamanreaper"
       },
       {
         "file": "shark.png",
@@ -386,14 +358,6 @@ const skinsData = {
       {
         "file": "swamp.png",
         "name": "swamp"
-      },
-      {
-        "file": "thumb_ladyhell.webp",
-        "name": "Thumb Ladyhell"
-      },
-      {
-        "file": "thumb_pharaoh.webp",
-        "name": "Thumb Pharaoh"
       },
       {
         "file": "thunderbolt.png",
@@ -448,52 +412,12 @@ const skinsData = {
         "name": "wizard"
       },
       {
-        "file": "X4PqpkR.png",
-        "name": "X4Pqpkr"
-      },
-      {
         "file": "zeus.webp",
         "name": "zeus"
       },
       {
         "file": "Zombie.png",
         "name": "Zombie"
-      },
-      {
-        "file": "archive-01.png",
-        "name": "Archive 01"
-      },
-      {
-        "file": "archive-02.png",
-        "name": "Archive 02"
-      },
-      {
-        "file": "archive-03.png",
-        "name": "Archive 03"
-      },
-      {
-        "file": "archive-04.png",
-        "name": "Archive 04"
-      },
-      {
-        "file": "archive-05.png",
-        "name": "Archive 05"
-      },
-      {
-        "file": "archive-06.png",
-        "name": "Archive 06"
-      },
-      {
-        "file": "archive-07.png",
-        "name": "Archive 07"
-      },
-      {
-        "file": "archive-08.webp",
-        "name": "Archive 08"
-      },
-      {
-        "file": "archive-09.webp",
-        "name": "Archive 09"
       },
       {
         "file": "abyss.png",
@@ -942,46 +866,6 @@ const skinsData = {
         "name": "waiter"
       },
       {
-        "file": "archive-01.png",
-        "name": "Archive 01"
-      },
-      {
-        "file": "archive-02.png",
-        "name": "Archive 02"
-      },
-      {
-        "file": "archive-03.png",
-        "name": "Archive 03"
-      },
-      {
-        "file": "archive-04.png",
-        "name": "Archive 04"
-      },
-      {
-        "file": "archive-05.png",
-        "name": "Archive 05"
-      },
-      {
-        "file": "archive-06.png",
-        "name": "Archive 06"
-      },
-      {
-        "file": "archive-07.png",
-        "name": "Archive 07"
-      },
-      {
-        "file": "archive-08.png",
-        "name": "Archive 08"
-      },
-      {
-        "file": "archive-09.png",
-        "name": "Archive 09"
-      },
-      {
-        "file": "archive-10.png",
-        "name": "Archive 10"
-      },
-      {
         "file": "easter2022.png",
         "name": "easter2022"
       },
@@ -1202,30 +1086,6 @@ const skinsData = {
       {
         "file": "standard.png",
         "name": "standard"
-      },
-      {
-        "file": "archive-01.png",
-        "name": "Archive 01"
-      },
-      {
-        "file": "archive-02.png",
-        "name": "Archive 02"
-      },
-      {
-        "file": "archive-03.png",
-        "name": "Archive 03"
-      },
-      {
-        "file": "archive-04.png",
-        "name": "Archive 04"
-      },
-      {
-        "file": "archive-05.png",
-        "name": "Archive 05"
-      },
-      {
-        "file": "archive-06.png",
-        "name": "Archive 06"
       },
       {
         "file": "easter2022.png",
