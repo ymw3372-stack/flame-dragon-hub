@@ -301,6 +301,56 @@
     document.querySelectorAll("main .hero p,main .subtitle").forEach(el=>el.classList.add("fdh-copy-arrive"));
   }
 
+  // Apply the exact Legal-page backdrop on standard pages unless the visitor
+  // explicitly chose another saved background in Settings.
+  function addLegalAtmosphere(){
+    let savedBg="";
+    try{savedBg=localStorage.getItem("flameDragonBg")||"";}catch(_){}
+    if(savedBg && savedBg!=="evoworld")return false;
+    document.body.classList.add("fdh-legal-theme");
+    if(!document.querySelector(".fdh-legal-atmosphere")){
+      const layer=document.createElement("div");
+      layer.className="fdh-legal-atmosphere";
+      layer.setAttribute("aria-hidden","true");
+      document.body.prepend(layer);
+    }
+    return true;
+  }
+
+  // One accessible Back to Top control, shared by every full Hub page.
+  function addBackToTop(){
+    const existing=document.getElementById("toTop");
+    const button=existing||document.createElement("button");
+    if(!existing){
+      button.id="fdhBackToTop";
+      button.type="button";
+      button.title="Back to top";
+      button.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>';
+      document.body.appendChild(button);
+      button.addEventListener("click",()=>{
+        window.scrollTo({top:0,left:0,behavior:reduceMotion?"auto":"smooth"});
+      });
+    }
+    button.type="button";
+    button.title="Back to top";
+    button.setAttribute("aria-label","Back to top");
+    button.classList.add("fdh-back-to-top");
+    let queued=false;
+    const update=()=>{
+      const top=Math.max(window.scrollY||0,document.documentElement.scrollTop||0,document.body.scrollTop||0);
+      button.classList.toggle("is-visible",top>420);
+      queued=false;
+    };
+    const requestUpdate=()=>{
+      if(queued)return;
+      queued=true;
+      window.requestAnimationFrame(update);
+    };
+    window.addEventListener("scroll",requestUpdate,{passive:true});
+    window.addEventListener("resize",requestUpdate,{passive:true});
+    update();
+  }
+
   function addDragonAtmosphere(){
     if(document.querySelector(".fdh-dragon-atmosphere"))return;
     const layer=document.createElement("div");
@@ -318,8 +368,15 @@
 
 
   function init(){
+    // Legal already owns its bespoke reveal/progress effects and backdrop.
+    if(currentFile==="legal"){
+      addBackToTop();
+      return;
+    }
+    const legalTheme=addLegalAtmosphere();
+    addBackToTop();
     addScrollProgress();
-    addSunlightLayer();
+    if(!legalTheme)addSunlightLayer();
     addSlowHeadingMotion();
     addImageDraw();
     addGlobalFooter();
@@ -327,7 +384,7 @@
     addMarqueeHoverSlowdown();
     if(typeof addBonusPanel==="function")addBonusPanel();
     addReveal();
-    addDragonAtmosphere();
+    if(!legalTheme)addDragonAtmosphere();
   }
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
 })();
