@@ -16,9 +16,9 @@ extension. No build step: pages are plain HTML/CSS/JS served as-is.
   accent colour, light level, YouTube prompt, visitor analytics.
 - `favorites.html` is the "App & Extension" page (the file name is legacy).
   It is self-contained: an inline `<script>` holds the `PACKS` list of the 15
-  `assets/texture-packs/*.webp` backgrounds and renders the grid, the cursor
-  gallery, and a five-screen mock of the extension popup. Both the card grid and
-  the popup use one shared lightbox/slider; favourites go to
+  `assets/texture-packs/*.webp` backgrounds and renders the texture-pack grid
+  and cursor gallery. The extension-popup preview was intentionally removed;
+  the texture cards use the lightbox, and favourites go to
   `flameDragonTextureFavorites` (pack ids, not skin names).
 - `contact.html` renders the public reviews itself (inline module): it reads
   `publicReviews` and `publicReviewSettings/global`. Only the verified owner
