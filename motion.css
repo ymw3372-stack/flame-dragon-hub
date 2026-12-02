@@ -52,7 +52,7 @@ body.pointer-glow-active .cursor-glow{opacity:1}
   88%{transform:translate3d(20vw,3vh,0) rotate(535deg) scaleX(-1)}
   100%{transform:translate3d(-28vw,0,0) rotate(712deg) scale(1)}
 }
-body>*:not(.fdh-dragon-atmosphere):not(.fdh-scroll-track):not(.fdh-sunlight-layer):not(.cursor-glow):not(.fdh-bg-layer){position:relative;z-index:1}
+body>*:not(.fdh-dragon-atmosphere):not(.fdh-scroll-track):not(.fdh-sunlight-layer):not(.cursor-glow):not(.fdh-bg-layer):not(.fdh-legal-atmosphere){position:relative;z-index:1}
 .fdh-global-footer{position:relative;isolation:isolate;overflow:hidden;margin:64px 0 0;padding:48px max(4vw,18px) 18px;border-top:1px solid rgba(255, 77, 90, .38);background:radial-gradient(ellipse at 15% 0%,rgba(255,104,48,.13),transparent 42%),linear-gradient(180deg,rgba(24,13,14,.97),rgba(10,8,12,.99));color:#e9dcff}
 .fdh-global-footer:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(115deg,transparent 25%,rgba(255, 77, 90, .045) 50%,transparent 72%);background-size:220% 100%;animation:fdh-footer-glow 12s ease-in-out infinite}
 @keyframes fdh-footer-glow{0%,100%{background-position:100% 0}50%{background-position:0 0}}
@@ -1374,4 +1374,59 @@ body[data-bg="midnight"]{--fdh-bg-base:#08080f}
 body[data-bg="forest"]{--fdh-bg-base:#04100a}
 @media(prefers-reduced-motion:reduce){
   .fdh-bg-layer,.fdh-bg-layer::after{animation:none!important}
+}
+
+
+/* Shared Legal-page atmosphere: same gradients and grid as legal.html. */
+body.fdh-legal-theme{
+  background:
+    radial-gradient(closest-side,rgba(255,45,63,.16),transparent 70%) 8% 4% / 60% 60% no-repeat,
+    radial-gradient(closest-side,rgba(124,58,237,.22),transparent 70%) 92% 18% / 62% 62% no-repeat,
+    radial-gradient(closest-side,rgba(168,85,247,.14),transparent 70%) 50% 112% / 70% 60% no-repeat,
+    linear-gradient(160deg,#04030a 0%,#0a0714 45%,#04030a 100%)!important;
+}
+body.fdh-legal-theme .fdh-bg-layer{display:none!important}
+.fdh-legal-atmosphere{
+  position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;
+}
+.fdh-legal-atmosphere::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(168,85,247,.07) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,45,63,.06) 1px,transparent 1px);
+  background-size:30px 30px;
+  -webkit-mask-image:radial-gradient(120% 80% at 50% 0%,#000 18%,transparent 76%);
+  mask-image:radial-gradient(120% 80% at 50% 0%,#000 18%,transparent 76%);
+  animation:fdh-legal-grid 10s ease-in-out infinite alternate;
+}
+@keyframes fdh-legal-grid{from{opacity:.5}to{opacity:1}}
+
+/* A single viewport-safe, softly animated Back to Top button on every page. */
+.fdh-back-to-top{
+  position:fixed!important;left:max(16px,env(safe-area-inset-left))!important;
+  right:auto!important;top:auto!important;bottom:max(16px,env(safe-area-inset-bottom))!important;
+  z-index:2147483000!important;display:grid!important;place-items:center!important;
+  box-sizing:border-box!important;width:50px!important;height:50px!important;
+  min-width:50px!important;min-height:50px!important;margin:0!important;padding:0!important;
+  border:1px solid rgba(255,92,92,.48)!important;border-radius:50%!important;
+  color:#fff!important;background:linear-gradient(145deg,rgba(30,12,30,.96),rgba(67,20,48,.96))!important;
+  box-shadow:0 8px 26px rgba(0,0,0,.32),0 0 20px rgba(255,45,63,.16)!important;
+  opacity:0!important;visibility:hidden!important;transform:translate3d(0,15px,0) scale(.9)!important;
+  pointer-events:none!important;cursor:pointer;touch-action:manipulation;
+  transition:opacity .32s ease,transform .42s cubic-bezier(.34,1.56,.64,1),visibility 0s linear .42s!important;
+}
+.fdh-back-to-top.is-visible,body.legal-page #toTop.to-top.fdh-back-to-top.is-visible{
+  opacity:1!important;visibility:visible!important;transform:translate3d(0,0,0) scale(1)!important;
+  pointer-events:auto!important;
+  transition:opacity .32s ease,transform .42s cubic-bezier(.34,1.56,.64,1),visibility 0s!important;
+}
+.fdh-back-to-top:hover{
+  border-color:rgba(192,132,252,.9)!important;
+  box-shadow:0 10px 30px rgba(0,0,0,.38),0 0 24px rgba(168,85,247,.25)!important;
+}
+.fdh-back-to-top:focus-visible{outline:2px solid #c084fc!important;outline-offset:4px!important}
+.fdh-back-to-top svg{display:block;width:21px;height:21px;pointer-events:none}
+@media(prefers-reduced-motion:reduce){
+  .fdh-legal-atmosphere::before{animation:none}
+  .fdh-back-to-top{transition:none!important}
 }
