@@ -52,7 +52,7 @@ body.pointer-glow-active .cursor-glow{opacity:1}
   88%{transform:translate3d(20vw,3vh,0) rotate(535deg) scaleX(-1)}
   100%{transform:translate3d(-28vw,0,0) rotate(712deg) scale(1)}
 }
-body>*:not(.fdh-dragon-atmosphere):not(.fdh-scroll-track):not(.fdh-sunlight-layer):not(.cursor-glow):not(.fdh-bg-layer):not(.fdh-legal-atmosphere){position:relative;z-index:1}
+body>*:not(.fdh-dragon-atmosphere):not(.fdh-scroll-track):not(.fdh-sunlight-layer):not(.fdh-site-atmosphere):not(.cursor-glow):not(.fdh-bg-layer):not(.fdh-legal-atmosphere){position:relative;z-index:1}
 .fdh-global-footer{position:relative;isolation:isolate;overflow:hidden;margin:64px 0 0;padding:48px max(4vw,18px) 18px;border-top:1px solid rgba(255, 77, 90, .38);background:radial-gradient(ellipse at 15% 0%,rgba(255,104,48,.13),transparent 42%),linear-gradient(180deg,rgba(24,13,14,.97),rgba(10,8,12,.99));color:#e9dcff}
 .fdh-global-footer:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(115deg,transparent 25%,rgba(255, 77, 90, .045) 50%,transparent 72%);background-size:220% 100%;animation:fdh-footer-glow 12s ease-in-out infinite}
 @keyframes fdh-footer-glow{0%,100%{background-position:100% 0}50%{background-position:0 0}}
@@ -1203,9 +1203,9 @@ main :is(section,article,.hub-card,.evolution-card,.guide-card,.skin-card,.welco
   position:fixed;inset:-8%;z-index:0;overflow:hidden;pointer-events:none;
   opacity:calc(.34 * var(--fdh-glow,1));mix-blend-mode:screen;contain:paint;
   background:
-    radial-gradient(ellipse 58% 44% at 5% 0%,rgba(201, 169, 255, .20),transparent 74%),
-    radial-gradient(ellipse 42% 38% at 94% 8%,rgba(255, 77, 90, .14),transparent 76%),
-    radial-gradient(ellipse 70% 38% at 48% 100%,rgba(201, 169, 255, .07),transparent 78%);
+    radial-gradient(ellipse 58% 44% at 5% 0%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 22%,#c9a9ff 78%),transparent 74%),
+    radial-gradient(ellipse 42% 38% at 94% 8%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 20%,#ff4d5a 80%),transparent 76%),
+    radial-gradient(ellipse 70% 38% at 48% 100%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 18%,#c9a9ff 82%),transparent 78%);
   animation:fdh-sunlight-drift 32s ease-in-out infinite alternate;
 }
 .fdh-sunlight-layer:before{
@@ -1315,7 +1315,7 @@ main :is(section,article,.hub-card,.evolution-card,.guide-card,.skin-card,.welco
    this clear of each page's own body::before/::after decorations.
    ============================================================ */
 body{
-  --fdh-accent:#ff6a2b;
+  --fdh-accent:#f5f4f4;
   --fdh-bg-base:#0b0709;
   --fdh-glow:.32;
 }
@@ -1432,44 +1432,63 @@ body.fdh-legal-theme .fdh-bg-layer{display:none!important}
 }
 
 
-/* ===== Shared Legal starfield backdrop — Settings-controlled glow ===== */
-body.fdh-legal-theme{
+
+
+/* ===== One shared Legal-style animated backdrop for every Hub page ===== */
+.fdh-site-atmosphere{
+  position:fixed!important;inset:0!important;z-index:0!important;
+  overflow:hidden!important;pointer-events:none!important;contain:paint;
+  opacity:var(--fdh-atmosphere-opacity,.72);
   background:
-    radial-gradient(ellipse at 50% 100%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 15%,transparent),transparent 58%),
-    radial-gradient(ellipse at 12% 18%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 10%,transparent),transparent 38%),
-    linear-gradient(145deg,#120a1c 0%,#120a1c 42%,#120a1c 100%)!important;
-  background-attachment:fixed!important;
+    radial-gradient(closest-side,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 17%,transparent),transparent 70%) 8% 4% / 60% 60% no-repeat,
+    radial-gradient(closest-side,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 15%,transparent),transparent 70%) 92% 18% / 62% 62% no-repeat,
+    radial-gradient(closest-side,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 12%,transparent),transparent 70%) 50% 112% / 70% 60% no-repeat;
+  animation:fdh-site-glow-drift 24s ease-in-out infinite alternate;
 }
-html body.fdh-legal-theme::before{
-  content:""!important;position:fixed!important;inset:0!important;left:0!important;top:0!important;
-  width:100vw!important;height:100vh!important;z-index:0!important;pointer-events:none!important;
-  filter:blur(34px)!important;
-  opacity:var(--fdh-glow-opacity,.72)!important;
-  background:
-    radial-gradient(circle at 18% 78%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 24%,transparent),transparent 25%),
-    radial-gradient(circle at 82% 25%,rgba(201,169,255,.13),transparent 28%),
-    radial-gradient(circle at 55% 55%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 16%,transparent),transparent 36%)!important;
-  animation:goldenGlowDrift 18s ease-in-out infinite alternate!important;
-}
-html body.fdh-legal-theme::after{
-  content:""!important;position:fixed!important;inset:-12%!important;left:auto!important;top:auto!important;
-  width:124%!important;height:124%!important;z-index:0!important;pointer-events:none!important;
-  filter:none!important;opacity:.52!important;
+.fdh-site-atmosphere::before{
+  content:"";position:absolute;inset:0;
   background-image:
-    radial-gradient(2px 2px at 7% 83%,rgba(201,169,255,.95) 45%,transparent 100%),
-    radial-gradient(1.5px 1.5px at 16% 61%,rgba(255,77,90,.9) 45%,transparent 100%),
-    radial-gradient(2px 2px at 27% 92%,rgba(255,77,90,.9) 45%,transparent 100%),
-    radial-gradient(1px 1px at 38% 72%,rgba(201,169,255,.9) 45%,transparent 100%),
-    radial-gradient(2px 2px at 49% 88%,rgba(255,77,90,.9) 45%,transparent 100%),
-    radial-gradient(1.5px 1.5px at 61% 66%,rgba(201,169,255,.9) 45%,transparent 100%),
-    radial-gradient(2px 2px at 73% 91%,rgba(255,77,90,.9) 45%,transparent 100%),
-    radial-gradient(1px 1px at 86% 74%,rgba(201,169,255,.9) 45%,transparent 100%),
-    radial-gradient(2px 2px at 94% 57%,rgba(255,77,90,.9) 45%,transparent 100%)!important;
-  background-size:270px 310px,330px 370px,390px 340px,310px 420px,430px 360px,350px 390px,410px 330px,290px 380px,370px 410px!important;
-  animation:goldenSparksRise 22s linear infinite!important;
+    linear-gradient(rgba(168,85,247,.07) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,45,63,.06) 1px,transparent 1px);
+  background-size:30px 30px;
+  -webkit-mask-image:radial-gradient(120% 80% at 50% 0%,#000 18%,transparent 76%);
+  mask-image:radial-gradient(120% 80% at 50% 0%,#000 18%,transparent 76%);
+  animation:fdh-legal-grid 10s ease-in-out infinite alternate;
 }
-body.fdh-legal-theme>.fdh-bg-layer{display:none!important}
-body.fdh-legal-theme>.fdh-legal-atmosphere{display:none!important}
+.fdh-site-atmosphere::after{
+  content:"";position:absolute;inset:-12%;width:124%;height:124%;
+  background-image:
+    radial-gradient(2px 2px at 7% 83%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 88%,#c9a9ff 12%) 45%,transparent 100%),
+    radial-gradient(1.5px 1.5px at 16% 61%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 78%,#ff4d5a 22%) 45%,transparent 100%),
+    radial-gradient(2px 2px at 27% 92%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 78%,#ff4d5a 22%) 45%,transparent 100%),
+    radial-gradient(1px 1px at 38% 72%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 88%,#c9a9ff 12%) 45%,transparent 100%),
+    radial-gradient(2px 2px at 49% 88%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 78%,#ff4d5a 22%) 45%,transparent 100%),
+    radial-gradient(1.5px 1.5px at 61% 66%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 88%,#c9a9ff 12%) 45%,transparent 100%),
+    radial-gradient(2px 2px at 73% 91%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 78%,#ff4d5a 22%) 45%,transparent 100%),
+    radial-gradient(1px 1px at 86% 74%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 88%,#c9a9ff 12%) 45%,transparent 100%),
+    radial-gradient(2px 2px at 94% 57%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 78%,#ff4d5a 22%) 45%,transparent 100%);
+  background-size:270px 310px,330px 370px,390px 340px,310px 420px,430px 360px,350px 390px,410px 330px,290px 380px,370px 410px;
+  background-repeat:repeat;
+  opacity:.66;
+  animation:fdh-site-stars-rise 22s linear infinite;
+}
+@keyframes fdh-site-glow-drift{
+  from{background-position:8% 4%,92% 18%,50% 112%}
+  to{background-position:12% 8%,88% 22%,54% 108%}
+}
+@keyframes fdh-site-stars-rise{
+  from{background-position:0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0}
+  to{background-position:0 -310px,0 -370px,0 -340px,0 -420px,0 -360px,0 -390px,0 -330px,0 -380px,0 -410px}
+}
+body[data-glow="calm"]{--fdh-atmosphere-opacity:.58}
+body[data-glow="medium"]{--fdh-atmosphere-opacity:.78}
+body[data-glow="bright"]{--fdh-atmosphere-opacity:1}
+body.fdh-site-theme .fdh-bg-layer{display:none!important}
+body.legal-page.fdh-site-theme{background:linear-gradient(160deg,#04030a 0%,#0a0714 45%,#04030a 100%)!important;background-attachment:fixed!important}
+body.legal-page.fdh-site-theme::before{content:none!important;display:none!important}
 @media(prefers-reduced-motion:reduce){
-  html body.fdh-legal-theme::before,html body.fdh-legal-theme::after{animation:none!important}
+  .fdh-site-atmosphere,.fdh-site-atmosphere::before,.fdh-site-atmosphere::after,
+  .fdh-sunlight-layer,.fdh-sunlight-layer::before,.fdh-sunlight-layer::after{
+    animation:none!important;
+  }
 }
