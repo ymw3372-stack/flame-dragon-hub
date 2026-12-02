@@ -301,22 +301,27 @@
     document.querySelectorAll("main .hero p,main .subtitle").forEach(el=>el.classList.add("fdh-copy-arrive"));
   }
 
-  // Apply the shared starfield on default-background pages. The selected
-  // Background Colour and Light Level remain live Settings preferences.
-  function addLegalAtmosphere(force=false){
-    let savedBg="",accent="#f5f4f4",glow="calm";
+  // One shared animated Legal-style background on every page. Read the
+  // saved preset, glow colour and light level without overriding Settings.
+  function addSiteAtmosphere(){
+    if(document.querySelector(".fdh-site-atmosphere"))return;
+    let bg="evoworld",accent="#f5f4f4",glow="calm";
     try{
-      savedBg=localStorage.getItem("flameDragonBg")||"";
-      accent=localStorage.getItem("flameDragonAccent")||accent;
-      glow=localStorage.getItem("flameDragonGlow")||glow;
+      const savedBg=localStorage.getItem("flameDragonBg");
+      const savedAccent=localStorage.getItem("flameDragonAccent");
+      const savedGlow=localStorage.getItem("flameDragonGlow");
+      if(["evoworld","ember","midnight","forest"].includes(savedBg))bg=savedBg;
+      if(/^#[0-9a-f]{6}$/i.test(savedAccent||""))accent=savedAccent;
+      if(["calm","medium","bright"].includes(savedGlow))glow=savedGlow;
     }catch(_){}
-    if(!force && savedBg && savedBg!=="evoworld")return false;
-    document.body.classList.add("fdh-legal-theme");
-    if(/^#[0-9a-f]{6}$/i.test(accent))document.body.style.setProperty("--fdh-accent",accent);
-    const opacity=glow==="bright"?.9:glow==="medium"?.8:.62;
-    document.body.style.setProperty("--fdh-glow-opacity",String(opacity));
+    document.body.dataset.bg=bg;
     document.body.dataset.glow=glow;
-    return true;
+    document.body.style.setProperty("--fdh-accent",accent);
+    document.body.classList.add("fdh-site-theme");
+    const layer=document.createElement("div");
+    layer.className="fdh-site-atmosphere";
+    layer.setAttribute("aria-hidden","true");
+    document.body.prepend(layer);
   }
 
   // One accessible Back to Top control, shared by every full Hub page.
@@ -370,16 +375,18 @@
 
 
   function init(){
-    // Legal already owns its bespoke reveal/progress effects and backdrop.
+    // The same moving glow, Legal grid and rising stars run on every page.
+    // Legal keeps its own content/reveal behavior while sharing the backdrop.
     if(currentFile==="legal"){
-      addLegalAtmosphere(true);
+      addSunlightLayer();
+      addSiteAtmosphere();
       addBackToTop();
       return;
     }
-    const legalTheme=addLegalAtmosphere();
+    addSunlightLayer();
+    addSiteAtmosphere();
     addBackToTop();
     addScrollProgress();
-    if(!legalTheme)addSunlightLayer();
     addSlowHeadingMotion();
     addImageDraw();
     addGlobalFooter();
@@ -387,7 +394,7 @@
     addMarqueeHoverSlowdown();
     if(typeof addBonusPanel==="function")addBonusPanel();
     addReveal();
-    if(!legalTheme)addDragonAtmosphere();
+    addDragonAtmosphere();
   }
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
 })();
