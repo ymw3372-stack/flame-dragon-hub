@@ -1430,3 +1430,46 @@ body.fdh-legal-theme .fdh-bg-layer{display:none!important}
   .fdh-legal-atmosphere::before{animation:none}
   .fdh-back-to-top{transition:none!important}
 }
+
+
+/* ===== Shared Legal starfield backdrop — Settings-controlled glow ===== */
+body.fdh-legal-theme{
+  background:
+    radial-gradient(ellipse at 50% 100%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 15%,transparent),transparent 58%),
+    radial-gradient(ellipse at 12% 18%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 10%,transparent),transparent 38%),
+    linear-gradient(145deg,#120a1c 0%,#120a1c 42%,#120a1c 100%)!important;
+  background-attachment:fixed!important;
+}
+html body.fdh-legal-theme::before{
+  content:""!important;position:fixed!important;inset:0!important;left:0!important;top:0!important;
+  width:100vw!important;height:100vh!important;z-index:0!important;pointer-events:none!important;
+  filter:blur(34px)!important;
+  opacity:var(--fdh-glow-opacity,.72)!important;
+  background:
+    radial-gradient(circle at 18% 78%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 24%,transparent),transparent 25%),
+    radial-gradient(circle at 82% 25%,rgba(201,169,255,.13),transparent 28%),
+    radial-gradient(circle at 55% 55%,color-mix(in srgb,var(--fdh-accent,#f5f4f4) 16%,transparent),transparent 36%)!important;
+  animation:goldenGlowDrift 18s ease-in-out infinite alternate!important;
+}
+html body.fdh-legal-theme::after{
+  content:""!important;position:fixed!important;inset:-12%!important;left:auto!important;top:auto!important;
+  width:124%!important;height:124%!important;z-index:0!important;pointer-events:none!important;
+  filter:none!important;opacity:.52!important;
+  background-image:
+    radial-gradient(2px 2px at 7% 83%,rgba(201,169,255,.95) 45%,transparent 100%),
+    radial-gradient(1.5px 1.5px at 16% 61%,rgba(255,77,90,.9) 45%,transparent 100%),
+    radial-gradient(2px 2px at 27% 92%,rgba(255,77,90,.9) 45%,transparent 100%),
+    radial-gradient(1px 1px at 38% 72%,rgba(201,169,255,.9) 45%,transparent 100%),
+    radial-gradient(2px 2px at 49% 88%,rgba(255,77,90,.9) 45%,transparent 100%),
+    radial-gradient(1.5px 1.5px at 61% 66%,rgba(201,169,255,.9) 45%,transparent 100%),
+    radial-gradient(2px 2px at 73% 91%,rgba(255,77,90,.9) 45%,transparent 100%),
+    radial-gradient(1px 1px at 86% 74%,rgba(201,169,255,.9) 45%,transparent 100%),
+    radial-gradient(2px 2px at 94% 57%,rgba(255,77,90,.9) 45%,transparent 100%)!important;
+  background-size:270px 310px,330px 370px,390px 340px,310px 420px,430px 360px,350px 390px,410px 330px,290px 380px,370px 410px!important;
+  animation:goldenSparksRise 22s linear infinite!important;
+}
+body.fdh-legal-theme>.fdh-bg-layer{display:none!important}
+body.fdh-legal-theme>.fdh-legal-atmosphere{display:none!important}
+@media(prefers-reduced-motion:reduce){
+  html body.fdh-legal-theme::before,html body.fdh-legal-theme::after{animation:none!important}
+}

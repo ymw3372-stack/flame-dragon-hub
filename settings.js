@@ -7,7 +7,7 @@
     const glowSelect = document.getElementById("glowSelect");
 
     const DEFAULT_BG = "evoworld";
-    const DEFAULT_ACCENT = "#ff6a2b";
+    const DEFAULT_ACCENT = "#f5f4f4";
     const DEFAULT_GLOW = "calm";
 
     const savedPerformance = localStorage.getItem("flameDragonPerformance") === "true";

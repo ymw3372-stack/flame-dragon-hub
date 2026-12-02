@@ -301,19 +301,21 @@
     document.querySelectorAll("main .hero p,main .subtitle").forEach(el=>el.classList.add("fdh-copy-arrive"));
   }
 
-  // Apply the exact Legal-page backdrop on standard pages unless the visitor
-  // explicitly chose another saved background in Settings.
-  function addLegalAtmosphere(){
-    let savedBg="";
-    try{savedBg=localStorage.getItem("flameDragonBg")||"";}catch(_){}
-    if(savedBg && savedBg!=="evoworld")return false;
+  // Apply the shared starfield on default-background pages. The selected
+  // Background Colour and Light Level remain live Settings preferences.
+  function addLegalAtmosphere(force=false){
+    let savedBg="",accent="#f5f4f4",glow="calm";
+    try{
+      savedBg=localStorage.getItem("flameDragonBg")||"";
+      accent=localStorage.getItem("flameDragonAccent")||accent;
+      glow=localStorage.getItem("flameDragonGlow")||glow;
+    }catch(_){}
+    if(!force && savedBg && savedBg!=="evoworld")return false;
     document.body.classList.add("fdh-legal-theme");
-    if(!document.querySelector(".fdh-legal-atmosphere")){
-      const layer=document.createElement("div");
-      layer.className="fdh-legal-atmosphere";
-      layer.setAttribute("aria-hidden","true");
-      document.body.prepend(layer);
-    }
+    if(/^#[0-9a-f]{6}$/i.test(accent))document.body.style.setProperty("--fdh-accent",accent);
+    const opacity=glow==="bright"?.9:glow==="medium"?.8:.62;
+    document.body.style.setProperty("--fdh-glow-opacity",String(opacity));
+    document.body.dataset.glow=glow;
     return true;
   }
 
@@ -370,6 +372,7 @@
   function init(){
     // Legal already owns its bespoke reveal/progress effects and backdrop.
     if(currentFile==="legal"){
+      addLegalAtmosphere(true);
       addBackToTop();
       return;
     }
