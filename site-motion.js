@@ -75,7 +75,7 @@
             <h3>Support</h3>
             <a href="contact.html">Contact Us</a>
             <a href="install-guide.html">Installation Guide</a>
-            <a href="about.html">About FLAME DRAGON HUB</a>
+            <a href="legal.html">Legal</a>
             <a class="fdh-footer-profile" href="account.html" aria-label="Open your player profile">
               <span class="fdh-footer-avatar" aria-hidden="true">🐉</span>
               <span class="fdh-footer-profile-copy"><strong class="fdh-footer-player-name">FLAME DRAGON</strong><small>YOUR PROFILE</small></span>
