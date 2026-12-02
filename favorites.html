@@ -135,83 +135,6 @@ body.tp-locked{overflow:hidden}
 }
 @keyframes tpSheen{0%{transform:translateX(-75%)}52%,100%{transform:translateX(75%)}}
 
-/* ===== extension / app preview ===== */
-.tp-preview-layout{display:grid;grid-template-columns:minmax(0,620px) minmax(0,1fr);gap:22px;align-items:start;justify-content:center}
-.tp-stage{
-  border:1px solid rgba(255,150,110,.24);border-radius:22px;overflow:hidden;
-  background:linear-gradient(160deg,#151a26,#0b0e16 72%);
-  box-shadow:0 22px 60px #0007
-}
-.tp-browserbar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#171b27;border-bottom:1px solid rgba(255,255,255,.08)}
-.tp-dots{display:flex;gap:5px}
-.tp-dots i{width:8px;height:8px;border-radius:50%;background:#4d5768}
-.tp-dots i:first-child{background:#ff6a5e}
-.tp-browserbar span{margin-left:6px;color:#9ba8bb;font-size:10px;letter-spacing:.09em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-
-.tp-slider{position:relative;padding:14px}
-.tp-track{display:grid;width:min(100%,540px);margin:0 auto;overflow:hidden;border-radius:14px;background:#0b0e16;transition:height .35s cubic-bezier(.2,.7,.2,1)}
-/* All slides share one grid cell so the frame keeps the tallest height and the
-   page never jumps while flipping. */
-.tp-slide{
-  grid-area:1/1;align-self:start;opacity:0;visibility:hidden;pointer-events:none;
-  transform:translate3d(22px,0,0) scale(.99);
-  transition:opacity .4s ease,transform .45s cubic-bezier(.2,.7,.2,1),visibility .4s;
-}
-.tp-slide.is-active{opacity:1;visibility:visible;pointer-events:auto;transform:none}
-
-.tp-popup{padding:13px;color:#f4f6fb;font:12px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
-.tp-ext-header{display:flex;align-items:center;gap:10px;padding:10px 11px;border:1px solid #344056;border-radius:12px;background:linear-gradient(120deg,#191e2b,#2a1b17)}
-.tp-ext-header img{width:34px;height:34px;border:1px solid rgba(255, 77, 90, .5);border-radius:9px;object-fit:cover}
-.tp-ext-header h3{margin:0;color:#c9a9ff;font-size:14px}
-.tp-ext-header p{margin:3px 0 0;color:#a4afc3;font-size:10px}
-.tp-ext-header p.tp-version{color:#a78bfa;font-weight:800;text-shadow:0 0 10px rgba(167,139,250,.28)}
-.tp-ext-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:9px 0}
-.tp-ext-tab{padding:8px 3px;border:1px solid #2a3548;border-radius:7px;background:#202838;color:#b9c4d6;text-align:center;font-size:9.5px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tp-ext-tab.active{background:#542b1c;border-color:#ff4d5a;color:#e9dcff}
-.tp-ext-section{margin-top:8px;padding:10px;border:1px solid #2a3548;border-radius:10px;background:#141925}
-.tp-ext-section h4{margin:0 0 8px;color:#c9a9ff;font-size:11px;letter-spacing:.04em}
-.tp-ext-pills{display:flex;flex-wrap:wrap;gap:6px}
-.tp-ext-pill{padding:6px 10px;border:1px solid #3a455c;border-radius:7px;background:#0f1420;color:#dce3ef;font-size:10px}
-.tp-ext-pill.on{border-color:#ff4d5a;background:#3a2116;color:#c9a9ff}
-.tp-ext-skins{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
-.tp-ext-skin{border:1px solid #2a3548;border-radius:8px;background:#0f1420;padding:4px;text-align:center}
-.tp-ext-skin img{width:100%;height:38px;object-fit:contain;display:block}
-.tp-ext-skin b{display:block;margin-top:3px;font-size:8px;color:#c9d3e2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.tp-ext-skin.sel{border-color:#8b5cf6;background:#241a44;box-shadow:0 0 12px rgba(139,92,246,.35)}
-.tp-ext-replace{display:grid;grid-template-columns:1fr 1fr;gap:7px}
-.tp-ext-replace div{padding:7px;border:1px solid #2a3548;border-radius:9px;background:#0f1420;text-align:center}
-.tp-ext-replace img{width:100%;height:58px;object-fit:contain;display:block}
-.tp-ext-replace small{display:block;margin-top:4px;color:#93a0b4;font-size:8.5px;letter-spacing:.08em}
-.tp-ext-replace b{display:block;font-size:9.5px;color:#e8edf7;margin-top:2px}
-.tp-ext-mapping{display:flex;align-items:center;gap:7px;padding:6px;border:1px solid #2a3548;border-radius:8px;background:#0f1420;margin-top:6px}
-.tp-ext-mapping img{width:28px;height:28px;object-fit:contain;border-radius:5px;background:#070a12}
-.tp-ext-mapping span{flex:1;min-width:0;font-size:9.5px;color:#dbe3ef;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.tp-ext-mapping em{font-style:normal;font-size:8.5px;color:#8f9bb0}
-.tp-ext-foot{margin-top:8px;padding:2px 2px 0;color:#8f9bb0;font-size:9px;line-height:1.5}
-
-/* slider controls */
-.tp-slider-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
-.tp-arrow{
-  width:34px;height:34px;display:grid;place-items:center;flex:0 0 auto;
-  border:1px solid rgba(255,150,110,.35);border-radius:11px;background:rgba(255,150,110,.08);
-  color:#c9a9ff;font-size:14px;cursor:pointer;transition:background .2s,transform .2s,border-color .2s
-}
-.tp-arrow:hover{background:rgba(255,150,110,.2);border-color:rgba(201, 169, 255, .7);transform:translateY(-1px)}
-.tp-arrow:disabled{opacity:.35;cursor:default;transform:none}
-.tp-dot-row{display:flex;align-items:center;justify-content:center;gap:7px;flex:1;min-width:0}
-.tp-dot{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.22);cursor:pointer;transition:width .25s ease,background .25s ease}
-.tp-dot.is-active{width:22px;border-radius:999px;background:linear-gradient(90deg,#ff7a5c,#c9a9ff)}
-.tp-slide-caption{min-height:16px;margin-top:9px;text-align:center;color:#c0b2bd;font-size:11px;letter-spacing:.04em}
-.tp-slide-caption b{color:#c9a9ff}
-
-.tp-side{display:grid;gap:12px}
-.tp-side-card{padding:15px 16px;border:1px solid var(--tp-line);border-radius:16px;background:linear-gradient(155deg,#241722,#150f17)}
-.tp-side-card h3{margin:0 0 9px;font-size:12px;letter-spacing:.1em;color:#c9a9ff}
-.tp-side-card ul{margin:0;padding:0 0 0 16px;color:#bfb2bd;font-size:11.5px;line-height:1.75}
-.tp-side-card li::marker{color:#ff8a6b}
-.tp-side-card p{margin:0;color:#bfb2bd;font-size:11.5px;line-height:1.7}
-.tp-disclaimer{margin-top:16px;padding:13px 15px;border:1px solid rgba(255,255,255,.1);border-radius:14px;background:rgba(255,255,255,.03);color:#b8aab8;font-size:11.5px;line-height:1.65}
-
 /* ===== lightbox ===== */
 .tp-lightbox{
   position:fixed;inset:0;z-index:999999;display:none;
@@ -252,8 +175,6 @@ body.tp-locked{overflow:hidden}
 }
 
 @media(max-width:1000px){
-  .tp-preview-layout{grid-template-columns:minmax(0,1fr)}
-  .tp-side{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 }
 @media(max-width:650px){
   .tp-page{width:calc(100% - 24px);padding-top:14px}
@@ -263,15 +184,11 @@ body.tp-locked{overflow:hidden}
   .tp-card-meta h3{font-size:11px}
   .tp-card-meta p{font-size:10px}
   .tp-zoom{display:none}
-  .tp-ext-skins{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .tp-ext-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .tp-browserbar span{font-size:9px}
   .tp-lb-img{max-height:52vh}
 }
 @media(prefers-reduced-motion:reduce){
   .tp-art,.tp-sheen,.tp-lb-img{animation:none!important}
   .tp-card-shell{opacity:1!important;transform:none!important}
-  .tp-slide{transition:opacity .2s linear}
   .tp-lightbox.is-open{animation:none}
 }
 
@@ -437,80 +354,7 @@ html.install-scroll-ready .install-roadmap li.is-visible{opacity:1;transform:tra
 <div class="skin-showcase-caption"><span class="skin-showcase-label">NOW SHOWCASING</span><h3 id="showcaseName">Archangel</h3><p id="showcaseFamily">GRIM REAPER COLLECTION</p></div>
 <div class="skin-showcase-progress"><span id="showcaseProgress"></span></div><div class="skin-showcase-foot"><span>✦ EVERY SKIN · AUTOMATIC SHOWCASE</span><span id="showcaseTotal">LOADING COLLECTION…</span></div>
 </div></div></section>
-<section class="tp-section" id="extension">
-    <div class="tp-section-head">
-      <div>
-        <h2>Extension Preview</h2>
-        <p>Use the arrows, the dots, or swipe to flip between the three screens.</p>
-      </div>
-    </div>
 
-    <div class="tp-preview-layout">
-      <div class="tp-stage">
-        <div class="tp-browserbar"><div class="tp-dots"><i></i><i></i><i></i></div><span>CHROME EXTENSION · POPUP PREVIEW</span></div>
-        <div class="tp-slider" id="extSlider" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Extension screens">
-          <div class="tp-track" id="extTrack">
-            <div class="tp-slide is-active" data-slide="0">
-              <div class="tp-popup">
-                <div class="tp-ext-header"><img src="assets/extension-preview/icon128.png" alt="FLAME DRAGON HUB extension icon"><div><h3>FLAME DRAGON HUB</h3><p class="tp-version">v1.7.0 · EvoWorld cosmetic tools</p></div></div>
-                <div class="tp-ext-tabs"><div class="tp-ext-tab active">Ghosts</div><div class="tp-ext-tab">Grim Reaper</div><div class="tp-ext-tab">Pumpkin Ghost</div><div class="tp-ext-tab">Ghostly Reaper</div><div class="tp-ext-tab">Pets</div></div>
-                <div class="tp-ext-section"><h4>1 · Choose a skin collection</h4><div class="tp-ext-pills"><span class="tp-ext-pill on">All skins</span><span class="tp-ext-pill">Search skins</span><span class="tp-ext-pill">184 skins</span></div><div class="tp-ext-skins" id="extSkinGrid"></div></div>
-              </div>
-            </div>
-
-            <div class="tp-slide" data-slide="1">
-              <div class="tp-popup">
-                <div class="tp-ext-header"><img src="assets/extension-preview/icon128.png" alt=""><div><h3>FLAME DRAGON HUB</h3><p>Replace one original skin · keep every frame</p></div></div>
-                <div class="tp-ext-section"><h4>2 · Choose the original skin to replace</h4>
-                  <div class="tp-ext-replace">
-                    <div><img src="assets/skins/grim-reaper/alien.png" alt=""><small>ORIGINAL TARGET</small><b>grim-reaper / alien</b></div>
-                    <div><img src="assets/skins/grim-reaper/archangel.webp" alt=""><small>WILL BE REPLACED WITH</small><b>Archangel</b></div>
-                  </div>
-                </div>
-                <div class="tp-ext-section"><h4>Actions</h4><div class="tp-ext-pills"><span class="tp-ext-pill on">+ Add / Update Active Skin</span><span class="tp-ext-pill">Restore original sprites</span><span class="tp-ext-pill">Reload EvoWorld</span></div></div>
-              </div>
-            </div>
-
-            <div class="tp-slide" data-slide="2">
-              <div class="tp-popup">
-                <div class="tp-ext-header"><img src="assets/extension-preview/icon128.png" alt=""><div><h3>FLAME DRAGON HUB</h3><p>3 active mappings</p></div></div>
-                <div class="tp-ext-section"><h4>3 · Active Skins</h4>
-                  <div class="tp-ext-mapping"><img src="assets/skins/grim-reaper/alien.png" alt=""><span>grim-reaper / alien → Archangel</span><em>idle · fly · attack</em></div>
-                  <div class="tp-ext-mapping"><img src="assets/skins/ghost/cultist.png" alt=""><span>ghost / cultist → Necromancer</span><em>idle · fly · attack</em></div>
-                  <div class="tp-ext-mapping"><img src="assets/skins/pumpkin-ghost/anarchess.png" alt=""><span>pumpkin-ghost / anarchess → Ember King</span><em>idle · fly · attack</em></div>
-                </div>
-                <div class="tp-ext-foot">Static visual preview only · No extension settings, game settings, pointer settings, or skin mappings are changed from this page.</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="tp-slider-bar">
-            <button class="tp-arrow" type="button" id="extPrev" aria-label="Previous screen">‹</button>
-            <div class="tp-dot-row" id="extDots" role="tablist" aria-label="Choose screen"></div>
-            <button class="tp-arrow" type="button" id="extNext" aria-label="Next screen">›</button>
-          </div>
-          <div class="tp-slide-caption" id="extCaption" aria-live="polite"></div>
-        </div>
-      </div>
-
-      <aside class="tp-side">
-        <div class="tp-side-card">
-          <h3>WHAT YOU CAN FLIP THROUGH</h3>
-          <ul>
-            <li>Skin library and collection tabs</li>
-            <li>Original → replacement picker</li>
-            <li>Active skin mappings</li>
-          </ul>
-        </div>
-        <div class="tp-side-card">
-          <h3>GOOD TO KNOW</h3>
-          <p>The extension preview is a non-interactive visual reconstruction. The extension package itself is not edited or installed by this page, and any download or activation control shown here is illustrative only.</p>
-        </div>
-      </aside>
-    </div>
-
-    <div class="tp-disclaimer">Everything on this page is a preview gallery. Skins are shown as artwork only — nothing is installed, applied, or changed in your browser or in EvoWorld.</div>
-  </section>
 </main>
 
 <div class="tp-lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Background preview">
@@ -547,16 +391,9 @@ const PACKS = [
 ];
 
 const CURSORS = ["emerald","cherry","royal_gold","cosmic","alien","shadow","ocean","magma","toxic","ice"];
-const PREVIEW_SKINS = [
-  ["alien","png"],["archangel","webp"],["assasin","png"],["abyss","png"],["autumn","png"],["Zombie","png"],
-  ["archive-01","png"],["archive-02","png"],["archive-03","png"],["archive-04","png"],["archive-05","png"],["archive-06","png"],["archive-07","png"],["bear","png"]
-];
-
 const favKey = "flameDragonTextureFavorites";
 const readFavs = () => { try { const v = JSON.parse(localStorage.getItem(favKey) || "[]"); return Array.isArray(v) ? v : []; } catch { return []; } };
 const writeFavs = v => { try { localStorage.setItem(favKey, JSON.stringify(v)); } catch {} };
-const titleCase = s => s.replaceAll("_"," ").replace(/\b\w/g, c => c.toUpperCase());
-
 function renderPacks(instant){
   const favs = readFavs();
   const grid = document.getElementById("packGrid");
@@ -630,96 +467,6 @@ function toggleFav(id){
   writeFavs(next);
   renderPacks(true);
   syncLightboxHeart();
-}
-
-function renderExtensionParts(){
-  const skins = document.getElementById("extSkinGrid");
-  PREVIEW_SKINS.forEach(([file, ext], i) => {
-    const tile = document.createElement("div");
-    tile.className = "tp-ext-skin" + (i === 3 ? " sel" : "");
-    const img = document.createElement("img");
-    img.className = "fdh-no-draw";
-    img.src = `assets/skins/grim-reaper/${file}.${ext}`;
-    img.alt = "";
-    img.loading = "lazy";
-    img.addEventListener("error", () => { img.src = "assets/skins/grim-reaper/alien.png"; }, { once: true });
-    const label = document.createElement("b");
-    label.textContent = titleCase(file.replace(/-0\d$/, ""));
-    tile.append(img, label);
-    skins.append(tile);
-  });
-
-}
-
-const SLIDE_LABELS = [
-  "Skin library and collection tabs",
-  "Original to replacement picker",
-  "Active skin mappings"
-];
-let slideIndex = 0;
-
-function showSlide(next){
-  const slides = [...document.querySelectorAll("#extTrack .tp-slide")];
-  const total = slides.length;
-  slideIndex = (next + total) % total;
-  slides.forEach((slide, i) => {
-    slide.classList.toggle("is-active", i === slideIndex);
-    slide.setAttribute("aria-hidden", String(i !== slideIndex));
-  });
-  document.querySelectorAll("#extDots .tp-dot").forEach((dot, i) => {
-    dot.classList.toggle("is-active", i === slideIndex);
-    dot.setAttribute("aria-selected", String(i === slideIndex));
-  });
-  syncTrackHeight();
-  const caption = document.getElementById("extCaption");
-  const strong = document.createElement("b");
-  strong.textContent = `Screen ${slideIndex + 1} / ${total}`;
-  caption.replaceChildren(strong, document.createTextNode(` · ${SLIDE_LABELS[slideIndex]}`));
-}
-
-/* The slides share one grid cell, so the frame would otherwise keep the tallest
-   slide's height. Pin it to the visible screen instead. */
-function syncTrackHeight(){
-  const track = document.getElementById("extTrack");
-  const active = track.querySelector(".tp-slide.is-active .tp-popup");
-  if (active) track.style.height = Math.ceil(active.getBoundingClientRect().height) + "px";
-}
-
-function initSlider(){
-  const track = document.getElementById("extTrack");
-  const dots = document.getElementById("extDots");
-  const slides = [...track.querySelectorAll(".tp-slide")];
-  slides.forEach((_, i) => {
-    const dot = document.createElement("button");
-    dot.type = "button";
-    dot.className = "tp-dot";
-    dot.setAttribute("role", "tab");
-    dot.setAttribute("aria-label", `Screen ${i + 1}`);
-    dot.addEventListener("click", () => showSlide(i));
-    dots.append(dot);
-  });
-  document.getElementById("extPrev").addEventListener("click", () => showSlide(slideIndex - 1));
-  document.getElementById("extNext").addEventListener("click", () => showSlide(slideIndex + 1));
-
-  const slider = document.getElementById("extSlider");
-  slider.addEventListener("keydown", event => {
-    if (event.key === "ArrowRight") { event.preventDefault(); showSlide(slideIndex + 1); }
-    if (event.key === "ArrowLeft") { event.preventDefault(); showSlide(slideIndex - 1); }
-  });
-
-  let startX = null;
-  track.addEventListener("pointerdown", event => { startX = event.clientX; }, { passive: true });
-  track.addEventListener("pointerup", event => {
-    if (startX === null) return;
-    const delta = event.clientX - startX;
-    startX = null;
-    if (Math.abs(delta) > 45) showSlide(slideIndex + (delta < 0 ? 1 : -1));
-  }, { passive: true });
-  track.addEventListener("pointercancel", () => { startX = null; }, { passive: true });
-
-  showSlide(0);
-  window.addEventListener("resize", syncTrackHeight, { passive: true });
-  window.addEventListener("load", syncTrackHeight, { once: true });
 }
 
 let lbIndex = 0;
@@ -814,8 +561,6 @@ function observeShells(){
 }
 
 renderPacks(false);
-renderExtensionParts();
-initSlider();
 initLightbox();
 observeShells();
 </script>
