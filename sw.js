@@ -20,7 +20,7 @@ const FILES_TO_CACHE = [
   "./account.html",
   "./developer.html",
   "./developer.js",
-  "./about.html",
+
   "./style.css",
   "./script.js",
   "./preferences.js",
