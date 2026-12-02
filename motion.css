@@ -1494,7 +1494,7 @@ body.legal-page.fdh-site-theme::before{content:none!important;display:none!impor
 }
 
 
-/* Hamza-inspired motion refinement: smooth scroll reveals, restrained lift and a soft light sweep. */
+/* Hamza-inspired motion refinement: smooth scroll reveals, restrained lift and a subtle hover glow. */
 .fdh-reveal{
   transform:translate3d(0,34px,0) scale(.975);
   filter:blur(5px);
