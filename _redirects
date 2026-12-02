@@ -1,1 +1,3 @@
 / /index.html 200
+/about /legal.html 301
+/about.html /legal.html 301
