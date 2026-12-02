@@ -1492,3 +1492,29 @@ body.legal-page.fdh-site-theme::before{content:none!important;display:none!impor
     animation:none!important;
   }
 }
+
+
+/* Hamza-inspired motion refinement: smooth scroll reveals, restrained lift and a soft light sweep. */
+.fdh-reveal{
+  transform:translate3d(0,34px,0) scale(.975);
+  filter:blur(5px);
+  transition:opacity .95s cubic-bezier(.16,1,.3,1),
+             transform 1.05s cubic-bezier(.16,1,.3,1),
+             filter .9s ease;
+}
+.fdh-reveal.fdh-visible{
+  transform:translate3d(0,0,0) scale(1);
+  filter:blur(0);
+}
+.fdh-tilt{
+  backface-visibility:hidden;
+  transform-origin:center center;
+}
+.fdh-tilt:hover{
+  box-shadow:0 24px 56px rgba(0,0,0,.38),
+             0 0 30px color-mix(in srgb,var(--fdh-accent,#ff4d5a) 18%,transparent)!important;
+}
+@media(prefers-reduced-motion:reduce){
+  .fdh-reveal,.fdh-reveal.fdh-visible{opacity:1;transform:none;filter:none;transition:none;will-change:auto}
+  .fdh-tilt,.fdh-tilt:hover{transform:none!important;transition:none!important}
+}
