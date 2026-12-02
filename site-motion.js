@@ -374,6 +374,7 @@
     if(currentFile==="legal"){
       addLegalAtmosphere(true);
       addBackToTop();
+      addGlobalFooter();
       return;
     }
     const legalTheme=addLegalAtmosphere();
