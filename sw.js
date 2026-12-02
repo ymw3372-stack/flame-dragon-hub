@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "fdh-v3.3.0-skins421-r9";
+const CACHE_NAME = "fdh-v3.3.0-skins421-r10";
 
 const FILES_TO_CACHE = [
   "./",
@@ -20,7 +20,7 @@ const FILES_TO_CACHE = [
   "./account.html",
   "./developer.html",
   "./developer.js",
-  "./about.html",
+
   "./style.css",
   "./script.js",
   "./preferences.js",
