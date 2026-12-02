@@ -3,6 +3,8 @@
 <head>
   <link rel="manifest" href="/manifest.json">
   <link rel="apple-touch-icon" href="/assets/logo.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/logo.png">
+  <link rel="shortcut icon" href="/assets/logo.png">
   <meta name="theme-color" content="#04030a">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -257,25 +259,88 @@
       .legal-card h2::after { transform: scaleX(1); }
       .legal-hero h1, body.legal-page::before, .legal-eyebrow::before { animation: none; }
     }
+    /* Shared FLAME DRAGON navbar: match Contact and the other current windows. */
+    body.legal-page .navbar {
+      min-height: 76px; display:flex; align-items:center; justify-content:space-between;
+      gap:18px; padding:10px 0; border-bottom:1px solid rgba(201,169,255,.17);
+      position:relative; z-index:20;
+    }
+    body.legal-page .navbar .brand {
+      display:flex; align-items:center; gap:10px; white-space:nowrap;
+      color:#e9dcff; text-decoration:none; font-size:15px; font-weight:900; letter-spacing:.06em;
+    }
+    body.legal-page .navbar .brand img {
+      width:42px; height:42px; object-fit:contain;
+      filter:drop-shadow(0 0 9px rgba(255,115,48,.35));
+    }
+    body.legal-page .navbar .brand span { color:#c9a9ff; }
+    body.legal-page .navbar .nav-links {
+      display:flex; align-items:center; justify-content:flex-end; flex-wrap:wrap; gap:6px;
+    }
+    body.legal-page .navbar .nav-links a {
+      padding:9px 12px; border:1px solid transparent; border-radius:10px;
+      color:#c9a9ff; text-decoration:none; font-size:12px; font-weight:700;
+      white-space:nowrap; transition:color .22s ease,background .22s ease,border-color .22s ease,transform .22s ease;
+    }
+    body.legal-page .navbar .nav-links a:hover {
+      color:#e9dcff; background:rgba(255,77,90,.09);
+      border-color:rgba(255,77,90,.28); transform:translateY(-1px);
+    }
+    body.legal-page .navbar .nav-links a.active {
+      color:#e9dcff; background:rgba(255,77,90,.13); border-color:rgba(255,77,90,.42);
+    }
+    @media(max-width:800px) {
+      body.legal-page .navbar { align-items:flex-start; flex-direction:column; gap:9px; padding:12px 0; }
+      body.legal-page .navbar .nav-links {
+        width:100%; justify-content:flex-start; flex-wrap:nowrap; overflow-x:auto;
+        overflow-y:hidden; padding:2px 0 8px; scrollbar-width:thin;
+      }
+      body.legal-page .navbar .nav-links a { flex:0 0 auto; }
+    }
+
+    /* Keep the floating control completely inside the viewport on every screen size. */
+    body.legal-page #toTop.to-top {
+      position:fixed !important;
+      right:max(16px, env(safe-area-inset-right)) !important;
+      bottom:max(16px, env(safe-area-inset-bottom)) !important;
+      left:auto !important; top:auto !important;
+      z-index:2147483000 !important;
+      display:grid !important; place-items:center !important;
+      box-sizing:border-box !important;
+      width:50px !important; min-width:50px !important; max-width:50px !important;
+      height:50px !important; min-height:50px !important; max-height:50px !important;
+      margin:0 !important; padding:0 !important;
+      overflow:visible !important; line-height:1 !important;
+      visibility:hidden; opacity:0; transform:translate3d(0,12px,0);
+      pointer-events:none; touch-action:manipulation;
+      -webkit-appearance:none; appearance:none;
+    }
+    body.legal-page #toTop.to-top.is-on {
+      visibility:visible; opacity:1; transform:translate3d(0,0,0); pointer-events:auto;
+    }
+    body.legal-page #toTop.to-top svg { display:block; width:21px; height:21px; flex:none; }
+    body.legal-page #toTop.to-top:focus-visible {
+      outline:2px solid var(--lg-violet-3); outline-offset:4px;
+    }
   </style>
 </head>
 
 <body class="legal-page">
   <div class="legal-progress" id="legalProgress" aria-hidden="true"></div>
 
-  <header class="topbar">
-    <div class="brand">
-      <img src="assets/logo.png" alt="FLAME DRAGON HUB">
+  <header class="navbar" style="width:min(1180px,92%);margin:0 auto">
+    <a class="brand" href="index.html" aria-label="FLAME DRAGON HUB Home">
+      <img src="assets/logo.png" alt="">
       <span>FLAME DRAGON HUB</span>
-    </div>
-    <nav class="navigation" aria-label="Main navigation">
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="evolutions.html">Evolutions</a>
       <a href="skins.html">Skins</a>
       <a href="favorites.html">App &amp; Extension</a>
       <a href="settings.html">Settings</a>
       <a href="contact.html">Contact</a>
-      <a href="legal.html" class="is-active" aria-current="page">Legal</a>
+      <a href="legal.html" class="active" aria-current="page">Legal</a>
       <a href="developer.html" class="developer-link" title="Owner access">✦ Developer</a>
     </nav>
   </header>
@@ -286,12 +351,12 @@
       <h1>Rules, privacy<br>and the fine print.</h1>
       <p>
         FLAME DRAGON HUB is a free, community-made companion for EvoWorld. This page explains
-        exactly what the website and the two browser extensions store, what they never touch,
+        exactly what the website and the browser extension stores, what they never touch,
         and the terms you accept by using them. It is written to match what the code actually
         does — nothing here claims a protection that is not implemented.
       </p>
       <div class="legal-meta">
-        <span>Last updated: <b>30 November 2026</b></span>
+        <span>Last updated: <b>2 December 2026</b></span>
         <span>Applies to: <b>flame-dragon-hub website</b></span>
         <span>Extension: <b>FLAME DRAGON SKINS &amp; EFFECTS 3.3.0</b></span>
       </div>
@@ -357,7 +422,7 @@
 
           <h3>Your choices</h3>
           <ul>
-            <li>You can use the website and both extensions without creating an account.</li>
+            <li>You can use the website and extension without creating an account.</li>
             <li>You can clear everything stored in your browser from the Settings page or your browser's site-data menu.</li>
             <li>You can request deletion of your account and its reviews by writing to the address in section 6. We will remove the account record and the reviews that belong to it.</li>
           </ul>
@@ -403,7 +468,7 @@
           <h2>3. Terms of Service</h2>
           <h3>Acceptance</h3>
           <p>
-            By using the FLAME DRAGON HUB website or either extension you agree to these terms.
+            By using the FLAME DRAGON HUB website or the extension you agree to these terms.
             If you do not agree, please stop using them.
           </p>
 
@@ -523,7 +588,7 @@
         <article class="legal-card legal-reveal" id="changes">
           <h2>7. Changes &amp; Last Updated</h2>
           <p>
-            <strong>Last updated: 1 December 2026.</strong> This revision follows the removal of the
+            <strong>Last updated: 2 December 2026.</strong> This revision follows the removal of the
             Worlds extension and PC Cursor Studio: <strong>FLAME DRAGON SKINS &amp; EFFECTS 3.3.0</strong>
             is now the only extension. It registers no content script; the on-demand, read-only game-tab
             scan that picks up unlisted skins is described above.
@@ -583,11 +648,12 @@
         if (progress) progress.style.width = pct.toFixed(2) + '%';
         if (toTop) toTop.classList.toggle('is-on', doc.scrollTop > 480);
       };
-      document.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll, { passive: true });
       onScroll();
 
       if (toTop) toTop.addEventListener('click', () => {
-        window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        window.scrollTo({ top: 0, left: 0, behavior: reduce ? 'auto' : 'smooth' });
       });
     })();
   </script>
