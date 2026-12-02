@@ -22,7 +22,7 @@
 (() => {
   const BG_PRESETS = new Set(["evoworld", "ember", "midnight", "forest"]);
   const DEFAULT_BG = "evoworld";
-  const DEFAULT_ACCENT = "#ff6a2b";
+  const DEFAULT_ACCENT = "#f5f4f4";
   const GLOW_LEVELS = new Set(["calm", "medium", "bright"]);
   const DEFAULT_GLOW = "calm";
   const apply = () => {
