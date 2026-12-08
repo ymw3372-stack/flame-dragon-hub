@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "fdh-v3.3.0-skins421-r11";
+const CACHE_NAME = "fdh-v3.3.0-skins421-r13";
 
 const FILES_TO_CACHE = [
   "./",
@@ -28,6 +28,8 @@ const FILES_TO_CACHE = [
   "./skins-data.js",
   "./auth.js",
   "./ban-guard.js",
+  "./lock.js",
+  "./unlock.html",
   "./cursor-glow.js",
   "./manifest.json",
   "./promo-banner.css?v=3.3.0",

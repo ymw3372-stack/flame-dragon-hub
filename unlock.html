@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فتح الموقع | FLAME DRAGON HUB</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" sizes="any" href="/assets/logo.png">
+<meta name="theme-color" content="#0b070c">
+<style>
+  :root {
+    --fdh-red: #ff4d5a;
+    --fdh-text: #fff4f6;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 22px;
+    background:
+      radial-gradient(circle at 50% 34%, rgba(255, 77, 90, .15), transparent 58%),
+      radial-gradient(circle at 50% 108%, rgba(124, 58, 237, .12), transparent 62%),
+      #0b070c;
+    color: var(--fdh-text);
+    font-family: "Segoe UI", Tahoma, "Noto Kufi Arabic", Arial, sans-serif;
+    font-weight: 300;
+  }
+
+  .panel {
+    width: 100%;
+    max-width: 360px;
+    text-align: center;
+  }
+
+  .mark {
+    width: clamp(120px, 26vmin, 170px);
+    height: auto;
+    display: block;
+    margin: 0 auto 26px;
+    filter: drop-shadow(0 0 26px rgba(255, 60, 80, .38));
+  }
+
+  h1 {
+    font-size: 13.5px;
+    font-weight: 300;
+    letter-spacing: .2px;
+    color: rgba(255, 246, 247, .78);
+    margin-bottom: 6px;
+  }
+
+  .hint {
+    font-size: 12.5px;
+    line-height: 1.9;
+    color: rgba(255, 246, 247, .45);
+    margin-bottom: 24px;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid rgba(255, 255, 255, .13);
+    border-radius: 11px;
+    background: rgba(255, 255, 255, .04);
+    color: var(--fdh-text);
+    font: inherit;
+    font-size: 14px;
+    text-align: center;
+    letter-spacing: 2px;
+    outline: none;
+    transition: border-color .18s ease, background .18s ease;
+  }
+
+  input:focus {
+    border-color: rgba(255, 77, 90, .55);
+    background: rgba(255, 255, 255, .06);
+  }
+
+  button {
+    padding: 13px 18px;
+    border: 0;
+    border-radius: 11px;
+    background: linear-gradient(120deg, #b3132a, #7c3aed);
+    color: #fff;
+    font: inherit;
+    font-size: 13.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: filter .18s ease, transform .18s ease;
+  }
+
+  button:hover { filter: brightness(1.12); }
+  button:active { transform: translateY(1px); }
+  button.ghost {
+    background: none;
+    border: 1px solid rgba(255, 255, 255, .14);
+    color: rgba(255, 246, 247, .62);
+  }
+
+  .status {
+    min-height: 20px;
+    margin-top: 16px;
+    font-size: 12.5px;
+    line-height: 1.8;
+    color: rgba(255, 246, 247, .55);
+  }
+
+  .status.error { color: #ff8b95; }
+  .status.ok { color: #8fe3b0; }
+
+  .shake { animation: shake .34s ease; }
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-6px); }
+    75% { transform: translateX(6px); }
+  }
+
+  footer {
+    margin-top: 34px;
+    font-size: 11.5px;
+    line-height: 1.9;
+    color: rgba(255, 246, 247, .3);
+  }
+
+  code {
+    font-family: Consolas, Menlo, monospace;
+    font-size: 11px;
+    color: rgba(255, 246, 247, .45);
+  }
+
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main class="panel">
+  <img class="mark" src="/assets/logo.png" alt="FLAME DRAGON HUB" draggable="false">
+  <h1>فتح الموقع</h1>
+  <p class="hint">أدخل كلمة المرور لفتح FLAME DRAGON HUB في هذا المتصفح.</p>
+
+  <form id="unlock-form" autocomplete="off">
+    <input id="unlock-code" type="password" placeholder="كلمة المرور" aria-label="كلمة المرور" autofocus>
+    <button type="submit">فتح الموقع</button>
+  </form>
+
+  <div id="unlock-status" class="status" role="status" aria-live="polite"></div>
+
+  <form id="relock-form" hidden>
+    <button type="submit" class="ghost">إغلاق الموقع في هذا المتصفح</button>
+  </form>
+
+  <footer>
+    لفتح الموقع لكل الزوار: اجعل <code>SITE_LOCKED = false</code> في <code>lock.js</code>.
+  </footer>
+</main>
+
+<script>
+  // Change this passcode before publishing.
+  var PASSCODE = "FLAME2026";
+  var UNLOCK_KEY = "flameDragonSiteUnlocked";
+
+  var form = document.getElementById("unlock-form");
+  var input = document.getElementById("unlock-code");
+  var statusEl = document.getElementById("unlock-status");
+  var relockForm = document.getElementById("relock-form");
+
+  function setStatus(message, kind) {
+    statusEl.textContent = message;
+    statusEl.className = "status" + (kind ? " " + kind : "");
+  }
+
+  function isUnlocked() {
+    try {
+      return localStorage.getItem(UNLOCK_KEY) === "1";
+    } catch (error) {
+      return false;
+    }
+  }
+
+  function syncState() {
+    var unlocked = isUnlocked();
+    form.hidden = unlocked;
+    relockForm.hidden = !unlocked;
+    if (unlocked) setStatus("الموقع مفتوح في هذا المتصفح.", "ok");
+  }
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    if (input.value.trim() !== PASSCODE) {
+      setStatus("كلمة المرور غير صحيحة.", "error");
+      input.classList.remove("shake");
+      void input.offsetWidth;
+      input.classList.add("shake");
+      input.select();
+      return;
+    }
+
+    try {
+      localStorage.setItem(UNLOCK_KEY, "1");
+    } catch (error) {
+      setStatus("تعذر حفظ الفتح: المتصفح يمنع التخزين المحلي.", "error");
+      return;
+    }
+
+    setStatus("تم الفتح. جارٍ التحويل…", "ok");
+    syncState();
+    setTimeout(function () {
+      location.replace("/");
+    }, 700);
+  });
+
+  relockForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+    try {
+      localStorage.removeItem(UNLOCK_KEY);
+    } catch (error) {
+      // Nothing to clear.
+    }
+    input.value = "";
+    syncState();
+    setStatus("تم إغلاق الموقع في هذا المتصفح.", "");
+  });
+
+  syncState();
+</script>
+</body>
+</html>
