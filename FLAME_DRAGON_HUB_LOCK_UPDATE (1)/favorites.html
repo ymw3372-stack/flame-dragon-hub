@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="apple-touch-icon" href="/assets/logo.png">
+  <meta name="theme-color" content="#100b10">
+<meta charset="utf-8">
+<script src="/lock.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100b10">
+<title>Install Guide | FLAME DRAGON HUB</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="motion.css">
+<link rel="stylesheet" href="/promo-banner.css?v=3.3.0">
+<style>
+:root{
+  --tp-text:#fff4f6;
+  --tp-muted:#b8aab8;
+  --tp-line:rgba(255,170,140,.16);
+  --tp-radius:18px;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  color:var(--tp-text);
+  font-family:Arial,Helvetica,sans-serif;
+  text-align:left;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(130,22,45,.24),transparent 52%),
+    radial-gradient(ellipse at 90% 12%,rgba(255, 77, 90, .08),transparent 44%),
+    #100b10;
+  background-attachment:fixed;
+}
+/* style.css paints two drifting ember glows for the old shell; this page uses
+   the flat #100b10 backdrop the other hub pages use. */
+body::before,body::after{content:none!important;display:none!important}
+body.tp-locked{overflow:hidden}
+
+/* ===== header — same shell as index.html / skins.html ===== */
+.navbar{
+  position:relative;z-index:100;
+  width:min(1150px,92%);min-height:76px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.brand{display:flex;align-items:center;gap:10px;color:#fff4f6;font-size:16px;font-weight:900;letter-spacing:1px;white-space:nowrap;text-decoration:none}
+.brand img{width:38px;height:38px;object-fit:contain;filter:drop-shadow(0 0 8px rgba(255,55,80,.7))}
+.brand span{color:#ff4657}
+.nav-links{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:7px;min-width:0}
+.nav-links a{display:inline-flex;align-items:center;justify-content:center;padding:10px 13px;border:1px solid transparent;border-radius:10px;color:#b8aab8;font-size:13px;text-decoration:none;transition:color .25s,background .25s,border-color .25s,transform .25s}
+.nav-links a:hover,.nav-links a:focus-visible{color:#fff;background:rgba(255,70,87,.12);border-color:rgba(255,70,87,.38);transform:translateY(-2px);outline:none}
+.nav-links a.active{color:#fff;background:rgba(255,70,87,.15);border-color:rgba(255,70,87,.42);box-shadow:0 0 18px rgba(255,70,87,.12)}
+@media(max-width:800px){
+  .navbar{flex-direction:column;align-items:flex-start;justify-content:center;padding:14px 0;gap:10px}
+  .navbar .nav-links{width:100%;justify-content:flex-start!important;flex-wrap:nowrap!important;row-gap:0!important;overflow-x:auto;overflow-y:hidden;padding-bottom:8px;scrollbar-width:thin}
+  .navbar .nav-links a{flex:0 0 auto;white-space:nowrap!important}
+}
+
+/* ===== page ===== */
+.tp-page{width:min(1320px,94%);margin:0 auto;padding:24px 0 84px}
+
+.tp-hero{
+  position:relative;overflow:hidden;
+  padding:clamp(24px,4.4vw,48px);
+  border:1px solid rgba(255,120,110,.22);border-radius:26px;
+  background:
+    radial-gradient(ellipse at 88% 6%,rgba(201, 169, 255, .14),transparent 40%),
+    linear-gradient(135deg,#2b1621,#120d14 72%);
+  box-shadow:0 22px 70px #0006;
+}
+.tp-kicker{display:inline-block;font-size:11px;font-weight:900;letter-spacing:.2em;color:#ff9da7}
+.tp-hero h1{margin:12px 0 10px;font-size:clamp(30px,5vw,50px);line-height:1.05;color:#fff5f6}
+.tp-hero h1 em{font-style:normal;color:#c9a9ff}
+.tp-hero p{max-width:720px;margin:0;color:#c6b6c2;font-size:15px;line-height:1.75}
+.tp-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tp-chip{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border:1px solid rgba(201, 169, 255, .28);border-radius:999px;background:rgba(201, 169, 255, .06);color:#c9a9ff;font-size:11px;font-weight:800;letter-spacing:.04em}
+.tp-chip b{color:#e9dcff}
+
+.tp-section{margin-top:46px;scroll-margin-top:20px}
+.tp-section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px}
+.tp-section-head h2{margin:0;font-size:clamp(21px,3vw,29px);color:#fff}
+.tp-section-head p{margin:7px 0 0;color:var(--tp-muted);font-size:13px;line-height:1.55;max-width:640px}
+.tp-count{flex:0 0 auto;padding:7px 12px;border:1px solid rgba(255,120,130,.3);border-radius:999px;background:rgba(255,70,87,.08);color:#ff9da7;font-size:11px;font-weight:800;letter-spacing:.06em;white-space:nowrap}
+
+/* ===== background cards ===== */
+.tp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:16px}
+.tp-card-shell{opacity:0;transform:translate3d(0,20px,0);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*45ms)}
+.tp-card-shell.is-in{opacity:1;transform:none}
+
+.tp-card{
+  position:relative;display:flex;flex-direction:column;height:100%;
+  border:1px solid var(--tp-line);border-radius:var(--tp-radius);
+  background:linear-gradient(160deg,#261823,#130e15 78%);
+  box-shadow:0 14px 34px #0005;overflow:hidden;text-align:left;
+  transition:border-color .28s ease,box-shadow .3s ease,background .3s ease;
+}
+.tp-card:hover,.tp-card:focus-within{border-color:rgba(255,120,95,.55);box-shadow:0 22px 46px #0007,0 0 30px rgba(255,90,70,.14)}
+.tp-art-wrap:focus-visible{outline:2px solid rgba(201, 169, 255, .9);outline-offset:-3px}
+.tp-art-wrap{position:relative;overflow:hidden;aspect-ratio:16/10;background:#1d131d;cursor:pointer}
+.tp-art{display:block;width:100%;height:100%;object-fit:cover;animation:tpDrift var(--drift,26s) ease-in-out infinite alternate;animation-delay:calc(var(--i,0)*-1.4s);will-change:transform}
+.tp-card:hover .tp-art{filter:brightness(1.12) saturate(1.08)}
+.tp-sheen{
+  position:absolute;inset:-10% -40%;pointer-events:none;
+  background:linear-gradient(112deg,transparent 38%,rgba(201, 169, 255, .24) 50%,transparent 62%);
+  transform:translateX(-70%);
+  animation:tpSheen 8.5s ease-in-out infinite;animation-delay:calc(var(--i,0)*.5s);
+}
+.tp-badge{
+  position:absolute;left:10px;bottom:10px;padding:4px 8px;border-radius:7px;
+  background:rgba(10,6,10,.72);border:1px solid rgba(255,255,255,.16);
+  color:#e9dcff;font-size:9px;font-weight:900;letter-spacing:.1em;backdrop-filter:blur(4px)
+}
+.tp-zoom{
+  position:absolute;top:10px;right:10px;width:28px;height:28px;display:grid;place-items:center;
+  border-radius:9px;background:rgba(10,6,10,.66);border:1px solid rgba(255,255,255,.18);
+  color:#e9dcff;font-size:13px;opacity:0;transform:translateY(-4px);
+  transition:opacity .25s ease,transform .25s ease
+}
+.tp-card:hover .tp-zoom,.tp-art-wrap:focus-visible .tp-zoom{opacity:1;transform:none}
+.tp-card-meta{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:12px 13px 14px}
+.tp-card-meta h3{margin:0;font-size:13px;letter-spacing:.03em;color:#fff}
+.tp-card-meta p{margin:5px 0 0;font-size:11px;line-height:1.45;color:#b8aab8}
+.tp-heart{
+  flex:0 0 32px;width:32px;height:32px;display:grid;place-items:center;
+  border:1px solid rgba(255,255,255,.16);border-radius:10px;background:rgba(255,255,255,.05);
+  color:#ff9da7;font-size:15px;line-height:1;cursor:pointer;transition:background .2s,border-color .2s,color .2s
+}
+.tp-heart:hover{background:rgba(255,70,87,.16);border-color:rgba(255,70,87,.6)}
+.tp-heart[aria-pressed="true"]{background:rgba(255,70,87,.2);border-color:rgba(255,105,122,.85);color:#ff5265}
+.tp-card.is-fav{border-color:rgba(255,105,122,.5)}
+
+@keyframes tpDrift{
+  0%{transform:scale(1.03) translate3d(0,0,0)}
+  50%{transform:scale(1.11) translate3d(-1.6%,1.3%,0)}
+  100%{transform:scale(1.06) translate3d(1.4%,-1%,0)}
+}
+@keyframes tpSheen{0%{transform:translateX(-75%)}52%,100%{transform:translateX(75%)}}
+
+/* ===== lightbox ===== */
+.tp-lightbox{
+  position:fixed;inset:0;z-index:999999;display:none;
+  align-items:center;justify-content:center;padding:clamp(12px,3vw,40px);
+  background:rgba(8,4,8,.92);backdrop-filter:blur(10px)
+}
+.tp-lightbox.is-open{display:flex;animation:tpFade .3s ease}
+.tp-lb-inner{width:min(1040px,100%);display:grid;gap:14px}
+.tp-lb-frame{position:relative;overflow:hidden;border:1px solid rgba(255,150,110,.35);border-radius:20px;background:#0a070c;box-shadow:0 30px 90px #000a}
+.tp-lb-img{display:block;width:100%;max-height:min(66vh,620px);object-fit:cover;animation:tpKenBurns 24s ease-in-out infinite alternate}
+.tp-lb-close{
+  position:absolute;top:12px;right:12px;width:38px;height:38px;display:grid;place-items:center;
+  border:1px solid rgba(255,255,255,.24);border-radius:12px;background:rgba(10,6,10,.7);
+  color:#fff;font-size:18px;cursor:pointer;transition:background .2s
+}
+.tp-lb-close:hover{background:rgba(255,70,87,.4)}
+.tp-lb-nav{
+  position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;display:grid;place-items:center;
+  border:1px solid rgba(255,255,255,.22);border-radius:50%;background:rgba(10,6,10,.66);
+  color:#fff;font-size:16px;cursor:pointer;transition:background .2s
+}
+.tp-lb-nav:hover{background:rgba(255,120,90,.4)}
+.tp-lb-prev{left:12px}.tp-lb-next{right:12px}
+.tp-lb-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.tp-lb-bar h3{margin:0;font-size:16px;color:#fff}
+.tp-lb-bar p{margin:5px 0 0;font-size:12px;color:#c0b2bd;max-width:640px;line-height:1.6}
+.tp-lb-heart{
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;padding:10px 16px;
+  border:1px solid rgba(255,105,122,.55);border-radius:12px;background:rgba(255,70,87,.14);
+  color:#ff9da7;font-size:12px;font-weight:800;cursor:pointer
+}
+.tp-lb-heart[aria-pressed="true"]{background:rgba(255,70,87,.28);color:#ff5265}
+@keyframes tpFade{from{opacity:0}to{opacity:1}}
+@keyframes tpKenBurns{
+  0%{transform:scale(1) translate3d(0,0,0)}
+  50%{transform:scale(1.1) translate3d(-1.8%,1.4%,0)}
+  100%{transform:scale(1.04) translate3d(1.6%,-1.2%,0)}
+}
+
+@media(max-width:1000px){
+}
+@media(max-width:650px){
+  .tp-page{width:calc(100% - 24px);padding-top:14px}
+  .tp-section{margin-top:34px}
+  .tp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .tp-card-meta{padding:10px}
+  .tp-card-meta h3{font-size:11px}
+  .tp-card-meta p{font-size:10px}
+  .tp-zoom{display:none}
+  .tp-lb-img{max-height:52vh}
+}
+@media(prefers-reduced-motion:reduce){
+  .tp-art,.tp-sheen,.tp-lb-img{animation:none!important}
+  .tp-card-shell{opacity:1!important;transform:none!important}
+  .tp-lightbox.is-open{animation:none}
+}
+
+.install-showcase{position:relative;isolation:isolate;margin:30px 0 52px;padding:clamp(22px,4vw,42px);border:1px solid rgba(255,130,110,.3);border-radius:28px;overflow:hidden;background:radial-gradient(ellipse at 82% 16%,rgba(255,115,95,.14),transparent 35%),radial-gradient(ellipse at 12% 95%,rgba(127,77,255,.13),transparent 38%),linear-gradient(135deg,#241522,#100d17 62%,#17101d);box-shadow:0 28px 85px #0008,0 0 42px rgba(255,80,90,.08)}
+.install-showcase:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.045) 50%,transparent 80%);background-size:220% 100%;animation:installSweep 9s ease-in-out infinite}
+@keyframes installSweep{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+.install-showcase-heading{text-align:center;max-width:760px;margin:0 auto 30px;animation:installTextReveal .85s cubic-bezier(.2,.8,.2,1) both}
+.install-eyebrow{display:inline-block;color:#c9a9ff;font-size:10px;font-weight:950;letter-spacing:.25em}
+.install-showcase-heading h2{margin:11px 0 9px;color:#fff;font-size:clamp(27px,4vw,42px);letter-spacing:-.03em;text-shadow:0 0 30px rgba(255,125,100,.22)}
+.install-showcase-heading p{margin:0;color:#c4b5c5;font-size:14px;line-height:1.7}
+.install-showcase-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:20px;align-items:stretch}
+.install-steps-panel,.skin-showcase-panel{position:relative;min-width:0;border:1px solid rgba(255,255,255,.1);border-radius:21px;background:linear-gradient(150deg,rgba(37,27,42,.94),rgba(17,14,24,.96));box-shadow:0 15px 45px #0005;overflow:hidden}
+.install-steps-panel{padding:clamp(18px,2.6vw,28px);animation:installTextReveal .8s .12s both}
+.install-panel-kicker{color:#ff4d5a;font-size:10px;font-weight:950;letter-spacing:.18em}
+.install-steps-panel h3{margin:9px 0 19px;color:#fff;font-size:clamp(19px,2.2vw,25px);line-height:1.25}
+.install-roadmap{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.install-roadmap li{display:flex;align-items:flex-start;gap:12px;padding:10px 11px;border:1px solid rgba(255,255,255,.065);border-radius:13px;background:rgba(255,255,255,.025);animation:installTextReveal .65s both;animation-delay:calc(var(--step,0)*75ms)}
+.install-roadmap li:nth-child(1){--step:1}.install-roadmap li:nth-child(2){--step:2}.install-roadmap li:nth-child(3){--step:3}.install-roadmap li:nth-child(4){--step:4}.install-roadmap li:nth-child(5){--step:5}.install-roadmap li:nth-child(6){--step:6}
+.install-roadmap li>span{flex:0 0 34px;width:34px;height:34px;display:grid;place-items:center;border:1px solid rgba(255,163,125,.35);border-radius:10px;background:linear-gradient(145deg,rgba(255,105,95,.2),rgba(137,82,220,.16));color:#c9a9ff;font-size:11px;font-weight:950}
+.install-roadmap b{display:block;color:#fff;font-size:13px}.install-roadmap p{margin:4px 0 0;color:#bdb0c0;font-size:11px;line-height:1.55}.install-roadmap code{color:#c9a9ff;font-size:10px}
+.install-full-guide{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px;padding:14px 16px;border:1px solid rgba(255,150,120,.55);border-radius:12px;background:linear-gradient(110deg,#b8324c,#7130a0);color:#fff;text-decoration:none;font-size:10px;font-weight:950;letter-spacing:.08em;box-shadow:0 10px 25px rgba(179,48,90,.2);transition:transform .25s,filter .25s,box-shadow .25s}
+.install-full-guide:hover{transform:translateY(-3px);filter:brightness(1.12);box-shadow:0 15px 32px rgba(179,48,90,.32)}.install-full-guide span{font-size:18px}
+.skin-showcase-panel{padding:18px 18px 15px;display:flex;flex-direction:column;min-height:100%;background:radial-gradient(ellipse at 50% 45%,rgba(105,72,190,.17),transparent 52%),linear-gradient(155deg,#171725,#0d0e18)}
+.skin-showcase-top,.skin-showcase-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;color:#a9a0bd;font-size:9px;font-weight:900;letter-spacing:.13em}.skin-showcase-top b{color:#c9a9ff;font-variant-numeric:tabular-nums}
+.skin-orbit{position:relative;display:grid;place-items:center;min-height:330px;flex:1;isolation:isolate;perspective:900px}
+.skin-orbit:before,.skin-orbit:after{content:"";position:absolute;width:78%;height:72%;border:1px solid rgba(184,150,255,.12);border-radius:50%;transform:rotate(-17deg);pointer-events:none}.skin-orbit:after{width:58%;height:88%;transform:rotate(24deg);border-color:rgba(201, 169, 255, .1)}
+.skin-orbit-glow{position:absolute;width:48%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(172,111,255,.32),rgba(255,110,120,.1) 45%,transparent 72%);filter:blur(16px);animation:skinGlowPulse 3.8s ease-in-out infinite}
+@keyframes skinGlowPulse{50%{transform:scale(1.22);opacity:.7}}
+.skin-orbit-card{position:absolute;display:grid;place-items:center;width:35%;height:66%;border:1px solid rgba(255,255,255,.14);border-radius:22px;background:linear-gradient(145deg,rgba(48,41,68,.9),rgba(17,16,29,.95));box-shadow:0 18px 38px #0009;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .5s,filter .5s;overflow:hidden}.skin-orbit-card img{width:90%;height:90%;object-fit:contain;filter:drop-shadow(0 12px 17px rgba(0,0,0,.55))}
+.skin-orbit-card.main-skin{z-index:3;width:43%;height:76%;border-color:rgba(201, 169, 255, .55);box-shadow:0 20px 55px #000b,0 0 35px rgba(171,112,255,.22);animation:skinHeroFloat 3.6s ease-in-out infinite}
+@keyframes skinHeroFloat{50%{transform:translateY(-9px) rotateY(-3deg)}}
+.skin-orbit-card.side-left{z-index:2;left:3%;opacity:.62;transform:translateX(12%) rotateY(23deg) scale(.8);filter:blur(.5px)}.skin-orbit-card.side-right{z-index:2;right:3%;opacity:.62;transform:translateX(-12%) rotateY(-23deg) scale(.8);filter:blur(.5px)}
+.skin-orbit.is-changing .main-skin{opacity:0;transform:translateY(18px) scale(.88) rotateY(18deg)}.skin-orbit.is-changing .side-left{transform:translateX(-8%) rotateY(32deg) scale(.72);opacity:.2}.skin-orbit.is-changing .side-right{transform:translateX(8%) rotateY(-32deg) scale(.72);opacity:.2}
+.skin-scanline{position:absolute;inset:-50% 0;pointer-events:none;background:linear-gradient(transparent 42%,rgba(255,255,255,.13) 50%,transparent 58%);animation:skinScan 5s linear infinite}
+@keyframes skinScan{to{transform:translateY(100%)}}
+.skin-showcase-caption{text-align:center;margin:2px 0 14px}.skin-showcase-label{color:#b39adf;font-size:9px;font-weight:950;letter-spacing:.2em}.skin-showcase-caption h3{margin:5px 0;color:#fff;font-size:clamp(19px,2.5vw,27px);text-shadow:0 0 20px rgba(190,150,255,.3)}.skin-showcase-caption p{margin:0;color:#ff4d5a;font-size:9px;font-weight:850;letter-spacing:.14em}
+.skin-showcase-progress{height:3px;margin:0 0 13px;border-radius:9px;background:#ffffff14;overflow:hidden}.skin-showcase-progress span{display:block;width:0;height:100%;border-radius:inherit;background:linear-gradient(90deg,#9e78ff,#ff9b79);transition:width .35s ease}.skin-showcase-foot{font-size:8px;letter-spacing:.1em}
+@keyframes installTextReveal{from{opacity:0;transform:translateY(22px);filter:blur(5px)}to{opacity:1;transform:none;filter:blur(0)}}
+@media(max-width:900px){.install-showcase-grid{grid-template-columns:1fr}.skin-showcase-panel{min-height:500px}.skin-orbit{min-height:330px}}
+@media(max-width:560px){.install-showcase{padding:18px 13px;border-radius:21px}.install-roadmap li{padding:9px}.install-roadmap p{font-size:10px}.skin-showcase-panel{min-height:440px;padding:14px 10px}.skin-orbit{min-height:290px}.skin-orbit-card{border-radius:15px}.skin-showcase-foot{font-size:7px}}
+@media(prefers-reduced-motion:reduce){.install-showcase:before,.skin-orbit-glow,.skin-orbit-card.main-skin,.skin-scanline{animation:none!important}.install-showcase-heading,.install-steps-panel,.install-roadmap li{animation:none!important;opacity:1;transform:none;filter:none}.skin-orbit-card,.skin-showcase-progress span{transition:none!important}}
+
+
+/* Install Guide refinement: readable type and calm scroll-triggered steps */
+.install-showcase-heading h2{font-size:clamp(34px,5vw,54px);line-height:1.08}
+.install-showcase-heading p{font-size:clamp(15px,1.35vw,17px)}
+.install-panel-kicker{font-size:12px}
+.install-steps-panel h3{font-size:clamp(23px,2.5vw,30px)}
+.install-roadmap{gap:13px}
+.install-roadmap li{padding:14px 15px;gap:14px;opacity:1;transform:none;filter:none;animation:none!important;transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1),border-color .3s ease,background .3s ease}
+.install-roadmap b{font-size:clamp(15px,1.3vw,17px);line-height:1.35}
+.install-roadmap p{font-size:clamp(13px,1.1vw,14px);line-height:1.65}
+.install-roadmap li>span{flex-basis:40px;width:40px;height:40px;font-size:13px;border-radius:12px}
+.install-full-guide{font-size:12px;padding:16px 18px}
+html.install-scroll-ready .install-roadmap li{opacity:0;transform:translateY(18px)}
+html.install-scroll-ready .install-roadmap li.is-visible{opacity:1;transform:translateY(0)}
+.install-roadmap li.is-visible{border-color:rgba(255,163,125,.19);background:rgba(255,255,255,.035)}
+.install-showcase-heading,.install-steps-panel{animation:none}
+.skin-orbit{perspective:none}
+.skin-orbit-card{transition:opacity .7s ease,transform .7s cubic-bezier(.22,.7,.25,1),border-color .7s ease;box-shadow:0 12px 28px #0007}
+.skin-orbit-card.main-skin{animation:skinHeroFloat 5.8s ease-in-out infinite;box-shadow:0 14px 36px #0008,0 0 22px rgba(171,112,255,.14)}
+@keyframes skinHeroFloat{50%{transform:translateY(-4px)}}
+.skin-orbit-card.side-left{left:4%;opacity:.72;transform:translateX(7%) scale(.84);filter:none}
+.skin-orbit-card.side-right{right:4%;opacity:.72;transform:translateX(-7%) scale(.84);filter:none}
+.skin-orbit.is-changing .main-skin{opacity:.25;transform:translateY(7px) scale(.96)}
+.skin-orbit.is-changing .side-left{transform:translateX(2%) scale(.82);opacity:.42}
+.skin-orbit.is-changing .side-right{transform:translateX(-2%) scale(.82);opacity:.42}
+.skin-scanline{opacity:.28;animation-duration:9s}
+@media(max-width:560px){
+ .install-showcase-heading h2{font-size:clamp(30px,8vw,40px)}
+ .install-roadmap b{font-size:15px}
+ .install-roadmap p{font-size:13px}
+ .install-roadmap li>span{flex-basis:38px;width:38px;height:38px}
+}
+@media(prefers-reduced-motion:reduce){
+ html.install-scroll-ready .install-roadmap li{opacity:1;transform:none}
+ .install-roadmap li,.skin-orbit-card{transition:none!important}
+}
+
+
+/* Left Install Guide: polished step-card carousel. The right showcase stays untouched. */
+.install-roadmap{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:0;min-height:184px;margin-top:4px}
+.install-roadmap li{grid-area:1/1;align-self:stretch;min-height:184px;display:flex;align-items:center;padding:clamp(20px,2.5vw,30px);gap:18px;border:1px solid rgba(201, 169, 255, .22);border-radius:18px;background:linear-gradient(135deg,rgba(255,255,255,.075),rgba(255,255,255,.018));box-shadow:inset 0 1px 0 rgba(255,255,255,.055),0 14px 32px rgba(0,0,0,.2);opacity:0;visibility:hidden;pointer-events:none;transform:translateX(26px) scale(.985);filter:blur(3px);transition:opacity .48s ease,transform .58s cubic-bezier(.2,.75,.25,1),filter .48s ease,visibility .48s}
+.install-roadmap li.is-active{opacity:1;visibility:visible;pointer-events:auto;transform:translateX(0) scale(1);filter:blur(0);border-color:rgba(201, 169, 255, .42);background:linear-gradient(135deg,rgba(255,126,104,.12),rgba(133,91,202,.09) 58%,rgba(255,255,255,.035));}
+.install-roadmap li>span{flex-basis:54px;width:54px;height:54px;border-radius:15px;font-size:17px;box-shadow:0 8px 22px rgba(255,100,90,.12)}
+.install-roadmap b{font-size:clamp(18px,1.7vw,21px);line-height:1.35}
+.install-roadmap p{font-size:clamp(15px,1.25vw,16px);line-height:1.7}
+.install-carousel-controls{display:flex;align-items:center;justify-content:center;gap:15px;margin-top:18px}
+.install-step-arrow{width:38px;height:38px;display:grid;place-items:center;border:1px solid rgba(255,170,130,.3);border-radius:12px;background:rgba(255,255,255,.045);color:#e9dcff;font-size:23px;line-height:1;cursor:pointer;transition:background .22s,border-color .22s,transform .22s}
+.install-step-arrow:hover{background:rgba(255,112,100,.15);border-color:rgba(255,170,130,.65);transform:translateY(-2px)}
+.install-step-indicators{display:flex;align-items:center;justify-content:center;gap:8px}
+.install-step-dot{width:8px;height:8px;padding:0;border:0;border-radius:99px;background:rgba(255,255,255,.25);cursor:pointer;transition:width .3s ease,background .3s ease}
+.install-step-dot.is-active{width:26px;background:linear-gradient(90deg,#ff806c,#d69aff)}
+.install-step-status{margin-top:11px;text-align:center;color:#bba9c6;font-size:10px;font-weight:900;letter-spacing:.18em;font-variant-numeric:tabular-nums}
+.install-roadmap code{font-size:13px}
+@media(max-width:560px){.install-roadmap,.install-roadmap li{min-height:190px}.install-roadmap li{padding:18px 14px;gap:12px}.install-roadmap li>span{flex-basis:46px;width:46px;height:46px;font-size:15px}.install-roadmap b{font-size:17px}.install-roadmap p{font-size:14px}.install-carousel-controls{gap:11px}}
+@media(prefers-reduced-motion:reduce){.install-roadmap li,.install-step-arrow,.install-step-dot{transition:none!important}.install-roadmap li{filter:none!important;transform:none!important}}
+</style>
+</head>
+<body>
+<noscript><div style="position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:32px 22px;text-align:center;background:radial-gradient(circle at 50% 44%,rgba(255,77,90,.15),transparent 58%),radial-gradient(circle at 50% 108%,rgba(124,58,237,.12),transparent 62%),#0b070c;font-family:'Segoe UI',Tahoma,Arial,sans-serif"><img src="/assets/logo.png" alt="FLAME DRAGON HUB" style="width:clamp(140px,32vmin,240px);height:auto;filter:drop-shadow(0 0 30px rgba(255,60,90,.42))"><p dir="rtl" style="margin:0;font-size:13px;font-weight:300;line-height:2.05;color:rgba(255,246,247,.6);max-width:30ch"><span style="display:block;margin-bottom:6px;color:rgba(255,246,247,.8)">البرنامج غير متاح حاليًا</span>سيكون متاحًا قريبًا مرة أخرى، ربما في يوم الكريسمس ٢٠ القادم.</p></div></noscript>
+<header class="navbar">
+  <a class="brand" href="index.html" aria-label="FLAME DRAGON HUB Home">
+    <img src="assets/logo.png" alt="">
+    <span>FLAME DRAGON HUB</span>
+  </a>
+  <nav class="nav-links" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="evolutions.html">Evolutions</a>
+    <a href="skins.html">Skins</a>
+    <a href="favorites.html" class="active" aria-current="page">Install Guide</a>
+    <a href="settings.html">Settings</a>
+    <a href="contact.html">Contact</a>
+    <a href="legal.html">Legal</a>
+    <a href="developer.html" class="developer-link" title="Owner access">✦ Developer</a>
+  </nav>
+</header>
+
+<section class="fdh-promo" aria-labelledby="fdh-promo-title">
+  <div class="fdh-promo__content">
+    <span class="fdh-promo__eyebrow">🔥 VERSION 3.3.0 · SKINS &amp; EFFECTS</span>
+    <h2 id="fdh-promo-title">FLAME DRAGON HUB 3.3.0 — Skins &amp; Effects</h2>
+    <p><strong>SKINS &amp; EFFECTS</strong> covers every character skin, pet, tombstone and effect. It updates its catalog automatically, so new skins arrive without reinstalling.</p>
+  </div>
+  <a class="fdh-promo__button" href="index.html#downloads">⬇ DOWNLOAD 3.3.0</a>
+</section>
+
+
+<main class="tp-page">
+  <section class="tp-hero">
+    <span class="tp-kicker">FLAME DRAGON HUB · COLLECTION</span>
+    <h1><em>Install</em> Guide</h1>
+    <p>Browse every skin and follow the visual setup guide for FLAME DRAGON HUB.</p>
+    <div class="tp-chips">
+      <span class="tp-chip">🧩 <b>1</b> EXTENSION</span>
+      <span class="tp-chip">✦ PREVIEW ONLY · NOTHING IS APPLIED</span>
+    </div>
+  </section>
+
+  <section class="install-showcase" id="install-guide" aria-labelledby="installShowcaseTitle">
+<div class="install-showcase-heading"><span class="install-eyebrow">FLAME DRAGON HUB · QUICK START</span><h2 id="installShowcaseTitle">Install it. Explore everything.</h2><p>Your setup, clearly explained on the left. The complete skin collection comes alive on the right.</p></div>
+<div class="install-showcase-grid">
+<div class="install-steps-panel"><div class="install-panel-kicker">YOUR INSTALLATION ROADMAP</div><h3>Up and running in a few simple steps</h3>
+<ol class="install-roadmap" id="installRoadmap" aria-label="Installation steps">
+<li class="is-active" data-step="0" aria-hidden="false"><span>01</span><div><b>Download the extension</b><p>Get the latest FLAME DRAGON HUB ZIP package.</p></div></li>
+<li data-step="1" aria-hidden="true"><span>02</span><div><b>Extract the ZIP</b><p>Right-click the download and choose “Extract All”.</p></div></li>
+<li data-step="2" aria-hidden="true"><span>03</span><div><b>Open Chrome Extensions</b><p>Visit <code>chrome://extensions</code> in Chrome.</p></div></li>
+<li data-step="3" aria-hidden="true"><span>04</span><div><b>Enable Developer mode</b><p>Switch on Developer mode in the top-right corner.</p></div></li>
+<li data-step="4" aria-hidden="true"><span>05</span><div><b>Load unpacked</b><p>Select the extracted folder containing <code>manifest.json</code>.</p></div></li>
+<li data-step="5" aria-hidden="true"><span>06</span><div><b>Pin and enjoy</b><p>Pin FLAME DRAGON HUB, then open EvoWorld.</p></div></li>
+</ol>
+<div class="install-carousel-controls" id="installCarouselControls" aria-label="Step navigation">
+<button type="button" class="install-step-arrow" id="installStepPrev" aria-label="Previous step">‹</button>
+<div class="install-step-indicators" id="installStepIndicators" role="group" aria-label="Choose installation step"></div>
+<button type="button" class="install-step-arrow" id="installStepNext" aria-label="Next step">›</button>
+</div>
+<div class="install-step-status" id="installStepStatus" aria-live="polite">STEP 01 OF 06</div><a class="install-full-guide" href="install-guide.html">OPEN THE FULL STEP-BY-STEP GUIDE <span>↗</span></a></div>
+<div class="skin-showcase-panel" aria-label="Animated showcase of all skins">
+<div class="skin-showcase-top"><span>THE SKIN COLLECTION</span><b id="showcaseCounter">01 / 184+</b></div>
+<div class="skin-orbit" id="skinOrbit"><div class="skin-orbit-glow"></div>
+<div class="skin-orbit-card side-left"><img id="showcasePrev" src="assets/skins/grim-reaper/alien.png" alt=""></div>
+<div class="skin-orbit-card main-skin"><img id="showcaseMain" src="assets/skins/grim-reaper/archangel.webp" alt="Featured EvoWorld skin"><span class="skin-scanline"></span></div>
+<div class="skin-orbit-card side-right"><img id="showcaseNext" src="assets/skins/grim-reaper/assasin.png" alt=""></div><div class="skin-orbit-particles" aria-hidden="true"></div></div>
+<div class="skin-showcase-caption"><span class="skin-showcase-label">NOW SHOWCASING</span><h3 id="showcaseName">Archangel</h3><p id="showcaseFamily">GRIM REAPER COLLECTION</p></div>
+<div class="skin-showcase-progress"><span id="showcaseProgress"></span></div><div class="skin-showcase-foot"><span>✦ EVERY SKIN · AUTOMATIC SHOWCASE</span><span id="showcaseTotal">LOADING COLLECTION…</span></div>
+</div></div></section>
+
+</main>
+
+<div class="tp-lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Background preview">
+  <div class="tp-lb-inner">
+    <div class="tp-lb-frame">
+      <img class="tp-lb-img" id="lbImg" alt="">
+      <button class="tp-lb-close" type="button" id="lbClose" aria-label="Close preview">✕</button>
+      <button class="tp-lb-nav tp-lb-prev" type="button" id="lbPrev" aria-label="Previous background">‹</button>
+      <button class="tp-lb-nav tp-lb-next" type="button" id="lbNext" aria-label="Next background">›</button>
+    </div>
+    <div class="tp-lb-bar">
+      <div>
+        <h3 id="lbTitle"></h3>
+        <p id="lbDesc"></p>
+      </div>
+      <button class="tp-lb-heart" type="button" id="lbHeart" aria-pressed="false"><span id="lbHeartIcon">♡</span><span id="lbHeartText">Save</span></button>
+    </div>
+  </div>
+</div>
+
+<script src="skins-data.js"></script>
+<script>
+const PACKS = [
+  {id:"magma",name:"MAGMA",desc:"Volcanic world: molten cracks, glowing lava and drifting embers.",image:"assets/texture-packs/magma.webp",assets:875},
+  {id:"ice",name:"ICE",desc:"Frozen realm: crystal ice, snowfall, aurora and blue-white light.",image:"assets/texture-packs/ice.webp",assets:875},
+  {id:"cherry",name:"CHERRY",desc:"Sakura spring: blossom trees, warm sun rays and falling petals.",image:"assets/texture-packs/cherry.webp",assets:875},
+  {id:"toxic",name:"TOXIC",desc:"Radioactive wasteland: glowing slime, mutant plants and spores.",image:"assets/texture-packs/toxic.webp",assets:875},
+  {id:"alien",name:"ALIEN",desc:"Extraterrestrial cosmos: ringed planets, nebulae and spiral galaxies.",image:"assets/texture-packs/alien.webp",assets:875},
+  {id:"savanna",name:"GOLDEN SAVANNA",desc:"Sunset plains: acacia silhouettes and a blazing golden sun.",image:"assets/texture-packs/savanna.webp",assets:875},
+  {id:"abyss",name:"DEEP ABYSS",desc:"Bioluminescent ocean depths: light shafts, jellies and glowing reefs.",image:"assets/texture-packs/abyss.webp",assets:875},
+  {id:"autumn",name:"ENCHANTED AUTUMN",desc:"Amber forest: maple trees, falling leaves and warm misty light.",image:"assets/texture-packs/autumn.webp",assets:875},
+  {id:"amethyst",name:"ROYAL AMETHYST",desc:"Crystal kingdom: violet gemstones, golden sparkles and prism light.",image:"assets/texture-packs/amethyst.webp",assets:875},
+  {id:"steampunk",name:"STEAMPUNK BRASS",desc:"Clockwork city: brass gears, copper haze, airships and sparks.",image:"assets/texture-packs/steampunk.webp",assets:875}
+];
+
+const CURSORS = ["emerald","cherry","royal_gold","cosmic","alien","shadow","ocean","magma","toxic","ice"];
+const favKey = "flameDragonTextureFavorites";
+const readFavs = () => { try { const v = JSON.parse(localStorage.getItem(favKey) || "[]"); return Array.isArray(v) ? v : []; } catch { return []; } };
+const writeFavs = v => { try { localStorage.setItem(favKey, JSON.stringify(v)); } catch {} };
+function renderPacks(instant){
+  const favs = readFavs();
+  const grid = document.getElementById("packGrid");
+  if (!grid) return;
+  grid.replaceChildren();
+  const ordered = [...PACKS].sort((a,b) => Number(favs.includes(b.id)) - Number(favs.includes(a.id)));
+  document.getElementById("packCount").textContent = `${PACKS.length} PACKS · ${favs.length} SAVED`;
+  document.getElementById("chipPacks").textContent = String(PACKS.length);
+
+  ordered.forEach((pack, i) => {
+    const fav = favs.includes(pack.id);
+    const shell = document.createElement("div");
+    shell.className = "tp-card-shell" + (instant ? " is-in" : "");
+    shell.style.setProperty("--i", String(i % 12));
+
+    const card = document.createElement("article");
+    card.className = "tp-card" + (fav ? " is-fav" : "");
+
+    const artWrap = document.createElement("div");
+    artWrap.className = "tp-art-wrap";
+    artWrap.tabIndex = 0;
+    artWrap.setAttribute("role", "button");
+    artWrap.setAttribute("aria-label", `${pack.name} — open full preview`);
+    artWrap.addEventListener("click", () => openLightbox(pack.id));
+    artWrap.addEventListener("keydown", event => {
+      if (event.key === "Enter" || event.key === " ") { event.preventDefault(); openLightbox(pack.id); }
+    });
+    const img = document.createElement("img");
+    img.className = "tp-art fdh-no-draw";
+    img.src = pack.image;
+    img.alt = `${pack.name} background preview`;
+    img.loading = "lazy";
+    const sheen = document.createElement("span");
+    sheen.className = "tp-sheen";
+    const badge = document.createElement("span");
+    badge.className = "tp-badge";
+    badge.textContent = `${pack.assets} ASSETS`;
+    const zoom = document.createElement("span");
+    zoom.className = "tp-zoom";
+    zoom.textContent = "⤢";
+    artWrap.append(img, sheen, badge, zoom);
+
+    const meta = document.createElement("div");
+    meta.className = "tp-card-meta";
+    const info = document.createElement("div");
+    const title = document.createElement("h3");
+    title.textContent = pack.name;
+    const desc = document.createElement("p");
+    desc.textContent = pack.desc;
+    info.append(title, desc);
+
+    const heart = document.createElement("button");
+    heart.className = "tp-heart";
+    heart.type = "button";
+    heart.textContent = fav ? "♥" : "♡";
+    heart.setAttribute("aria-label", fav ? `Remove ${pack.name} from favorites` : `Add ${pack.name} to favorites`);
+    heart.setAttribute("aria-pressed", String(fav));
+    heart.addEventListener("click", event => { event.stopPropagation(); toggleFav(pack.id); });
+
+    meta.append(info, heart);
+    card.append(artWrap, meta);
+    shell.append(card);
+    grid.append(shell);
+  });
+}
+
+function toggleFav(id){
+  const next = readFavs();
+  const i = next.indexOf(id);
+  if (i >= 0) next.splice(i, 1); else next.push(id);
+  writeFavs(next);
+  renderPacks(true);
+  syncLightboxHeart();
+}
+
+let lbIndex = 0;
+let lbReturnFocus = null;
+
+const packAt = index => PACKS[(index + PACKS.length) % PACKS.length];
+
+function syncLightboxHeart(){
+  const box = document.getElementById("lightbox");
+  if (!box.classList.contains("is-open")) return;
+  const fav = readFavs().includes(packAt(lbIndex).id);
+  const heart = document.getElementById("lbHeart");
+  heart.setAttribute("aria-pressed", String(fav));
+  document.getElementById("lbHeartIcon").textContent = fav ? "♥" : "♡";
+  document.getElementById("lbHeartText").textContent = fav ? "Saved" : "Save";
+}
+
+function paintLightbox(){
+  const pack = packAt(lbIndex);
+  const img = document.getElementById("lbImg");
+  img.src = pack.image;
+  img.alt = `${pack.name} background preview`;
+  document.getElementById("lbTitle").textContent = pack.name;
+  document.getElementById("lbDesc").textContent = pack.desc;
+  syncLightboxHeart();
+}
+
+function openLightbox(id){
+  lbReturnFocus = document.activeElement;
+  const found = PACKS.findIndex(p => p.id === id);
+  lbIndex = found < 0 ? 0 : found;
+  paintLightbox();
+  document.getElementById("lightbox").classList.add("is-open");
+  document.body.classList.add("tp-locked");
+  document.getElementById("lbClose").focus();
+}
+
+function closeLightbox(){
+  document.getElementById("lightbox").classList.remove("is-open");
+  document.body.classList.remove("tp-locked");
+  if (lbReturnFocus && typeof lbReturnFocus.focus === "function") lbReturnFocus.focus();
+  lbReturnFocus = null;
+}
+
+function stepLightbox(delta){
+  lbIndex = (lbIndex + delta + PACKS.length) % PACKS.length;
+  const img = document.getElementById("lbImg");
+  img.style.animation = "none";
+  void img.offsetWidth;
+  img.style.animation = "";
+  paintLightbox();
+}
+
+function initLightbox(){
+  const box = document.getElementById("lightbox");
+  document.getElementById("lbClose").addEventListener("click", closeLightbox);
+  document.getElementById("lbPrev").addEventListener("click", () => stepLightbox(-1));
+  document.getElementById("lbNext").addEventListener("click", () => stepLightbox(1));
+  document.getElementById("lbHeart").addEventListener("click", () => toggleFav(packAt(lbIndex).id));
+  box.addEventListener("click", event => { if (event.target === box) closeLightbox(); });
+  document.addEventListener("keydown", event => {
+    if (!box.classList.contains("is-open")) return;
+    if (event.key === "Escape") closeLightbox();
+    if (event.key === "ArrowRight") stepLightbox(1);
+    if (event.key === "ArrowLeft") stepLightbox(-1);
+  });
+
+  let touchStartX = null;
+  box.addEventListener("pointerdown", event => { touchStartX = event.clientX; }, { passive: true });
+  box.addEventListener("pointerup", event => {
+    if (touchStartX === null) return;
+    const delta = event.clientX - touchStartX;
+    touchStartX = null;
+    if (Math.abs(delta) > 60) stepLightbox(delta < 0 ? 1 : -1);
+  }, { passive: true });
+  box.addEventListener("pointercancel", () => { touchStartX = null; }, { passive: true });
+}
+
+let shellObserver = null;
+function observeShells(){
+  const shells = [...document.querySelectorAll(".tp-card-shell:not(.is-in)")];
+  if (!shells.length) return;
+  if (!("IntersectionObserver" in window)) { shells.forEach(s => s.classList.add("is-in")); return; }
+  if (!shellObserver){
+    shellObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting){ entry.target.classList.add("is-in"); shellObserver.unobserve(entry.target); }
+      });
+    }, { threshold: .08, rootMargin: "0px 0px -30px 0px" });
+  }
+  shells.forEach(shell => shellObserver.observe(shell));
+}
+
+renderPacks(false);
+initLightbox();
+observeShells();
+</script>
+
+<script>
+(() => {
+ if(typeof skinsData==="undefined"||!skinsData)return;
+ const collection=Object.entries(skinsData).flatMap(([family,data])=>(Array.isArray(data.skins)?data.skins:[]).map(skin=>({family,familyTitle:data.title||family,file:skin.file,name:skin.name||skin.file})));
+ if(!collection.length)return;
+ const path=skin=>"assets/skins/"+skin.family+"/"+encodeURIComponent(skin.file);
+ const main=document.getElementById("showcaseMain"),prev=document.getElementById("showcasePrev"),next=document.getElementById("showcaseNext"),name=document.getElementById("showcaseName"),family=document.getElementById("showcaseFamily"),counter=document.getElementById("showcaseCounter"),progress=document.getElementById("showcaseProgress"),total=document.getElementById("showcaseTotal"),orbit=document.getElementById("skinOrbit");
+ let index=Math.min(1,collection.length-1),timer=0;
+ const paint=()=>{const current=collection[index],before=collection[(index-1+collection.length)%collection.length],after=collection[(index+1)%collection.length];orbit.classList.add("is-changing");window.setTimeout(()=>{main.src=path(current);main.alt=current.name;prev.src=path(before);prev.alt=before.name;next.src=path(after);next.alt=after.name;name.textContent=current.name;family.textContent=(current.familyTitle||current.family).toUpperCase()+" COLLECTION";counter.textContent=String(index+1).padStart(2,"0")+" / "+collection.length;progress.style.width=((index+1)/collection.length*100)+"%";total.textContent=collection.length+" SKINS IN THE LIBRARY";orbit.classList.remove("is-changing");},220)};
+ const advance=()=>{index=(index+1)%collection.length;paint()};
+ // Left-column installation cards: one clear step at a time, with calm transitions.
+ const roadmap=document.getElementById("installRoadmap");
+ const steps=roadmap?[...roadmap.querySelectorAll("li")]:[];
+ const prevStep=document.getElementById("installStepPrev");
+ const nextStep=document.getElementById("installStepNext");
+ const indicators=document.getElementById("installStepIndicators");
+ const stepStatus=document.getElementById("installStepStatus");
+ const reducedMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ let activeStep=0, stepTimer=0, stepPaused=false;
+ const paintStep=(next)=>{
+   if(!steps.length)return;
+   activeStep=(next+steps.length)%steps.length;
+   steps.forEach((step,i)=>{
+     step.classList.toggle("is-active",i===activeStep);
+     step.setAttribute("aria-hidden",String(i!==activeStep));
+   });
+   [...indicators.children].forEach((dot,i)=>{
+     dot.classList.toggle("is-active",i===activeStep);
+     dot.setAttribute("aria-current",i===activeStep?"step":"false");
+   });
+   stepStatus.textContent="STEP "+String(activeStep+1).padStart(2,"0")+" OF "+String(steps.length).padStart(2,"0");
+ };
+ const stopStepTimer=()=>{if(stepTimer){clearInterval(stepTimer);stepTimer=0}};
+ const startStepTimer=()=>{
+   stopStepTimer();
+   if(!reducedMotion&&!stepPaused&&!document.hidden)stepTimer=window.setInterval(()=>paintStep(activeStep+1),6200);
+ };
+ if(steps.length&&indicators){
+   steps.forEach((_,i)=>{
+     const dot=document.createElement("button");
+     dot.type="button";dot.className="install-step-dot";
+     dot.setAttribute("aria-label","Show installation step "+(i+1));
+     dot.addEventListener("click",()=>{paintStep(i);startStepTimer()});
+     indicators.append(dot);
+   });
+   prevStep.addEventListener("click",()=>{paintStep(activeStep-1);startStepTimer()});
+   nextStep.addEventListener("click",()=>{paintStep(activeStep+1);startStepTimer()});
+   const panel=document.querySelector(".install-steps-panel");
+   panel.addEventListener("pointerenter",()=>{stepPaused=true;stopStepTimer()});
+   panel.addEventListener("pointerleave",()=>{stepPaused=false;startStepTimer()});
+   panel.addEventListener("focusin",()=>{stepPaused=true;stopStepTimer()});
+   panel.addEventListener("focusout",event=>{if(!panel.contains(event.relatedTarget)){stepPaused=false;startStepTimer()}});
+   document.addEventListener("visibilitychange",startStepTimer);
+   paintStep(0);startStepTimer();
+ }
+ [main,prev,next].forEach(img=>img.addEventListener("error",()=>{img.style.visibility="hidden"}));
+ paint();const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;if(!reduced)timer=window.setInterval(advance,2400);
+ document.addEventListener("visibilitychange",()=>{if(document.hidden&&timer){clearInterval(timer);timer=0}else if(!document.hidden&&!reduced&&!timer)timer=window.setInterval(advance,2400)});
+})();
+</script>
+<script src="script.js"></script>
+<script src="preferences.js"></script>
+<script src="cursor-glow.js"></script>
+<script src="site-motion.js" defer></script>
+</body></html>
