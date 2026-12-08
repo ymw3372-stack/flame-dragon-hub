@@ -7,12 +7,17 @@
  * read the notice in their own language; the choice is stored in the same
  * flameDragonLanguage key the site's own dock uses.
  *
+ * The curtain is built while <head> is still parsing, not on DOMContentLoaded:
+ * waiting for the DOM let the page paint first and the curtain looked like it
+ * jumped over the content.
+ *
  * To open the site again for everyone, change SITE_LOCKED to false.
  * unlock.html only reopens the site in the browser that entered the passcode.
  */
 (function () {
   "use strict";
 
+  var BUILD = "lock-2026-12-08-r2";
   var SITE_LOCKED = true;
   var UNLOCK_KEY = "flameDragonSiteUnlocked";
   var LANG_KEY = "flameDragonLanguage";
@@ -75,7 +80,7 @@
     "width:clamp(190px,44vmin,320px);height:clamp(190px,44vmin,320px);border-radius:50%;",
     "background:radial-gradient(circle,rgba(255,60,80,.22),transparent 68%);",
     "filter:blur(18px);animation:fdh-curtain-breathe 7s ease-in-out infinite;pointer-events:none}",
-    "#" + CURTAIN_ID + " .fdh-curtain-mark{position:relative;width:clamp(140px,32vmin,240px);",
+    "#" + CURTAIN_ID + " .fdh-curtain-mark{position:relative;width:clamp(170px,40vmin,290px);",
     "height:auto;display:block;filter:drop-shadow(0 0 30px rgba(255,60,80,.42));",
     "animation:fdh-curtain-breathe 7s ease-in-out infinite}",
     "#" + CURTAIN_ID + " .fdh-curtain-text{position:relative;margin-top:clamp(24px,4vmin,34px);",
@@ -128,9 +133,6 @@
     style.id = "fdh-curtain-style";
     style.textContent = STYLE;
     (document.head || document.documentElement).appendChild(style);
-
-    var root = document.documentElement;
-    root.classList.add("fdh-curtain-hide");
 
     var curtain = document.createElement("div");
     curtain.id = CURTAIN_ID;
@@ -203,43 +205,58 @@
       }
     });
 
-    var mount = document.body || root;
-    mount.appendChild(curtain);
-
-    // Keep the page behind the curtain out of the tab order and the a11y tree,
-    // including nodes that late scripts (skins grid, favourites) add.
-    function shield() {
-      var children = document.body.children;
-      for (var i = 0; i < children.length; i++) {
-        if (children[i] !== curtain) children[i].inert = true;
-      }
-    }
-
-    if (document.body) {
-      shield();
-      new MutationObserver(shield).observe(document.body, { childList: true });
-    }
-
-    document.body.style.overflow = "hidden";
-    root.classList.remove("fdh-curtain-hide");
+    (document.body || document.documentElement).appendChild(curtain);
+    return curtain;
   }
 
   if (!shouldLock()) return;
 
-  function reveal() {
-    try {
-      buildCurtain();
-    } catch (error) {
-      // A broken curtain must not leave a blank page behind.
-      document.documentElement.classList.remove("fdh-curtain-hide");
+  var root = document.documentElement;
+
+  // Hide the document now, while <head> is still parsing, so not a single
+  // frame of the real page can be painted before the curtain is in place.
+  var hideStyle = document.createElement("style");
+  hideStyle.textContent = "#fdh-curtain-hide{visibility:hidden!important}";
+  (document.head || root).appendChild(hideStyle);
+  root.classList.add("fdh-curtain-hide");
+
+  var preload = document.createElement("link");
+  preload.rel = "preload";
+  preload.as = "image";
+  preload.href = LOGO;
+  (document.head || root).appendChild(preload);
+
+  // Keep the page behind the curtain out of the tab order and the a11y tree,
+  // including nodes that late scripts (skins grid, favourites) add.
+  var curtain;
+
+  function shield() {
+    if (!document.body || !curtain) return;
+    var children = document.body.children;
+    for (var i = 0; i < children.length; i++) {
+      if (children[i] !== curtain) children[i].inert = true;
     }
   }
 
-  if (document.body) {
-    reveal();
-  } else if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", reveal, { once: true });
-  } else {
-    reveal();
+  function attachToBody() {
+    if (!document.body || !curtain) return;
+    if (curtain.parentNode !== document.body) document.body.appendChild(curtain);
+    document.body.style.overflow = "hidden";
+    shield();
+    new MutationObserver(shield).observe(document.body, { childList: true });
+    root.classList.remove("fdh-curtain-hide");
+  }
+
+  try {
+    curtain = buildCurtain();
+    if (document.body) {
+      attachToBody();
+    } else {
+      root.classList.remove("fdh-curtain-hide");
+      document.addEventListener("DOMContentLoaded", attachToBody, { once: true });
+    }
+  } catch (error) {
+    // A broken curtain must not leave a blank page behind.
+    root.classList.remove("fdh-curtain-hide");
   }
 })();
