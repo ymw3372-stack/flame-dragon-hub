@@ -2,10 +2,10 @@
  * FLAME DRAGON HUB — site curtain.
  *
  * Included by every page. When SITE_LOCKED is true the page is covered by a
- * full-screen panel (dragon mark + one small line of text) and the site is
- * closed for every visitor. The panel keeps a language picker so visitors can
- * read the notice in their own language; the choice is stored in the same
- * flameDragonLanguage key the site's own dock uses.
+ * full-screen panel (dragon mark, one short line, one note pinned to the bottom
+ * of the screen) and the site is closed for every visitor. The panel keeps a
+ * language picker so visitors can read the notice in their own language; the
+ * choice is stored in the same flameDragonLanguage key the site's own dock uses.
  *
  * The curtain is built while <head> is still parsing, not on DOMContentLoaded:
  * waiting for the DOM let the page paint first and the curtain looked like it
@@ -17,7 +17,7 @@
 (function () {
   "use strict";
 
-  var BUILD = "lock-2026-12-08-r2";
+  var BUILD = "lock-2026-12-08-r3";
   var SITE_LOCKED = true;
   var UNLOCK_KEY = "flameDragonSiteUnlocked";
   var LANG_KEY = "flameDragonLanguage";
@@ -27,38 +27,38 @@
   var LANGS = {
     en: {
       label: "🇬🇧 English", lang: "SITE LANGUAGE", dir: "ltr",
-      main: "The program is not available right now.",
-      sub: "It will be available again soon — maybe on the 20th, at Christmas."
+      main: "The program is not available",
+      sub: "Maybe it will be available in the future."
     },
     ar: {
       label: "🇸🇦 العربية", lang: "لغة الموقع", dir: "rtl",
-      main: "البرنامج غير متاح حاليًا",
-      sub: "سيكون متاحًا قريبًا مرة أخرى، ربما في يوم الكريسمس ٢٠ القادم."
+      main: "البرنامج غير متاح",
+      sub: "ربما سيكون متاح في المستقبل"
     },
     de: {
       label: "🇩🇪 Deutsch", lang: "WEBSITE-SPRACHE", dir: "ltr",
-      main: "Das Programm ist derzeit nicht verfügbar.",
-      sub: "Es wird bald wieder verfügbar sein – vielleicht am 20., zu Weihnachten."
+      main: "Das Programm ist nicht verfügbar",
+      sub: "Vielleicht ist es in Zukunft verfügbar."
     },
     ru: {
       label: "🇷🇺 Русский", lang: "ЯЗЫК САЙТА", dir: "ltr",
-      main: "Программа сейчас недоступна.",
-      sub: "Она снова будет доступна скоро — возможно, 20-го числа, на Рождество."
+      main: "Программа недоступна",
+      sub: "Возможно, она станет доступна в будущем."
     },
     hi: {
       label: "🇮🇳 हिन्दी", lang: "साइट की भाषा", dir: "ltr",
-      main: "प्रोग्राम अभी उपलब्ध नहीं है।",
-      sub: "यह जल्द ही फिर उपलब्ध होगा — शायद 20 तारीख को, क्रिसमस पर।"
+      main: "प्रोग्राम उपलब्ध नहीं है",
+      sub: "शायद यह भविष्य में उपलब्ध होगा।"
     },
     es: {
       label: "🇪🇸 Español", lang: "IDIOMA DEL SITIO", dir: "ltr",
-      main: "El programa no está disponible ahora.",
-      sub: "Volverá a estar disponible pronto — quizá el día 20, en Navidad."
+      main: "El programa no está disponible",
+      sub: "Quizá esté disponible en el futuro."
     },
     tr: {
       label: "🇹🇷 Türkçe", lang: "SİTE DİLİ", dir: "ltr",
-      main: "Program şu anda kullanılamıyor.",
-      sub: "Yakında yeniden kullanılabilir olacak — belki 20'sinde, Christmas'ta."
+      main: "Program kullanılamıyor",
+      sub: "Belki gelecekte kullanılabilir olacak."
     }
   };
 
@@ -83,13 +83,11 @@
     "#" + CURTAIN_ID + " .fdh-curtain-mark{position:relative;width:clamp(170px,40vmin,290px);",
     "height:auto;display:block;filter:drop-shadow(0 0 30px rgba(255,60,80,.42));",
     "animation:fdh-curtain-breathe 7s ease-in-out infinite}",
-    "#" + CURTAIN_ID + " .fdh-curtain-text{position:relative;margin-top:clamp(24px,4vmin,34px);",
-    "font-size:13px;font-weight:300;line-height:2.05;letter-spacing:.2px;",
-    "color:rgba(255,246,247,.6);text-align:center;max-width:30ch}",
-    "#" + CURTAIN_ID + " .fdh-curtain-text b{display:block;margin-bottom:6px;font-weight:300;",
-    "color:rgba(255,246,247,.8);font-size:13.5px}",
+    "#" + CURTAIN_ID + " .fdh-curtain-title{position:relative;margin-top:clamp(26px,4vmin,36px);",
+    "font-size:clamp(19px,2.8vmin,23px);font-weight:300;line-height:1.85;letter-spacing:.3px;",
+    "color:rgba(255,246,247,.8);text-align:center;max-width:26ch}",
     "#" + CURTAIN_ID + " .fdh-curtain-lang{position:relative;display:flex;align-items:center;",
-    "gap:9px;margin-top:clamp(22px,4vmin,30px);padding:7px 13px;border-radius:12px;",
+    "gap:9px;margin-top:clamp(24px,4vmin,32px);padding:7px 13px;border-radius:12px;",
     "border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.045);",
     "transition:border-color .18s ease}",
     "#" + CURTAIN_ID + " .fdh-curtain-lang:focus-within{border-color:rgba(255,77,90,.5)}",
@@ -99,6 +97,9 @@
     "color:rgba(255,246,247,.85);font:600 12.5px 'Segoe UI',Tahoma,Arial,sans-serif;",
     "cursor:pointer;padding:2px 4px;max-width:16ch}",
     "#" + CURTAIN_ID + " .fdh-curtain-lang select option{color:#17111d;background:#fff}",
+    "#" + CURTAIN_ID + " .fdh-curtain-note{position:absolute;left:0;right:0;",
+    "bottom:clamp(26px,6vh,52px);padding:0 22px;font-size:14px;font-weight:300;",
+    "line-height:1.8;letter-spacing:.2px;color:rgba(255,246,247,.5);text-align:center}",
     "@keyframes fdh-curtain-breathe{0%,100%{opacity:.72}50%{opacity:1}}",
     "@media (prefers-reduced-motion:reduce){#" + CURTAIN_ID + " *{animation:none!important}}"
   ].join("");
@@ -151,12 +152,8 @@
     mark.alt = "FLAME DRAGON HUB";
     mark.draggable = false;
 
-    var text = document.createElement("p");
-    text.className = "fdh-curtain-text";
-    var main = document.createElement("b");
-    var sub = document.createTextNode("");
-    text.appendChild(main);
-    text.appendChild(sub);
+    var title = document.createElement("p");
+    title.className = "fdh-curtain-title";
 
     var langRow = document.createElement("div");
     langRow.className = "fdh-curtain-lang";
@@ -174,17 +171,22 @@
     langRow.appendChild(langLabel);
     langRow.appendChild(langSelect);
 
+    var note = document.createElement("p");
+    note.className = "fdh-curtain-note";
+
     inner.appendChild(halo);
     inner.appendChild(mark);
-    inner.appendChild(text);
+    inner.appendChild(title);
     inner.appendChild(langRow);
     curtain.appendChild(inner);
+    curtain.appendChild(note);
 
     function applyLang(code) {
       var pack = LANGS[code] || LANGS[DEFAULT_LANG];
-      main.textContent = pack.main;
-      sub.nodeValue = pack.sub;
-      text.dir = pack.dir;
+      title.textContent = pack.main;
+      title.dir = pack.dir;
+      note.textContent = pack.sub;
+      note.dir = pack.dir;
       langLabel.textContent = pack.lang;
       langSelect.value = code;
       curtain.setAttribute("aria-label", pack.main);

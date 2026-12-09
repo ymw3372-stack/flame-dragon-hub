@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "fdh-v3.3.0-skins421-r14";
+const CACHE_NAME = "fdh-v3.3.0-skins421-r15";
 
 const FILES_TO_CACHE = [
   "./",
