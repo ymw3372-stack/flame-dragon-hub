@@ -2,8 +2,8 @@
  * FLAME DRAGON HUB — site curtain.
  *
  * Included by every page. When SITE_LOCKED is true the page is covered by a
- * full-screen panel (dragon mark, one short line, one note pinned to the bottom
- * of the screen) and the site is closed for every visitor. The panel keeps a
+ * full-screen panel (dragon mark and one short line) and the site is closed
+ * for every visitor. The panel keeps a
  * language picker so visitors can read the notice in their own language; the
  * choice is stored in the same flameDragonLanguage key the site's own dock uses.
  *
@@ -17,7 +17,7 @@
 (function () {
   "use strict";
 
-  var BUILD = "lock-2026-12-08-r3";
+  var BUILD = "lock-2026-12-09-r5";
   var SITE_LOCKED = true;
   var UNLOCK_KEY = "flameDragonSiteUnlocked";
   var LANG_KEY = "flameDragonLanguage";
@@ -27,38 +27,31 @@
   var LANGS = {
     en: {
       label: "🇬🇧 English", lang: "SITE LANGUAGE", dir: "ltr",
-      main: "The program is not available",
-      sub: "Maybe it will be available in the future."
+      main: "This website is no longer available.",
     },
     ar: {
       label: "🇸🇦 العربية", lang: "لغة الموقع", dir: "rtl",
-      main: "البرنامج غير متاح",
-      sub: "ربما سيكون متاح في المستقبل"
+      main: "This website is no longer available.",
     },
     de: {
       label: "🇩🇪 Deutsch", lang: "WEBSITE-SPRACHE", dir: "ltr",
-      main: "Das Programm ist nicht verfügbar",
-      sub: "Vielleicht ist es in Zukunft verfügbar."
+      main: "This website is no longer available.",
     },
     ru: {
       label: "🇷🇺 Русский", lang: "ЯЗЫК САЙТА", dir: "ltr",
-      main: "Программа недоступна",
-      sub: "Возможно, она станет доступна в будущем."
+      main: "This website is no longer available.",
     },
     hi: {
       label: "🇮🇳 हिन्दी", lang: "साइट की भाषा", dir: "ltr",
-      main: "प्रोग्राम उपलब्ध नहीं है",
-      sub: "शायद यह भविष्य में उपलब्ध होगा।"
+      main: "This website is no longer available.",
     },
     es: {
       label: "🇪🇸 Español", lang: "IDIOMA DEL SITIO", dir: "ltr",
-      main: "El programa no está disponible",
-      sub: "Quizá esté disponible en el futuro."
+      main: "This website is no longer available.",
     },
     tr: {
       label: "🇹🇷 Türkçe", lang: "SİTE DİLİ", dir: "ltr",
-      main: "Program kullanılamıyor",
-      sub: "Belki gelecekte kullanılabilir olacak."
+      main: "This website is no longer available.",
     }
   };
 
@@ -97,9 +90,6 @@
     "color:rgba(255,246,247,.85);font:600 12.5px 'Segoe UI',Tahoma,Arial,sans-serif;",
     "cursor:pointer;padding:2px 4px;max-width:16ch}",
     "#" + CURTAIN_ID + " .fdh-curtain-lang select option{color:#17111d;background:#fff}",
-    "#" + CURTAIN_ID + " .fdh-curtain-note{position:absolute;left:0;right:0;",
-    "bottom:clamp(26px,6vh,52px);padding:0 22px;font-size:14px;font-weight:300;",
-    "line-height:1.8;letter-spacing:.2px;color:rgba(255,246,247,.5);text-align:center}",
     "@keyframes fdh-curtain-breathe{0%,100%{opacity:.72}50%{opacity:1}}",
     "@media (prefers-reduced-motion:reduce){#" + CURTAIN_ID + " *{animation:none!important}}"
   ].join("");
@@ -171,22 +161,16 @@
     langRow.appendChild(langLabel);
     langRow.appendChild(langSelect);
 
-    var note = document.createElement("p");
-    note.className = "fdh-curtain-note";
-
     inner.appendChild(halo);
     inner.appendChild(mark);
     inner.appendChild(title);
     inner.appendChild(langRow);
     curtain.appendChild(inner);
-    curtain.appendChild(note);
 
     function applyLang(code) {
       var pack = LANGS[code] || LANGS[DEFAULT_LANG];
       title.textContent = pack.main;
-      title.dir = pack.dir;
-      note.textContent = pack.sub;
-      note.dir = pack.dir;
+      title.dir = "ltr";
       langLabel.textContent = pack.lang;
       langSelect.value = code;
       curtain.setAttribute("aria-label", pack.main);
